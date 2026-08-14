@@ -1,35 +1,16 @@
 import json
-import os
-from typing import Any, Dict, List
+from typing import Any
 
-from dotenv import load_dotenv
 from langchain_core.tools import tool
-from langchain_groq import ChatGroq
 
-load_dotenv()
-
-def _get_llm() -> ChatGroq:
-    api_key = os.getenv("GROQ_API_KEY")
-
-    if not api_key:
-        raise RuntimeError(
-            "GROQ_API_KEY is not set. "
-            "Add it to your .env file before using the LLM tools."
-        )
-
-    return ChatGroq(
-        model="openai/gpt-oss-20b",
-        temperature=0,
-        api_key=api_key,
-    )
+from src.llm import get_llm
 
 
-def _parse_json_response(content: Any) -> Dict[str, Any]:
+def _parse_json(content: Any) -> dict:
+    """Parse an LLM response into a JSON object."""
     if isinstance(content, list):
         content = "".join(
-            item.get("text", "")
-            if isinstance(item, dict)
-            else str(item)
+            item.get("text", "") if isinstance(item, dict) else str(item)
             for item in content
         )
 
@@ -38,7 +19,7 @@ def _parse_json_response(content: Any) -> Dict[str, Any]:
     if text.startswith("```"):
         lines = text.splitlines()
 
-        if lines and lines[0].startswith("```"):
+        if lines and lines[0].strip().startswith("```"):
             lines = lines[1:]
 
         if lines and lines[-1].strip() == "```":
@@ -49,152 +30,301 @@ def _parse_json_response(content: Any) -> Dict[str, Any]:
         if text.lower().startswith("json"):
             text = text[4:].strip()
 
-    try:
-        result = json.loads(text)
-    except json.JSONDecodeError as exc:
-        raise ValueError(
-            f"LLM returned invalid JSON: {text}"
-        ) from exc
+    result = json.loads(text)
 
     if not isinstance(result, dict):
-        raise ValueError(
-            "LLM response must be a JSON object."
-        )
+        raise ValueError("LLM response must be a JSON object.")
 
     return result
 
 
+def _invoke_json(prompt: str, retry_prompt: str) -> dict:
+    """Invoke the LLM and retry once when the response is invalid JSON."""
+    llm = get_llm()
+
+    response = llm.invoke(prompt)
+
+    try:
+        return _parse_json(response.content)
+    except (json.JSONDecodeError, ValueError):
+        retry_response = llm.invoke(retry_prompt)
+        return _parse_json(retry_response.content)
+
+
 @tool
-def parse_jd(text: str) -> Dict[str, Any]:
+def extract_requirements(jd: str) -> dict:
     """
-    Parse a job description into structured hiring requirements.
+    Extract must-have and nice-to-have requirements from a job description.
+
+    Args:
+        jd: Raw job description text.
+
+    Returns:
+        A dictionary with:
+        {
+            "must_have": [str, ...],
+            "nice_to_have": [str, ...]
+        }
     """
-
-    llm = _get_llm()
-
     prompt = f"""
 You are a recruitment requirements extraction assistant.
 
-Extract structured requirements from the following job description.
+Read the job description below and extract its technical and
+professional requirements.
+
+Return ONLY valid JSON with exactly this structure:
+
+{{
+  "must_have": [],
+  "nice_to_have": []
+}}
+
+Rules:
+- Put explicitly required qualifications, skills, experience,
+  and capabilities in must_have.
+- Put preferred, desirable, or bonus qualifications in nice_to_have.
+- Keep each item concise.
+- Do not invent requirements.
+- If a category has no items, return an empty list.
+
+JOB DESCRIPTION:
+{jd}
+"""
+
+    retry_prompt = f"""
+Extract the requirements from this job description.
+
+RETURN ONLY VALID JSON.
+Do not use markdown.
+Do not use code fences.
+Do not include explanations.
+
+The JSON MUST have exactly these keys:
+"must_have" and "nice_to_have".
+
+Both values MUST be JSON arrays of strings.
+
+JOB DESCRIPTION:
+{jd}
+"""
+
+    result = _invoke_json(prompt, retry_prompt)
+
+    must_have = result.get("must_have")
+    nice_to_have = result.get("nice_to_have")
+
+    if not isinstance(must_have, list) or not all(
+        isinstance(item, str) for item in must_have
+    ):
+        raise ValueError("must_have must be a list of strings.")
+
+    if not isinstance(nice_to_have, list) or not all(
+        isinstance(item, str) for item in nice_to_have
+    ):
+        raise ValueError("nice_to_have must be a list of strings.")
+
+    return {
+        "must_have": must_have,
+        "nice_to_have": nice_to_have,
+    }
+
+
+@tool
+def compare_candidates(
+    candidate_ids: list[str],
+    shortlist: list[dict],
+) -> dict:
+    """
+    Compare shortlisted candidates head-to-head.
+
+    Args:
+        candidate_ids: IDs of the candidates to compare.
+        shortlist: Current shortlist containing candidate information.
+
+    Returns:
+        A dictionary containing:
+        {
+            "comparison_table": [...],
+            "summary": str
+        }
+    """
+    selected = [
+        candidate
+        for candidate in shortlist
+        if candidate.get("id") in candidate_ids
+    ]
+
+    if not selected:
+        return {
+            "comparison_table": [],
+            "summary": "None of the requested candidate IDs were found in the shortlist.",
+        }
+
+    prompt = f"""
+You are a senior technical recruiter comparing candidates.
+
+Compare ONLY the candidates supplied below.
 
 Return ONLY valid JSON with this structure:
 
 {{
-  "required_skills": [],
-  "preferred_skills": [],
-  "minimum_experience_years": 0,
-  "education": [],
-  "responsibilities": []
+  "comparison_table": [
+    {{
+      "candidate_id": "...",
+      "score": 0,
+      "strengths": [],
+      "gaps": [],
+      "recommendation": "..."
+    }}
+  ],
+  "summary": "..."
 }}
 
 Rules:
-- required_skills: skills explicitly required by the role.
-- preferred_skills: desirable but non-mandatory skills.
-- minimum_experience_years: numeric minimum when stated; otherwise 0.
-- education: explicitly required educational qualifications.
-- responsibilities: concise list of major responsibilities.
-- Do not invent requirements that are not supported by the job description.
+- Preserve candidate IDs exactly.
+- Use only information contained in the supplied shortlist.
+- Do not invent skills, experience, education, or achievements.
+- Highlight meaningful head-to-head differences.
+- Keep strengths and gaps concise.
+- The summary should explain which candidate is stronger and why,
+  where the supplied evidence supports that conclusion.
 
-JOB DESCRIPTION:
-{text}
+REQUESTED CANDIDATE IDS:
+{json.dumps(candidate_ids, indent=2)}
+
+SHORTLIST:
+{json.dumps(selected, indent=2)}
 """
 
-    response = llm.invoke(prompt)
+    retry_prompt = f"""
+Compare these candidates.
 
-    return _parse_json_response(response.content)
+RETURN ONLY VALID JSON.
+No markdown.
+No code fences.
+No explanation outside the JSON.
+
+Required structure:
+
+{{
+  "comparison_table": [],
+  "summary": ""
+}}
+
+Use only the supplied candidate information.
+Do not invent facts.
+
+CANDIDATES:
+{json.dumps(selected, indent=2)}
+"""
+
+    result = _invoke_json(prompt, retry_prompt)
+
+    comparison_table = result.get("comparison_table")
+    summary = result.get("summary")
+
+    if not isinstance(comparison_table, list):
+        raise ValueError("comparison_table must be a list.")
+
+    if not isinstance(summary, str):
+        raise ValueError("summary must be a string.")
+
+    return {
+        "comparison_table": comparison_table,
+        "summary": summary,
+    }
 
 
 @tool
-def rank_candidates(
-    candidates: List[Dict[str, Any]],
-    criteria: Dict[str, Any],
-) -> List[Dict[str, Any]]:
+def generate_interview_questions(
+    candidate_id: str,
+    shortlist: list[dict],
+) -> list[str]:
     """
-    Rank candidate profiles against structured hiring criteria.
-    """
+    Generate tailored screening questions for a candidate.
 
-    llm = _get_llm()
+    Args:
+        candidate_id: ID of the candidate.
+        shortlist: Current shortlist containing candidate information.
+
+    Returns:
+        Five to eight screening questions tailored to the candidate's
+        recorded gaps.
+    """
+    candidate = next(
+        (
+            item
+            for item in shortlist
+            if item.get("id") == candidate_id
+        ),
+        None,
+    )
+
+    if candidate is None:
+        raise ValueError(
+            f"Candidate '{candidate_id}' was not found in the shortlist."
+        )
 
     prompt = f"""
-You are a recruitment ranking assistant.
+You are a senior technical recruiter preparing an interview.
 
-Rank the following candidates against the supplied hiring criteria.
+Generate 5 to 8 tailored screening questions for the candidate below.
 
-Return ONLY valid JSON in this format:
+Focus especially on recorded gaps, missing requirements, unclear
+experience, and areas that need verification.
+
+Return ONLY valid JSON with this structure:
 
 {{
-  "ranked_candidates": [
-    {{
-      "id": "candidate_id",
-      "score": 0,
-      "reason": "brief explanation"
-    }}
+  "questions": [
+    "question 1",
+    "question 2"
   ]
 }}
 
 Rules:
-- score must be between 0 and 100.
-- Higher score means stronger fit.
-- Consider required skills, preferred skills, experience,
-  education, and overall relevance.
-- Required criteria should carry more weight than preferred criteria.
-- Do not invent candidate information.
-- Preserve candidate IDs exactly.
-- Return all supplied candidates, ordered from strongest to weakest.
+- Generate between 5 and 8 questions.
+- Questions must be specific to this candidate.
+- Prioritize the candidate's recorded gaps.
+- Do not assume facts that are not present.
+- Questions should be useful for a real technical screening interview.
 
-HIRING CRITERIA:
-{json.dumps(criteria, indent=2)}
-
-CANDIDATES:
-{json.dumps(candidates, indent=2)}
+CANDIDATE:
+{json.dumps(candidate, indent=2)}
 """
 
-    response = llm.invoke(prompt)
-    result = _parse_json_response(response.content)
+    retry_prompt = f"""
+Generate interview questions for this candidate.
 
-    ranked = result.get("ranked_candidates")
+RETURN ONLY VALID JSON.
+No markdown.
+No code fences.
+No explanation outside the JSON.
 
-    if not isinstance(ranked, list):
-        raise ValueError(
-            "LLM response does not contain ranked_candidates list."
-        )
+Required structure:
 
-    return ranked
+{{
+  "questions": []
+}}
 
+Return 5 to 8 concise screening questions.
+Base them only on the candidate information provided.
 
-@tool
-def generate_report(
-    shortlist: List[Dict[str, Any]],
-    jd: str,
-) -> str:
-    """
-    Generate a concise hiring recommendation report.
-    """
-
-    llm = _get_llm()
-
-    prompt = f"""
-You are a senior technical recruiter.
-
-Generate a concise hiring recommendation report based on
-the job description and shortlisted candidates.
-
-The report should:
-- summarize the hiring requirements,
-- identify the strongest candidates,
-- explain the major reasons for their ranking,
-- mention important skill or experience gaps,
-- provide a clear recommendation.
-
-Do not invent information.
-
-JOB DESCRIPTION:
-{jd}
-
-SHORTLIST:
-{json.dumps(shortlist, indent=2)}
+CANDIDATE:
+{json.dumps(candidate, indent=2)}
 """
 
-    response = llm.invoke(prompt)
+    result = _invoke_json(prompt, retry_prompt)
 
-    return str(response.content).strip()
+    questions = result.get("questions")
+
+    if not isinstance(questions, list):
+        raise ValueError("questions must be a list.")
+
+    if not 5 <= len(questions) <= 8:
+        raise ValueError("The tool must return between 5 and 8 questions.")
+
+    if not all(isinstance(question, str) for question in questions):
+        raise ValueError("All interview questions must be strings.")
+
+    return questions
