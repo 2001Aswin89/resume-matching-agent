@@ -1,0 +1,49 @@
+Candidate ID: candidate_063
+Name: Deepak Verma
+Email: deepak.verma.fs@example.com
+Phone: +91-90000-11263
+Location: Bengaluru, India
+
+Professional Summary:
+Full-Stack Developer with 3.5 years of experience building scalable web applications using React on the frontend and Node.js/Express on the backend, alongside PostgreSQL databases. Skilled in JWT authentication, API design, and containerization with Docker.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: Apex Software Labs
+Role: Full-Stack Engineer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Engineered full-stack features using React and Express APIs. Managed relational schema designs in PostgreSQL and implemented containerized deployments via Docker.
+
+Company: WebCloud Tech
+Role: Software Developer
+Duration: March 2023 – August 2023 (6 months)
+Description:
+Built REST APIs using Express and integrated frontend components in React.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Corporate Resource Scheduler
+Description: Developed an enterprise resource scheduling platform using React, Node.js, Express, and PostgreSQL.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, JWT
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2023
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)

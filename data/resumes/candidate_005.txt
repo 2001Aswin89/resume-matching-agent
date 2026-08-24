@@ -1,0 +1,49 @@
+Candidate ID: candidate_005
+Name: Vikramaditya Deshmukh
+Email: vikram.deshmukh.java@example.com
+Phone: +91-90000-11005
+Location: Mumbai, India
+
+Professional Summary:
+Senior Java Backend Engineer with 6 years of experience architecting enterprise microservices, handling transactional PostgreSQL/MySQL databases, and integrating Apache Kafka event streams.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- PostgreSQL
+- MySQL
+- REST APIs
+- Apache Kafka
+- Hibernate
+- Docker
+- Git
+
+Work Experience:
+Company: CoreScale Financial Technologies
+Role: Lead Java Developer
+Duration: January 2023 – Present (3 years 7 months)
+Description:
+Architected mission-critical microservices using Java 17 and Spring Boot. Managed database performance tuning on PostgreSQL and integrated high-throughput Kafka message queues.
+
+Company: Enterprise Software Corp
+Role: Java Backend Engineer
+Duration: July 2020 – December 2022 (2 years 6 months)
+Description:
+Developed REST API services and optimized relational entity models using Java, Spring Boot, and MySQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Banking Payment Gateway
+Description: Built high-concurrency transactional backend microservices using Java, Spring Boot, PostgreSQL, and Kafka.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Kafka, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Veermata Jijabai Technological Institute (VJTI), Mumbai
+Graduation Year: 2020
+
+Certifications:
+- Oracle Certified Professional, Java SE 17 Developer

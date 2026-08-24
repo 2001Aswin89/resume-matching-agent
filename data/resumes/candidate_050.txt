@@ -1,0 +1,41 @@
+Candidate ID: candidate_050
+Name: Rahul Sen
+Email: rahul.sen.grad@example.com
+Phone: +91-90000-11250
+Location: Chennai, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core competencies in web development, object-oriented programming, and relational databases. Project experience centered on constructing Python backends using FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CyberCode Labs
+Role: Backend Developer Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted backend engineering teams in building REST APIs with FastAPI, managing PostgreSQL schema updates, and performing unit testing.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Quiz & Examination API
+Description: Developed a REST backend application using FastAPI and PostgreSQL database for managing online student assessments.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: SRM Institute of Science and Technology, Chennai
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

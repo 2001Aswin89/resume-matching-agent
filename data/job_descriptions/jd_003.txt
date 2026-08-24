@@ -1,0 +1,25 @@
+Job ID: jd_003
+Job Title: Full-Stack Engineer (React & Node.js)
+Company: Synthetix Software Labs
+Location: Ahmedabad, India (Remote)
+Experience Required: 2 – 4 years
+
+Job Summary:
+We are hiring a Full-Stack Engineer to own end-to-end features across our core SaaS workspace application using React on the frontend and Node.js/Express with PostgreSQL on the backend.
+
+Key Responsibilities:
+- Build full-stack application modules using React, Node.js, and Express.
+- Design relational database models in PostgreSQL and optimize REST API query performance.
+- Containerize application stacks using Docker for seamless dev/staging parity.
+- Implement secure JWT-based authentication and role-based access control workflows.
+
+Required Skills & Qualifications:
+- 2+ years of full-stack development experience utilizing Node.js and React.
+- Strong knowledge of JavaScript, TypeScript, and asynchronous programming.
+- Hands-on experience designing relational database schemas in PostgreSQL.
+- Proficiency with Docker container setup and RESTful API standards.
+- B.E. / B.Tech / MCA in Computer Science or related fields.
+
+Preferred Qualifications:
+- Experience deploying containers to cloud environments (AWS/GCP).
+- Knowledge of automated integration testing with Jest/Supertest.

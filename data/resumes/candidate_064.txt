@@ -1,0 +1,50 @@
+Candidate ID: candidate_064
+Name: Megha Joshi
+Email: megha.joshi.devops@example.com
+Phone: +91-90000-11264
+Location: Mumbai, India
+
+Professional Summary:
+DevOps Engineer with 4 years of experience specializing in AWS cloud infrastructure management, Kubernetes orchestration, Docker containerization, and building automated CI/CD pipelines with GitHub Actions and Terraform.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: CloudOps Dynamics
+Role: Senior DevOps Engineer
+Duration: December 2023 – Present (2 years 8 months)
+Description:
+Managed AWS EKS Kubernetes cluster provisioning using Terraform. Designed and automated CI/CD deployment pipelines using GitHub Actions.
+
+Company: Core Infra Solutions
+Role: DevOps Engineer
+Duration: August 2022 – November 2023 (1 year 4 months)
+Description:
+Containerized microservices using Docker and maintained AWS EC2 and RDS cloud instances.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Multi-Cloud Automated CI/CD Engine
+Description: Constructed an automated deployment pipeline utilizing GitHub Actions, Terraform, AWS, and Docker.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Sardar Patel Institute of Technology (SPIT), Mumbai
+Graduation Year: 2022
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate

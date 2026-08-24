@@ -1,0 +1,45 @@
+Candidate ID: candidate_049
+Name: Neeta Rao
+Email: neeta.rao.kw@example.com
+Phone: +91-90000-11249
+Location: Bengaluru, India
+
+Professional Summary:
+IT Compliance & Audit Officer listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL in resume qualifications. Professional experience focuses on IT policy enforcement, security compliance, and vendor risk auditing.
+
+Skills:
+- IT Compliance
+- Security Auditing
+- Risk Assessment
+- Python (Basic)
+- HTML (Basic)
+- Policy Documentation
+
+Work Experience:
+Company: Global Risk Services
+Role: IT Compliance Specialist
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Conducted compliance audits across cloud environments (AWS), container infrastructures (Docker, Kubernetes), and database deployments (PostgreSQL). Verified software adherence to ISO 27001 standards.
+
+Company: Enterprise InfoSec Ltd
+Role: Associate Auditor
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Documented internal IT security controls and conducted access log reviews across corporate systems.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Audit Checklist Tool
+Description: Drafted specifications and compliance requirements for an internal software audit logging portal.
+Technologies: Compliance Auditing, Documentation
+
+Education:
+Degree: B.Sc in Computer Applications
+Institution: Bangalore University
+Graduation Year: 2020
+
+Certifications:
+- Certified Information Systems Auditor (CISA)

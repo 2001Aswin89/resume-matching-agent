@@ -1,0 +1,56 @@
+Candidate ID: candidate_046
+Name: Ankur Bhattacharya
+Email: ankur.b.java@example.com
+Phone: +91-90000-11246
+Location: Bengaluru, India
+
+Professional Summary:
+Senior Java Backend Engineer with 7 years of enterprise experience building high-performance microservices, REST APIs, and transactional banking modules using Java, Spring Boot, MySQL, and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Kafka
+- Maven
+- Git
+
+Work Experience:
+Company: Global Financial Tech
+Role: Lead Backend Engineer
+Duration: January 2023 – Present (3 years 7 months)
+Description:
+Architected core transaction engines and microservices utilizing Java and Spring Boot. Managed database performance tuning and schema migrations on PostgreSQL. Integrated Kafka for asynchronous processing.
+
+Company: Enterprise Systems Ltd
+Role: Senior Java Developer
+Duration: August 2019 – December 2022 (3 years 5 months)
+Description:
+Developed microservice applications using Spring Boot and Hibernate. Implemented Spring Security and JWT authentication.
+
+Company: TechSoft Solutions
+Role: Java Developer
+Duration: July 2017 – July 2019 (2 years 1 month)
+Description:
+Built enterprise Java modules and maintained relational database queries in MySQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Payment Settlement System
+Description: Engineered a microservices settlement platform handling high transaction volume using Java, Spring Boot, PostgreSQL, and Kafka.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Jadavpur University, Kolkata
+Graduation Year: 2017
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer

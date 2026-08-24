@@ -1,0 +1,47 @@
+Candidate ID: candidate_028
+Name: Vivek Namboodiri
+Email: vivek.namboodiri.py@example.com
+Phone: +91-90000-11228
+Location: Thiruvananthapuram, India
+
+Professional Summary:
+Python Developer with 2 years of experience developing web backends using Flask and PostgreSQL. Proficient in database modeling, RESTful API implementation, and basic frontend integration with HTML and CSS.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: CyberByte Labs
+Role: Python Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Engineered RESTful web services in Python using the Flask framework. Managed database connection pools and database schema models in PostgreSQL.
+
+Company: CodeCraft Systems
+Role: Junior Developer Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted in constructing basic Flask server routes and writing basic SQL query functions.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal Asset Booking Engine
+Description: Built a lightweight web application leveraging Flask, PostgreSQL, and basic JavaScript to manage corporate asset reservations.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Mar Baselios College of Engineering and Technology, Trivandrum
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)

@@ -1,0 +1,49 @@
+Candidate ID: candidate_033
+Name: Abhishek Pillai
+Email: abhishek.pillai.fs@example.com
+Phone: +91-90000-11233
+Location: Kochi, India
+
+Professional Summary:
+Full-Stack Engineer with 3.5 years of experience delivering web applications using React, Node.js, Express, and PostgreSQL databases. Skilled in JWT authentication, API design, and containerized deployments with Docker on AWS.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- PostgreSQL
+- REST APIs
+- JWT
+- Docker
+- AWS (EC2, S3)
+- Git
+
+Work Experience:
+Company: CyberNest Solutions
+Role: Full-Stack Developer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Engineered full-stack features using React frontend and Node.js/Express backend services. Designed schema models and complex queries in PostgreSQL. Deployed applications onto AWS infrastructure using Docker containers.
+
+Company: SoftTech Kerala
+Role: Junior Web Developer
+Duration: March 2023 – October 2023 (8 months)
+Description:
+Assisted in developing Node.js microservices and building interactive UI components in React.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Resource Management System
+Description: Developed a multi-tenant business resource tracker featuring real-time reporting, React UI, and a secure Express/PostgreSQL core.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, AWS
+
+Education:
+Degree: B.Tech in Computer Science & Engineering
+Institution: Government Model Engineering College, Kochi
+Graduation Year: 2023
+
+Certifications:
+- AWS Certified Developer – Associate

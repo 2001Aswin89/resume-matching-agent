@@ -1,0 +1,48 @@
+Candidate ID: candidate_016
+Name: Divya Sundaram
+Email: divya.sundaram.java@example.com
+Phone: +91-90000-11216
+Location: Chennai, India
+
+Professional Summary:
+Java Software Developer with 4 years of experience delivering robust microservice applications using Java, Spring Boot, Hibernate, and MySQL. Experienced in constructing REST APIs, message queuing integrations, and unit testing suites.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- MySQL
+- Hibernate
+- Maven
+- JUnit
+- Git
+
+Work Experience:
+Company: Financial Systems India
+Role: Software Engineer - Java
+Duration: October 2022 – Present (3 years 10 months)
+Description:
+Developed microservices for banking payment clearing using Java and Spring Boot. Managed database schema migrations and query execution tuning on MySQL databases.
+
+Company: Global IT Solutions
+Role: Associate Java Developer
+Duration: August 2022 – September 2022 (2 months)
+Description:
+Wrote unit test cases using JUnit and Mockito, and updated legacy Spring backend codebases.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Core Banking Transaction Module
+Description: Designed high-throughput REST APIs for fund transfers leveraging Spring Boot, Hibernate, and MySQL.
+Technologies: Java, Spring Boot, MySQL, REST APIs
+
+Education:
+Degree: B.E. in Computer Science & Engineering
+Institution: SSN College of Engineering, Chennai
+Graduation Year: 2022
+
+Certifications:
+- Oracle Certified Associate, Java SE Programmer

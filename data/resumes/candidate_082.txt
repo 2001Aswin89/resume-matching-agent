@@ -1,0 +1,48 @@
+Candidate ID: candidate_082
+Name: Meera Nambiar
+Email: meera.nambiar.fe@example.com
+Phone: +91-90000-11282
+Location: Trivandrum, India
+
+Professional Summary:
+Frontend Engineer with 3 years of experience crafting dynamic, high-performance web applications using React, Next.js, and TypeScript. Expert in state management with Redux Toolkit and layout design using Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: WebWave Digital
+Role: Frontend Engineer
+Duration: August 2023 – Present (3 years 0 months)
+Description:
+Built customer-facing web interfaces using React and Next.js. Optimized dynamic pages for high performance and engineered responsive components with Tailwind CSS.
+
+Company: Pixel Studio
+Role: Junior Web Developer
+Duration: June 2023 – July 2023 (1 month)
+Description:
+Converted UI mockups into responsive HTML/CSS pages and integrated basic React components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Telehealth Patient Portal
+Description: Created a responsive web app using Next.js, React, and Tailwind CSS allowing users to schedule appointments and view diagnostic reports.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

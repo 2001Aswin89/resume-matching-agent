@@ -1,0 +1,45 @@
+Candidate ID: candidate_059
+Name: Shalini Kapoor
+Email: shalini.kapoor.kw@example.com
+Phone: +91-90000-11259
+Location: Delhi, India
+
+Professional Summary:
+IT Infrastructure Project Manager listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL on profile resume. Experienced in managing cross-functional IT deliverables and vendor SLAs, but lacks direct hands-on software development experience.
+
+Skills:
+- Project Management
+- IT Governance
+- Vendor Management
+- Python (Basic)
+- HTML (Basic)
+- Agile / Scrum
+
+Work Experience:
+Company: Global IT Solutions
+Role: IT Project Manager
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Oversees enterprise migration projects covering AWS infrastructure, Docker/Kubernetes container management, and PostgreSQL database updates. Facilitated daily standups and sprint planning sessions.
+
+Company: Enterprise Systems Ltd
+Role: Associate Project Coordinator
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Tracked project timelines, documented operational workflows, and managed client status reports.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Cloud Migration Tracking Tool
+Description: Defined software requirements and user acceptance criteria for an internal migration tracking dashboard.
+Technologies: Project Management, Agile
+
+Education:
+Degree: B.Sc in Information Technology
+Institution: Delhi University
+Graduation Year: 2020
+
+Certifications:
+- Project Management Professional (PMP)

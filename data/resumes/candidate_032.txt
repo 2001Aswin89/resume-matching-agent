@@ -1,0 +1,48 @@
+Candidate ID: candidate_032
+Name: Megha Shah
+Email: megha.shah.fe@example.com
+Phone: +91-90000-11232
+Location: Ahmedabad, India
+
+Professional Summary:
+Frontend Engineer with 3 years of experience specializing in React, Next.js, and modern UI frameworks. Proven track record in building responsive, stateful web applications, integrating complex REST APIs, and implementing clean design systems.
+
+Skills:
+- React
+- Next.js
+- JavaScript
+- TypeScript
+- HTML5 / CSS3
+- Tailwind CSS
+- Redux
+- REST APIs
+- Git
+
+Work Experience:
+Company: WebMatrix Infotech
+Role: Frontend Developer
+Duration: July 2023 – Present (3 years 1 month)
+Description:
+Architected dynamic single-page applications using React and Next.js. Standardized frontend component library using Tailwind CSS. Collaborated closely with UI/UX designers and backend teams to integrate REST endpoints.
+
+Company: Creative Code Labs
+Role: Junior Frontend Developer
+Duration: June 2023 – June 2023 (1 month)
+Description:
+Developed accessible web pages and converted UI mockups into responsive HTML/CSS/JavaScript components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Patient Portal
+Description: Built a healthcare dashboard using React, Next.js, and Redux for viewing patient records, medical charts, and online appointment slots.
+Technologies: React, Next.js, TypeScript, Tailwind CSS
+
+Education:
+Degree: B.E. in Information Technology
+Institution: Nirma University, Ahmedabad
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

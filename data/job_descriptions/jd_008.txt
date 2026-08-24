@@ -1,0 +1,25 @@
+Job ID: jd_008
+Job Title: Junior Software Engineer
+Company: Nexus Tech Solutions
+Location: Kochi, India (On-site)
+Experience Required: 0 – 1 years
+
+Job Summary:
+We are hiring entry-level Junior Software Engineers to join our core development team, contribute clean modular code in Python/Java, and work on relational databases.
+
+Key Responsibilities:
+- Develop core application modules in Python or Java following Object-Oriented Programming rules.
+- Write efficient SQL database scripts and maintain transactional data integrity.
+- Assist in designing web frontend elements using HTML5, CSS3, and basic JavaScript.
+- Collaborate with senior developers on testing, debugging, and software documentation.
+
+Required Skills & Qualifications:
+- 0 to 1 year of software engineering experience or relevant internship experience.
+- Solid understanding of Data Structures, Algorithms, and Object-Oriented Programming (OOP).
+- Core programming competency in Python or Java.
+- Fundamental knowledge of relational SQL databases and web technologies.
+- Graduate degree (B.Tech / B.E. / MCA) in Computer Science or related track.
+
+Preferred Qualifications:
+- Completed personal or capstone web software projects.
+- Basic familiarity with Git version control workflows.

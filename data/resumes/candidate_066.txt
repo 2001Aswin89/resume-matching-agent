@@ -1,0 +1,50 @@
+Candidate ID: candidate_066
+Name: Manoj Menon
+Email: manoj.menon.java@example.com
+Phone: +91-90000-11266
+Location: Chennai, India
+
+Professional Summary:
+Senior Java Backend Engineer with 6 years of experience building scalable backend microservices, REST APIs, and database-intensive applications using Java, Spring Boot, MySQL, and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Kafka
+- Maven
+- Git
+
+Work Experience:
+Company: FinTech Architecture Labs
+Role: Senior Java Backend Lead
+Duration: February 2023 – Present (3 years 6 months)
+Description:
+Designed enterprise microservice modules using Java and Spring Boot. Handled database design, query optimization, and schema migrations on PostgreSQL databases. Integrated Kafka messaging queues.
+
+Company: Enterprise Software Corp
+Role: Java Developer
+Duration: June 2020 – January 2023 (2 years 8 months)
+Description:
+Constructed RESTful web endpoints with Spring Boot and Hibernate. Managed database schemas in MySQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: High-Throughput Core Banking Engine
+Description: Built a transactional backend engine utilizing Java, Spring Boot, PostgreSQL, Kafka, and Docker.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Anna University (CEG Campus), Chennai
+Graduation Year: 2020
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer

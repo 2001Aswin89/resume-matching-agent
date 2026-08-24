@@ -1,0 +1,48 @@
+Candidate ID: candidate_058
+Name: Amitav Roy
+Email: amitav.roy.py@example.com
+Phone: +91-90000-11258
+Location: Kolkata, India
+
+Professional Summary:
+Backend Developer with 2 years of experience specializing in Python API development using Flask and PostgreSQL. Proficient in web service design, database migrations, and basic frontend integrations.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: Digital Edge Studios
+Role: Python Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Constructed RESTful web services in Python using Flask. Designed database schemas and managed migration scripts on PostgreSQL.
+
+Company: WebCraft Systems
+Role: Software Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted core backend teams in writing Flask application routes and creating technical API documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal Asset Tracker
+Description: Built a lightweight web backend using Flask and PostgreSQL to handle asset allocations across internal departments.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Heritage Institute of Technology, Kolkata
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)

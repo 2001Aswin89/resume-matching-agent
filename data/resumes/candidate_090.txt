@@ -1,0 +1,41 @@
+Candidate ID: candidate_090
+Name: Arvind Nair
+Email: arvind.nair.grad@example.com
+Phone: +91-90000-11290
+Location: Kochi, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core skills in backend development, relational database design, and object-oriented programming. Hands-on project experience building Python REST backends with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: ByteEdge Labs
+Role: Backend Development Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted engineering teams in constructing REST endpoints using Python and FastAPI, managing PostgreSQL schema updates, and performing unit testing.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Student Attendance Management API
+Description: Developed a REST API web backend using FastAPI and PostgreSQL database for managing university attendance records.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Model Engineering College, Thrikkakara, Kochi
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

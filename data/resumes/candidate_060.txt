@@ -1,0 +1,41 @@
+Candidate ID: candidate_060
+Name: Rohit Nair
+Email: rohit.nair.grad@example.com
+Phone: +91-90000-11260
+Location: Thiruvananthapuram, India
+
+Professional Summary:
+Enthusiastic Recent Computer Science Graduate with strong core competencies in web development, database architecture, and object-oriented programming. Hands-on project experience building Python backends with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CyberByte Systems
+Role: Backend Software Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted core developers in constructing REST API endpoints using Python and FastAPI, executing SQL scripts on PostgreSQL, and maintaining unit tests.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Digital Library Management API
+Description: Developed a REST API web service using FastAPI and PostgreSQL backend as a final-year engineering capstone project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

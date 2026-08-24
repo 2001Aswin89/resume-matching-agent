@@ -1,0 +1,25 @@
+Job ID: jd_002
+Job Title: Frontend React Developer
+Company: PixelCraft Media Solutions
+Location: Bengaluru, India (On-site)
+Experience Required: 3 – 4 years
+
+Job Summary:
+Looking for a passionate Frontend React Developer to build dynamic, accessible, and high-performance single-page web applications using React, TypeScript, and Next.js.
+
+Key Responsibilities:
+- Develop modular, reusable UI components with React, TypeScript, and modern CSS frameworks.
+- Integrate frontend client interfaces with backend RESTful endpoints.
+- Maintain high code quality through unit and component testing using Jest and React Testing Library.
+- Optimize frontend web assets for maximum cross-browser performance and accessibility.
+
+Required Skills & Qualifications:
+- 3+ years of web frontend software engineering experience with React.
+- Advanced proficiency in JavaScript (ES6+), TypeScript, HTML5, and CSS3.
+- Proven experience with state management libraries (Redux Toolkit) and Next.js.
+- Solid experience writing unit test cases using Jest or Vitest.
+- Bachelor’s degree in Computer Science or relevant technical discipline.
+
+Preferred Qualifications:
+- Experience with Tailwind CSS or UI design systems.
+- Familiarity with client-side performance monitoring.

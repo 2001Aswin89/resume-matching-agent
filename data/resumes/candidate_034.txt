@@ -1,0 +1,50 @@
+Candidate ID: candidate_034
+Name: Alok Pandey
+Email: alok.pandey.cloud@example.com
+Phone: +91-90000-11234
+Location: Noida, India
+
+Professional Summary:
+Cloud & Infrastructure Engineer with 4 years of experience specializing in AWS cloud infrastructure, container management with Docker and Kubernetes, and automated deployment pipelines via Jenkins and GitHub Actions.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- Jenkins
+- GitHub Actions
+- Linux
+- CI/CD
+- Python
+- Git
+
+Work Experience:
+Company: InfraOps Global
+Role: Senior Cloud Infrastructure Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Architected and deployed AWS cloud infrastructure using Terraform. Provisioned and maintained production EKS Kubernetes clusters. Built standardized CI/CD automated deployment pipelines using GitHub Actions.
+
+Company: NetSolutions Ltd
+Role: DevOps Specialist
+Duration: August 2022 – January 2024 (1 year 6 months)
+Description:
+Managed cloud virtual machines, configured Nginx web servers, and wrote automated Bash/Python scripts for system monitoring and backups.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Disaster Recovery Framework
+Description: Implemented automated multi-region backup and failover routines on AWS using Terraform and Python scripting.
+Technologies: AWS, Kubernetes, Terraform, Docker, CI/CD
+
+Education:
+Degree: B.Tech in Electronics and Computer Engineering
+Institution: Noida Institute of Engineering and Technology
+Graduation Year: 2022
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate

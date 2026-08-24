@@ -1,0 +1,48 @@
+Candidate ID: candidate_022
+Name: Amitav Banerjee
+Email: amitav.banerjee.fe@example.com
+Phone: +91-90000-11222
+Location: Kolkata, India
+
+Professional Summary:
+Frontend Developer with 4 years of experience specializing in React, TypeScript, and modern state management libraries. Proficient in crafting responsive web applications, integrating RESTful APIs, and implementing atomic design systems.
+
+Skills:
+- React
+- TypeScript
+- JavaScript
+- Redux
+- HTML5
+- CSS3
+- Tailwind CSS
+- REST APIs
+- Git
+
+Work Experience:
+Company: Nexa Digital Systems
+Role: Senior Frontend Developer
+Duration: January 2024 – Present (2 years 7 months)
+Description:
+Led frontend development for multi-tenant enterprise dashboards using React, TypeScript, and Redux. Reduced bundle size by 30% through code splitting and tree shaking. Conducted code reviews and maintained shared UI component libraries.
+
+Company: WebCraft Media
+Role: Frontend Engineer
+Duration: August 2022 – December 2023 (1 year 5 months)
+Description:
+Created interactive UI web components using React and Tailwind CSS based on Figma designs. Integrated backend REST APIs and handled frontend error boundary states.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Financial Analytics Dashboard
+Description: Built a real-time data visualization portal with React, TypeScript, and Chart.js featuring dynamic filtering and dark mode support.
+Technologies: React, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Heritage Institute of Technology, Kolkata
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

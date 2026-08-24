@@ -1,0 +1,51 @@
+Candidate ID: candidate_085
+Name: Aditya Roy
+Email: aditya.roy.ai@example.com
+Phone: +91-90000-11285
+Location: Kolkata, India
+
+Professional Summary:
+AI Developer with 2 years of experience specializing in Natural Language Processing, Retrieval-Augmented Generation (RAG) architectures, and LLM orchestration using Python, LangChain, and ChromaDB.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- Machine Learning
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: Cognitive Tech Systems
+Role: Generative AI Developer
+Duration: August 2024 – Present (2 years 0 months)
+Description:
+Constructed document semantic search pipelines using LangChain, ChromaDB vector stores, and OpenAI API embeddings. Wrapped processing logic into FastAPI backend endpoints.
+
+Company: DataInsight Labs
+Role: Junior Data Analyst
+Duration: January 2024 – July 2024 (7 months)
+Description:
+Cleaned unstructured datasets using Python and Pandas and authored automated SQL queries.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Smart Legal Document Search Bot
+Description: Developed a vector search Q&A application using LangChain and ChromaDB to perform semantic retrieval over corporate contracts.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Heritage Institute of Technology, Kolkata
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development

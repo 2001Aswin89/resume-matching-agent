@@ -1,0 +1,48 @@
+Candidate ID: candidate_008
+Name: Siddharth Pillai
+Email: siddharth.pillai.ai@example.com
+Phone: +91-90000-11008
+Location: Hyderabad, India
+
+Professional Summary:
+AI / LLM Application Engineer with 2 years of experience specializing in Retrieval-Augmented Generation (RAG) architectures, vector search implementations, and LLM application development using Python and LangChain.
+
+Skills:
+- Python
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- Vector Databases (ChromaDB / Pinecone)
+- REST APIs
+- FastAPI
+- Docker
+- Git
+
+Work Experience:
+Company: Cognitive Edge Systems
+Role: AI Application Developer
+Duration: October 2024 – Present (1 year 10 months)
+Description:
+Architected domain-specific RAG search workflows using Python, LangChain, and ChromaDB. Exposed generative AI orchestration pipelines through FastAPI microservices.
+
+Company: Neural Lab Analytics
+Role: Data Science Intern
+Duration: February 2024 – September 2024 (8 months)
+Description:
+Built python-based semantic extraction scripts and assisted in tuning vector similarity indices.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Document RAG Search Engine
+Description: Built a semantic QA retrieval platform leveraging Python, LangChain, ChromaDB vector indexing, and FastAPI endpoint wrapper services.
+Technologies: Python, LLMs, RAG, LangChain, ChromaDB, REST APIs, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science (Artificial Intelligence)
+Institution: International Institute of Information Technology (IIIT), Hyderabad
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development

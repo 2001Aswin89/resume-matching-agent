@@ -1,0 +1,41 @@
+Candidate ID: candidate_009
+Name: Neha Joshi
+Email: neha.joshi.grad@example.com
+Phone: +91-90000-11009
+Location: Kochi, India
+
+Professional Summary:
+Entry-Level Software Engineer with a solid foundation in core computer science principles, object-oriented programming (Python/Java), relational SQL databases, and fundamental web development concepts.
+
+Skills:
+- Python
+- Java
+- SQL
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- HTML / CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: Nexus Tech Solutions
+Role: Software Engineering Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted software development teams in writing clean Python code, executing SQL database scripts, maintaining bug fixes, and writing basic unit test suites.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Student Information & Academic Portal
+Description: Built a relational database web application utilizing Python, SQL, HTML/CSS, and basic JavaScript as a final-year capstone project.
+Technologies: Python, SQL, OOP, HTML/CSS, JavaScript, Git
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

@@ -1,0 +1,48 @@
+Candidate ID: candidate_042
+Name: Ritu Sen
+Email: ritu.sen.fe@example.com
+Phone: +91-90000-11242
+Location: Kolkata, India
+
+Professional Summary:
+Frontend Developer with 3 years of experience specializing in React, Next.js, and modern TypeScript web applications. Proficient in dynamic UI development, state management using Redux Toolkit, and styling with Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: WebTech Solutions
+Role: Frontend Engineer
+Duration: August 2023 – Present (3 years 0 months)
+Description:
+Built customer-facing web interfaces using React and Next.js. Optimized web pages to achieve high lighthouse performance scores and executed responsive UI components with Tailwind CSS.
+
+Company: Digital Craft Studio
+Role: Junior Web Developer
+Duration: June 2023 – July 2023 (1 month)
+Description:
+Converted static mockups into HTML/CSS pages and integrated basic React components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Healthcare Appointment Portal
+Description: Created a responsive web app using Next.js, React, and Tailwind CSS allowing users to browse doctors, schedule slots, and view medical reports.
+Technologies: React, Next.js, TypeScript, Tailwind CSS
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Techno Main Salt Lake, Kolkata
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

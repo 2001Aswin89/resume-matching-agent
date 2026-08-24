@@ -1,0 +1,47 @@
+Candidate ID: candidate_018
+Name: Tarun Saxena
+Email: tarun.saxena.py@example.com
+Phone: +91-90000-11218
+Location: Jaipur, India
+
+Professional Summary:
+Backend Software Developer with 2 years of experience focusing on Python API development, Flask application development, and database integrations using PostgreSQL and SQLite.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- SQLite
+- REST APIs
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: AppDynamics Studio
+Role: Python Backend Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Built lightweight microservices using Flask and PostgreSQL for web applications. Implemented database access logic and integrated third-party REST API APIs.
+
+Company: WebTech Solutions
+Role: Software Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Constructed simple CRUD web tools using Flask and SQLite databases. Conducted API testing and basic database debugging.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Order Tracking Microservice
+Description: Developed a REST API service using Python, Flask, and PostgreSQL for order processing systems.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Malaviya National Institute of Technology (MNIT), Jaipur
+Graduation Year: 2024
+
+Certifications:
+- Python Specialist Certification

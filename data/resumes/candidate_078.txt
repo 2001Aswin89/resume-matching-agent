@@ -1,0 +1,48 @@
+Candidate ID: candidate_078
+Name: Gaurav Saxena
+Email: gaurav.saxena.py@example.com
+Phone: +91-90000-11278
+Location: Noida, India
+
+Professional Summary:
+Backend Developer with 2 years of experience specializing in building lightweight microservices and REST APIs using Python, Flask, and PostgreSQL. Skilled in database schema design, SQL query creation, and API documentation.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: Digital Core Studios
+Role: Python Backend Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Constructed backend REST APIs using Python and Flask. Designed normalized database schemas and optimized SQL queries in PostgreSQL.
+
+Company: ByteCraft Tech
+Role: Junior Developer Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted core teams in building Flask API application routes and maintaining Swagger API docs.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Service Ticket Management Backend
+Description: Built a lightweight REST API service using Flask and PostgreSQL to process and catalog internal IT service tickets.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Amity University, Noida
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)

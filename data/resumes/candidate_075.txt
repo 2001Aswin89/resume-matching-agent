@@ -1,0 +1,50 @@
+Candidate ID: candidate_075
+Name: Varun Nair
+Email: varun.nair.ai@example.com
+Phone: +91-90000-11275
+Location: Kochi, India
+
+Professional Summary:
+AI Solutions Engineer with 2 years of experience specializing in NLP, Retrieval-Augmented Generation (RAG) frameworks, and vector search implementations using Python, LangChain, and ChromaDB.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: Cognitive Edge Systems
+Role: AI Backend Engineer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Architected document semantic search workflows using LangChain and ChromaDB. Exposed model processing pipelines through high-performance FastAPI microservices.
+
+Company: DataSphere Analytics
+Role: Junior Data Analyst
+Duration: February 2024 – August 2024 (7 months)
+Description:
+Authored automated SQL data extraction scripts and cleaned unstructured textual datasets using Python and Pandas.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Smart Knowledge Base API
+Description: Developed a RAG-backed Q&A application using LangChain, ChromaDB, and FastAPI to perform semantic retrieval over internal technical manuals.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Model Engineering College, Thrikkakara, Kochi
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development

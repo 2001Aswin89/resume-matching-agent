@@ -1,0 +1,48 @@
+Candidate ID: candidate_052
+Name: Anjali Iyer
+Email: anjali.iyer.fe@example.com
+Phone: +91-90000-11252
+Location: Bengaluru, India
+
+Professional Summary:
+Frontend Engineer with 4 years of experience crafting interactive, high-performance web applications using React, Next.js, and TypeScript. Expert in modular state management with Redux Toolkit and modern styling using Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: Apex Cloud Media
+Role: Senior Frontend Engineer
+Duration: January 2024 – Present (2 years 7 months)
+Description:
+Led web dashboard architecture using Next.js, React, and TypeScript. Reduced bundle sizes by 32% via dynamic imports and code splitting. Enforced consistent design patterns with Tailwind CSS.
+
+Company: WebSphere Interactive
+Role: Frontend Developer
+Duration: June 2022 – December 2023 (1 year 7 months)
+Description:
+Built dynamic UI components from Figma mockups using React and Redux Toolkit. Integrated RESTful endpoints and optimized frontend rendering speeds.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Interactive Analytics Workbench
+Description: Developed a dynamic data visualization dashboard utilizing Next.js, Tailwind CSS, and Chart.js for real-time reporting.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: RV College of Engineering, Bengaluru
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

@@ -1,0 +1,41 @@
+Candidate ID: candidate_030
+Name: Nikhil Reddy
+Email: nikhil.reddy.grad@example.com
+Phone: +91-90000-11230
+Location: Hyderabad, India
+
+Professional Summary:
+Recent Information Technology Graduate with foundational knowledge in web development, object-oriented programming, and databases. Project experience centered on building Python web applications using FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: Innovate Tech Solutions
+Role: Software Developer Intern
+Duration: January 2026 – May 2026 (5 months)
+Description:
+Assisted backend software teams with writing REST endpoints using FastAPI, executing SQL scripts on PostgreSQL, and maintaining documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Online Book Library Portal
+Description: Built a backend RESTful service using FastAPI and PostgreSQL database for managing book inventories and loans as a final project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Vasavi College of Engineering, Hyderabad
+Graduation Year: 2026
+
+Certifications:
+- Python for Everybody (Coursera)

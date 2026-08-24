@@ -1,0 +1,49 @@
+Candidate ID: candidate_043
+Name: Krunal Patel
+Email: krunal.patel.fs@example.com
+Phone: +91-90000-11243
+Location: Vadodara, India
+
+Professional Summary:
+Full-Stack Developer with 4 years of experience delivering web applications using React on the frontend and Node.js with Express on the backend, backed by PostgreSQL databases. Proficient in building secure REST APIs and containerized deployments.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: Innovate Software Labs
+Role: Full-Stack Developer
+Duration: October 2023 – Present (2 years 10 months)
+Description:
+Engineered full-stack features using React frontend and Node.js/Express APIs. Designed normalized database schemas in PostgreSQL and integrated JWT authentication workflows.
+
+Company: Enterprise Web Tech
+Role: Junior Software Developer
+Duration: July 2022 – September 2023 (1 year 3 months)
+Description:
+Maintained Node.js microservices and wrote custom database migration scripts for PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Multi-Tenant SaaS Portal
+Description: Built an end-to-end admin web platform with React, Express, and PostgreSQL featuring automated subscription billing tracking.
+Technologies: React, Node.js, Express, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Information Technology
+Institution: Maharaja Sayajirao University of Baroda
+Graduation Year: 2022
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)

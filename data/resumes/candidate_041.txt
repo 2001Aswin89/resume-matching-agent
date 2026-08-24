@@ -1,0 +1,49 @@
+Candidate ID: candidate_041
+Name: Aditya Verma
+Email: aditya.verma.py@example.com
+Phone: +91-90000-11241
+Location: Noida, India
+
+Professional Summary:
+Python Backend Developer with 2.5 years of experience building scalable backend microservices using FastAPI, Django, and PostgreSQL. Demonstrated expertise in API design, asynchronous task execution with Celery/Redis, and containerizing applications with Docker.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: CloudScale Solutions
+Role: Backend Software Engineer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Architected high-concurrency microservices utilizing FastAPI and PostgreSQL. Implemented asynchronous background workers using Celery and Redis. Containerized applications via Docker to streamline development and deployment workflows.
+
+Company: SoftTech Systems
+Role: Software Engineering Trainee
+Duration: July 2023 – February 2024 (8 months)
+Description:
+Assisted in developing RESTful endpoints using Django REST Framework. Wrote database migrations and SQL queries for PostgreSQL databases.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Payment Gateway Webhooks
+Description: Built a high-throughput event processing backend service using FastAPI, AsyncPG, and PostgreSQL to handle incoming payment status webhooks.
+Technologies: Python, FastAPI, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Jaypee Institute of Information Technology, Noida
+Graduation Year: 2023
+
+Certifications:
+- Certified Associate in Python Programming (PCAP)

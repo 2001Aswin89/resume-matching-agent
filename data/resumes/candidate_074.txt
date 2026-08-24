@@ -1,0 +1,50 @@
+Candidate ID: candidate_074
+Name: Preeti Kulkarni
+Email: preeti.k.devops@example.com
+Phone: +91-90000-11274
+Location: Pune, India
+
+Professional Summary:
+DevOps & Cloud Engineer with 4.5 years of experience managing AWS cloud infrastructure, provisioning EKS Kubernetes clusters, and creating automated CI/CD pipelines with Terraform, GitHub Actions, and Docker.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: CloudScale Infrastructure
+Role: Senior DevOps Engineer
+Duration: January 2024 – Present (2 years 7 months)
+Description:
+Provisioned production-grade AWS Kubernetes clusters using Terraform. Built modular CI/CD build pipelines using GitHub Actions to streamline microservice deployments.
+
+Company: Enterprise IT Ops
+Role: Cloud Engineer
+Duration: July 2021 – December 2023 (2 years 6 months)
+Description:
+Managed AWS EC2, S3, and RDS infrastructure setups. Containerized internal backend applications using Docker and authored automation scripts in Python.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Cloud-Native Automated Provisioning Pipeline
+Description: Built an automated infrastructure stack using AWS, Terraform, Kubernetes, and GitHub Actions to handle zero-downtime microservice updates.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.E. in Information Technology
+Institution: College of Engineering Pune (COEP)
+Graduation Year: 2021
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate

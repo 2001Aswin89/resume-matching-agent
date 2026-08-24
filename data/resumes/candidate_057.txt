@@ -1,0 +1,48 @@
+Candidate ID: candidate_057
+Name: Pooja Deshmukh
+Email: pooja.deshmukh.switch@example.com
+Phone: +91-90000-11257
+Location: Nagpur, India
+
+Professional Summary:
+Former Quality Assurance Specialist with 3.5 years of experience in manual and automated testing who transitioned into Software Engineering. Holds 1 year of practical web backend experience building apps with Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- Selenium
+- Automated Testing
+- Git
+
+Work Experience:
+Company: WebMatrix Labs
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API endpoints using Django REST Framework and PostgreSQL models. Wrote backend unit test suites for API validation.
+
+Company: QualityTech Solutions
+Role: Senior QA Engineer
+Duration: February 2022 – July 2025 (3 years 6 months)
+Description:
+Designed and executed automated web testing frameworks using Python and Selenium. Conducted API validation testing using Postman.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated QA Execution Dashboard
+Description: Created a web application using Django and PostgreSQL to collect, log, and visualize automated test run metrics.
+Technologies: Python, Django, PostgreSQL, Automated Testing
+
+Education:
+Degree: B.E. in Electronics Engineering
+Institution: Visvesvaraya National Institute of Technology (VNIT), Nagpur
+Graduation Year: 2022
+
+Certifications:
+- Complete Python Developer (Udemy)
+- ISTQB Certified Tester

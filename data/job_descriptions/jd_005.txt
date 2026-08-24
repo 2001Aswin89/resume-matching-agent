@@ -1,0 +1,25 @@
+Job ID: jd_005
+Job Title: Cloud & DevOps Engineer
+Company: CloudPulse Operations
+Location: Pune, India (Hybrid)
+Experience Required: 4 – 6 years
+
+Job Summary:
+Join our platform platform team to provision scalable AWS cloud environments via Terraform and maintain enterprise Kubernetes (EKS) container clusters.
+
+Key Responsibilities:
+- Automate cloud infrastructure lifecycle management across multi-region AWS environments using Terraform.
+- Oversee Kubernetes (EKS) cluster deployment, scaling, monitoring, and workload maintenance.
+- Construct automated, zero-downtime CI/CD build and release pipelines (GitHub Actions / Jenkins).
+- Implement cluster monitoring and alerting solutions using Prometheus and Grafana.
+
+Required Skills & Qualifications:
+- 4+ years in DevOps or Cloud Infrastructure engineering roles.
+- Expert-level command over AWS core services (VPC, EC2, IAM, EKS, S3).
+- Hands-on experience with Terraform Infrastructure-as-Code (IaC) and Kubernetes orchestration.
+- Proficiency with Docker containerization, Linux administration, and Shell/Python scripting.
+- B.E. / B.Tech in Computer Science or IT.
+
+Preferred Qualifications:
+- Certified Kubernetes Administrator (CKA).
+- AWS Certified Solutions Architect credential.

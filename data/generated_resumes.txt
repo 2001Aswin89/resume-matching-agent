@@ -1,0 +1,5390 @@
+==============================
+CANDIDATE candidate_001
+==============================
+
+Candidate ID: candidate_001
+Name: Aarav Sharma
+Email: aarav.sharma.dev@example.com
+Phone: +91-90000-11001
+Location: Noida, India
+
+Professional Summary:
+Python Backend Developer with 4 years of experience building scalable microservices, REST APIs, and background job processing pipelines using Django, FastAPI, PostgreSQL, and Docker.
+
+Skills:
+- Python
+- Django
+- FastAPI
+- PostgreSQL
+- REST APIs
+- Docker
+- Redis
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: Novus Web Systems
+Role: Senior Python Developer
+Duration: October 2023 – Present (2 years 10 months)
+Description:
+Architected high-throughput REST APIs and asynchronous task processing pipelines using FastAPI, Celery, and Redis. Optimized PostgreSQL database schemas and complex SQL queries.
+
+Company: DataTech Solutions
+Role: Backend Software Developer
+Duration: August 2022 – September 2023 (1 year 2 months)
+Description:
+Engineered backend web services with Django and PostgreSQL. Containerized application microservices using Docker for local and staging environments.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Distributed Event Notification Platform
+Description: Designed and implemented a high-performance webhook delivery microservice using FastAPI, Redis, and Celery backed by PostgreSQL.
+Technologies: Python, FastAPI, PostgreSQL, Redis, Celery, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Jaypee Institute of Information Technology, Noida
+Graduation Year: 2022
+
+Certifications:
+- PCAP – Certified Associate in Python Programming
+
+
+==============================
+CANDIDATE candidate_002
+==============================
+
+Candidate ID: candidate_002
+Name: Ananya Roy
+Email: ananya.roy.backend@example.com
+Phone: +91-90000-11002
+Location: Bengaluru, India
+
+Professional Summary:
+Python / FastAPI Backend Engineer with 3 years of experience building asynchronous RESTful microservices, integrating PostgreSQL relational databases, and deploying containerized applications to AWS.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- Docker
+- AWS
+- Redis
+- SQLAlchemy
+- REST APIs
+- Git
+- Linux
+
+Work Experience:
+Company: CloudScale Technologies
+Role: Backend Software Engineer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Developed asynchronous microservices using FastAPI and PostgreSQL. Provisioned and maintained containerized app deployments on AWS EC2 and S3 using Docker.
+
+Company: ByteWave Labs
+Role: Python Developer
+Duration: August 2023 – August 2023 (1 month)
+Description:
+Built REST API endpoints using Python and SQLAlchemy while managing relational database migrations.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Financial Data Ingestion API
+Description: Constructed a high-concurrency API service using FastAPI, SQLAlchemy, and PostgreSQL to ingest and validate third-party market data streams on AWS.
+Technologies: Python, FastAPI, PostgreSQL, AWS, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: RV College of Engineering, Bengaluru
+Graduation Year: 2023
+
+Certifications:
+- AWS Certified Developer – Associate
+
+
+==============================
+CANDIDATE candidate_003
+==============================
+
+Candidate ID: candidate_003
+Name: Rohan Verma
+Email: rohan.verma.fe@example.com
+Phone: +91-90000-11003
+Location: Bengaluru, India
+
+Professional Summary:
+Frontend Developer with 4 years of hands-on experience designing dynamic, responsive web interfaces using React, TypeScript, HTML5/CSS3, Jest, and modern client state management.
+
+Skills:
+- React
+- JavaScript
+- TypeScript
+- HTML5 / CSS3
+- REST APIs
+- Jest
+- React Testing Library
+- Next.js
+- Redux Toolkit
+- Git
+
+Work Experience:
+Company: PixelCraft Media Solutions
+Role: Frontend Software Engineer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Engineered responsive frontend single-page applications using React, TypeScript, and Next.js. Authored extensive unit and component test suites using Jest and React Testing Library.
+
+Company: WebCraft Interfaces
+Role: Junior React Developer
+Duration: August 2022 – February 2024 (1 year 7 months)
+Description:
+Developed reusable UI component libraries with React and CSS modules while integrating backend RESTful APIs.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Interactive Analytics Dashboard
+Description: Built a modular visual data dashboard with React, TypeScript, and Tailwind CSS, maintaining 85%+ automated test coverage via Jest.
+Technologies: React, TypeScript, Next.js, Jest, REST APIs
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_004
+==============================
+
+Candidate ID: candidate_004
+Name: Priyansh Mehta
+Email: priyansh.mehta.fs@example.com
+Phone: +91-90000-11004
+Location: Ahmedabad, India
+
+Professional Summary:
+Full-Stack Developer with 2.5 years of experience delivering full-stack web applications using React on the frontend and Node.js with Express and PostgreSQL on the backend, alongside Docker workflows.
+
+Skills:
+- React
+- Node.js
+- Express
+- PostgreSQL
+- TypeScript
+- Docker
+- REST APIs
+- JWT
+- Git
+
+Work Experience:
+Company: Synthetix Software Labs
+Role: Full-Stack Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Built full-stack features using React, Node.js, and Express. Designed relational database schemas in PostgreSQL and packaged applications with Docker containers.
+
+Company: Digital Wave Solutions
+Role: Associate Software Developer
+Duration: March 2024 – January 2024 (0 months)
+Description:
+Assisted in developing Express API middleware, JWT authentication controllers, and client UI components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: SaaS Commerce Portal Workspace
+Description: Engineered an end-to-end full-stack portal using React, Express, PostgreSQL, and Docker container automation.
+Technologies: React, Node.js, Express, PostgreSQL, TypeScript, Docker
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Nirma University, Ahmedabad
+Graduation Year: 2023
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)
+
+
+==============================
+CANDIDATE candidate_005
+==============================
+
+Candidate ID: candidate_005
+Name: Vikramaditya Deshmukh
+Email: vikram.deshmukh.java@example.com
+Phone: +91-90000-11005
+Location: Mumbai, India
+
+Professional Summary:
+Senior Java Backend Engineer with 6 years of experience architecting enterprise microservices, handling transactional PostgreSQL/MySQL databases, and integrating Apache Kafka event streams.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- PostgreSQL
+- MySQL
+- REST APIs
+- Apache Kafka
+- Hibernate
+- Docker
+- Git
+
+Work Experience:
+Company: CoreScale Financial Technologies
+Role: Lead Java Developer
+Duration: January 2023 – Present (3 years 7 months)
+Description:
+Architected mission-critical microservices using Java 17 and Spring Boot. Managed database performance tuning on PostgreSQL and integrated high-throughput Kafka message queues.
+
+Company: Enterprise Software Corp
+Role: Java Backend Engineer
+Duration: July 2020 – December 2022 (2 years 6 months)
+Description:
+Developed REST API services and optimized relational entity models using Java, Spring Boot, and MySQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Banking Payment Gateway
+Description: Built high-concurrency transactional backend microservices using Java, Spring Boot, PostgreSQL, and Kafka.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Kafka, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Veermata Jijabai Technological Institute (VJTI), Mumbai
+Graduation Year: 2020
+
+Certifications:
+- Oracle Certified Professional, Java SE 17 Developer
+
+
+==============================
+CANDIDATE candidate_006
+==============================
+
+Candidate ID: candidate_006
+Name: Rajesh Kulkarni
+Email: rajesh.kulkarni.ops@example.com
+Phone: +91-90000-11006
+Location: Pune, India
+
+Professional Summary:
+Cloud & DevOps Engineer with 5.5 years of experience provisioning AWS cloud infrastructure using Terraform, managing production Kubernetes EKS clusters, and constructing CI/CD deployment pipelines.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes (EKS)
+- Terraform
+- CI/CD (GitHub Actions / Jenkins)
+- Linux
+- Python
+- Helm
+- Prometheus
+- Git
+
+Work Experience:
+Company: CloudPulse Operations
+Role: Principal Cloud & DevOps Engineer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Automated multi-region AWS infrastructure provisioning using Terraform. Managed Kubernetes clusters and built automated zero-downtime CI/CD pipelines via GitHub Actions.
+
+Company: InfraTech Solutions
+Role: DevOps Engineer
+Duration: May 2021 – October 2023 (2 years 6 months)
+Description:
+Containerized microservice workloads with Docker and managed AWS EC2, VPC, and S3 core cloud assets.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Infrastructure-as-Code & EKS Pipeline Automation
+Description: Constructed an automated cloud platform pipeline utilizing AWS, Terraform, Kubernetes EKS, and GitHub Actions.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions, Linux
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: College of Engineering Pune (COEP)
+Graduation Year: 2021
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate
+
+
+==============================
+CANDIDATE candidate_007
+==============================
+
+Candidate ID: candidate_007
+Name: Divya Nambiar
+Email: divya.nambiar.ml@example.com
+Phone: +91-90000-11007
+Location: Chennai, India
+
+Professional Summary:
+Data / ML Engineer with 3 years of experience building automated ETL data processing pipelines, engineering statistical features with Python, Pandas, and NumPy, and executing analytical SQL queries.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- Machine Learning (Scikit-Learn)
+- Apache Spark (PySpark)
+- PostgreSQL
+- Airflow
+- Git
+
+Work Experience:
+Company: DataVanguard Analytics
+Role: Data / ML Engineer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Constructed scalable PySpark and Airflow data pipelines. Built machine learning feature transformations and predictive models using Python, Pandas, NumPy, and Scikit-Learn.
+
+Company: InfoMetrics Tech
+Role: Junior Data Analyst
+Duration: July 2023 – August 2024 (1 year 2 months)
+Description:
+Authored complex SQL queries in PostgreSQL and automated repetitive data cleanup scripts with Python.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Predictive Customer Churn Pipeline
+Description: Built an automated end-to-end data pipeline processing dataset features via Pandas and PySpark, serving ML inference endpoints over PostgreSQL.
+Technologies: Python, SQL, Pandas, NumPy, Scikit-Learn, PySpark, PostgreSQL
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Anna University, Chennai
+Graduation Year: 2023
+
+Certifications:
+- AWS Certified Data Engineer – Associate
+
+
+==============================
+CANDIDATE candidate_008
+==============================
+
+Candidate ID: candidate_008
+Name: Siddharth Pillai
+Email: siddharth.pillai.ai@example.com
+Phone: +91-90000-11008
+Location: Hyderabad, India
+
+Professional Summary:
+AI / LLM Application Engineer with 2 years of experience specializing in Retrieval-Augmented Generation (RAG) architectures, vector search implementations, and LLM application development using Python and LangChain.
+
+Skills:
+- Python
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- Vector Databases (ChromaDB / Pinecone)
+- REST APIs
+- FastAPI
+- Docker
+- Git
+
+Work Experience:
+Company: Cognitive Edge Systems
+Role: AI Application Developer
+Duration: October 2024 – Present (1 year 10 months)
+Description:
+Architected domain-specific RAG search workflows using Python, LangChain, and ChromaDB. Exposed generative AI orchestration pipelines through FastAPI microservices.
+
+Company: Neural Lab Analytics
+Role: Data Science Intern
+Duration: February 2024 – September 2024 (8 months)
+Description:
+Built python-based semantic extraction scripts and assisted in tuning vector similarity indices.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Document RAG Search Engine
+Description: Built a semantic QA retrieval platform leveraging Python, LangChain, ChromaDB vector indexing, and FastAPI endpoint wrapper services.
+Technologies: Python, LLMs, RAG, LangChain, ChromaDB, REST APIs, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science (Artificial Intelligence)
+Institution: International Institute of Information Technology (IIIT), Hyderabad
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development
+
+
+==============================
+CANDIDATE candidate_009
+==============================
+
+Candidate ID: candidate_009
+Name: Neha Joshi
+Email: neha.joshi.grad@example.com
+Phone: +91-90000-11009
+Location: Kochi, India
+
+Professional Summary:
+Entry-Level Software Engineer with a solid foundation in core computer science principles, object-oriented programming (Python/Java), relational SQL databases, and fundamental web development concepts.
+
+Skills:
+- Python
+- Java
+- SQL
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- HTML / CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: Nexus Tech Solutions
+Role: Software Engineering Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted software development teams in writing clean Python code, executing SQL database scripts, maintaining bug fixes, and writing basic unit test suites.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Student Information & Academic Portal
+Description: Built a relational database web application utilizing Python, SQL, HTML/CSS, and basic JavaScript as a final-year capstone project.
+Technologies: Python, SQL, OOP, HTML/CSS, JavaScript, Git
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)
+
+
+==============================
+CANDIDATE candidate_010
+==============================
+
+Candidate ID: candidate_010
+Name: Amitav Ranganathan
+Email: amitav.r.platform@example.com
+Phone: +91-90000-11010
+Location: Pune, India
+
+Professional Summary:
+Versatile Full-Stack Platform Engineer with 4.5 years of experience spanning Python backend microservices, AWS cloud infrastructure, PostgreSQL database design, and light frontend interface development in React.
+
+Skills:
+- Python
+- PostgreSQL
+- AWS (EC2, S3, RDS)
+- Docker
+- REST APIs
+- SQL
+- React
+- JavaScript
+- Git
+
+Work Experience:
+Company: Omniconnect Enterprise Systems
+Role: Senior Platform Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Architected internal developer tools, backend Python APIs, and PostgreSQL database models. Managed Docker containers and deployed operational monitoring assets to AWS.
+
+Company: DataBridge Systems
+Role: Software Engineer
+Duration: October 2021 – January 2024 (2 years 4 months)
+Description:
+Engineered Python web services, wrote optimized SQL analytical scripts, and built lightweight React client management interfaces.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Cloud Telemetry & Developer Workspace
+Description: Developed a unified system management platform utilizing Python, PostgreSQL, Docker, AWS infrastructure, and React dashboard components.
+Technologies: Python, PostgreSQL, AWS, Docker, REST APIs, SQL, React
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Savitribai Phule Pune University
+Graduation Year: 2021
+
+Certifications:
+- AWS Certified Solutions Architect – Associate
+==============================
+CANDIDATE candidate_011
+==============================
+
+Candidate ID: candidate_011
+Name: Rohan Joshi
+Email: rohan.joshi.dev@example.com
+Phone: +91-90000-11211
+Location: Bengaluru, India
+
+Professional Summary:
+Python Backend Developer with 3 years of experience specializing in high-performance web APIs using FastAPI and Django. Proven track record in relational database design with PostgreSQL, cache layer integration with Redis, and containerized deployments using Docker and AWS.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- AWS (EC2, S3)
+- Git
+- CI/CD
+
+Work Experience:
+Company: TechStack Innovations
+Role: Backend Developer
+Duration: August 2023 – Present (3 years 0 months)
+Description:
+Designed and implemented async microservices using FastAPI and PostgreSQL. Integrated Redis caching to reduce database read pressure on high-traffic endpoints by 40%. Managed CI/CD deployment pipelines using GitHub Actions to AWS EC2 instances.
+
+Company: DataByte Solutions
+Role: Junior Python Developer
+Duration: June 2023 – July 2023 (2 months)
+Description:
+Assisted in developing RESTful endpoints using Django REST framework and writing PostgreSQL migration scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-time Notification Engine
+Description: Built a lightweight async notification dispatch engine using FastAPI, Redis pub/sub, and PostgreSQL for logging user preferences.
+Technologies: Python, FastAPI, Redis, PostgreSQL, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2023
+
+Certifications:
+- AWS Certified Developer – Associate
+
+
+==============================
+CANDIDATE candidate_012
+==============================
+
+Candidate ID: candidate_012
+Name: Neha Kapoor
+Email: neha.kapoor.react@example.com
+Phone: +91-90000-11212
+Location: Delhi NCR, India
+
+Professional Summary:
+Frontend Engineer with 3.5 years of experience building modern, accessible, and performant web interfaces using React, Redux, and TypeScript. Proficient in web performance optimization, responsive styling with Tailwind CSS, and REST API consumption.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Redux / Redux Toolkit
+- Next.js
+- HTML5 / CSS3
+- Tailwind CSS
+- REST APIs
+- Git
+
+Work Experience:
+Company: Urban Scale Media
+Role: Frontend Developer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Engineered single-page client applications using React and TypeScript. Re-architected global state management with Redux Toolkit, improving app rendering speeds. Collaborated with product teams to enforce accessibility (WCAG) guidelines.
+
+Company: BrightWeb Tech
+Role: Junior Frontend Developer
+Duration: March 2023 – October 2023 (8 months)
+Description:
+Developed UI components from Figma designs using React and CSS modules. Performed cross-browser testing and optimized web assets.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Commerce Web Portal
+Description: Built a responsive storefront using Next.js and React with server-side rendering for optimal SEO and fast load performance.
+Technologies: React, Next.js, TypeScript, Tailwind CSS
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Delhi Technological University (DTU)
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_013
+==============================
+
+Candidate ID: candidate_013
+Name: Manish Kumar
+Email: manish.kumar.fs@example.com
+Phone: +91-90000-11213
+Location: Noida, India
+
+Professional Summary:
+Full-Stack Engineer with 2 years of professional experience building web applications with Node.js, Express, React, and PostgreSQL. Familiar with RESTful API integration, JWT authentication, and basic Docker containerization.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- PostgreSQL
+- REST APIs
+- JWT
+- HTML/CSS
+- Docker
+- Git
+
+Work Experience:
+Company: CloudNative Apps
+Role: Full-Stack Developer
+Duration: August 2024 – Present (2 years 0 months)
+Description:
+Developed REST API services in Node.js/Express and dynamic frontend interfaces using React. Designed normalized database tables in PostgreSQL and implemented user auth with JWT.
+
+Company: CoreTech Labs
+Role: Web Development Intern
+Duration: February 2024 – July 2024 (6 months)
+Description:
+Assisted backend developers with endpoint testing and minor UI updates in React applications.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Task Collaboration Board
+Description: Built a full-stack Kanban board using React for frontend, Node.js and Express for backend services, backed by PostgreSQL.
+Technologies: React, Node.js, Express, PostgreSQL, JWT
+
+Education:
+Degree: B.C.A. (Bachelor of Computer Applications)
+Institution: Amity University, Noida
+Graduation Year: 2024
+
+Certifications:
+- FreeCodeCamp Full Stack Developer Certification
+
+
+==============================
+CANDIDATE candidate_014
+==============================
+
+Candidate ID: candidate_014
+Name: Pooja Hegde
+Email: pooja.hegde.cloud@example.com
+Phone: +91-90000-11214
+Location: Bengaluru, India
+
+Professional Summary:
+Senior Cloud Architect & DevOps Specialist with 7+ years of expertise in designing cloud-native infrastructure, managing Kubernetes production clusters, and constructing secure CI/CD pipelines across AWS and GCP environments.
+
+Skills:
+- AWS
+- GCP
+- Docker
+- Kubernetes
+- Terraform
+- Helm
+- GitHub Actions
+- Jenkins
+- Linux
+- Python
+- CI/CD
+
+Work Experience:
+Company: Enterprise Cloud Systems
+Role: Principal Cloud Engineer
+Duration: January 2022 – Present (4 years 7 months)
+Description:
+Architected enterprise-grade multi-tenant EKS and GKE Kubernetes clusters. Automated infrastructure provisioning using Terraform and standardized container deployments across 30+ microservices. Reduced monthly cloud expenditure by 28%.
+
+Company: Infrastructure Ops Inc
+Role: Senior DevOps Engineer
+Duration: June 2019 – December 2021 (2 years 7 months)
+Description:
+Created automated build pipelines via Jenkins and GitHub Actions. Implemented cluster security scanning, logging with ELK Stack, and Prometheus monitoring.
+
+Company: CyberTech Solutions
+Role: System Engineer
+Duration: July 2017 – May 2019 (1 year 11 months)
+Description:
+Administered Linux server environments, wrote automation shell scripts, and maintained network security protocols.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Zero-Downtime Deployment Framework
+Description: Built a standardized GitOps deployment workflow using Kubernetes, Helm, ArgoCD, and AWS infrastructure to allow seamless updates.
+Technologies: AWS, Kubernetes, Terraform, Docker, GitHub Actions
+
+Education:
+Degree: B.E. in Computer Science
+Institution: RV College of Engineering, Bengaluru
+Graduation Year: 2017
+
+Certifications:
+- AWS Certified Solutions Architect – Professional
+- Certified Kubernetes Administrator (CKA)
+
+
+==============================
+CANDIDATE candidate_015
+==============================
+
+Candidate ID: candidate_015
+Name: Aditya Rao
+Email: aditya.rao.ml@example.com
+Phone: +91-90000-11215
+Location: Hyderabad, India
+
+Professional Summary:
+AI & Data Engineer with 3 years of hands-on experience in implementing Machine Learning pipelines, NLP algorithms, and Generative AI applications using Python, LangChain, RAG frameworks, and ChromaDB.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- Machine Learning
+- NLP
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: Neural Tech Analytics
+Role: AI Solution Engineer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Designed and deployed Retrieval-Augmented Generation (RAG) systems integrating LangChain and ChromaDB vector search for domain-specific document search. Developed FastAPI wrapping endpoints to expose LLM applications to client applications.
+
+Company: DataSphere Insights
+Role: Junior Data Scientist
+Duration: August 2023 – August 2023 (1 month)
+Description:
+Performed data prep, text cleaning, and baseline sentiment analysis model training in Python using Pandas and Scikit-Learn.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Knowledge Assistant
+Description: Developed a conversational interface querying technical manuals via ChromaDB vector index and LangChain pipelines.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Artificial Intelligence & Data Science
+Institution: IIT Hyderabad
+Graduation Year: 2023
+
+Certifications:
+- DeepLearning.AI Generative AI with LLMs
+
+
+==============================
+CANDIDATE candidate_016
+==============================
+
+Candidate ID: candidate_016
+Name: Divya Sundaram
+Email: divya.sundaram.java@example.com
+Phone: +91-90000-11216
+Location: Chennai, India
+
+Professional Summary:
+Java Software Developer with 4 years of experience delivering robust microservice applications using Java, Spring Boot, Hibernate, and MySQL. Experienced in constructing REST APIs, message queuing integrations, and unit testing suites.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- MySQL
+- Hibernate
+- Maven
+- JUnit
+- Git
+
+Work Experience:
+Company: Financial Systems India
+Role: Software Engineer - Java
+Duration: October 2022 – Present (3 years 10 months)
+Description:
+Developed microservices for banking payment clearing using Java and Spring Boot. Managed database schema migrations and query execution tuning on MySQL databases.
+
+Company: Global IT Solutions
+Role: Associate Java Developer
+Duration: August 2022 – September 2022 (2 months)
+Description:
+Wrote unit test cases using JUnit and Mockito, and updated legacy Spring backend codebases.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Core Banking Transaction Module
+Description: Designed high-throughput REST APIs for fund transfers leveraging Spring Boot, Hibernate, and MySQL.
+Technologies: Java, Spring Boot, MySQL, REST APIs
+
+Education:
+Degree: B.E. in Computer Science & Engineering
+Institution: SSN College of Engineering, Chennai
+Graduation Year: 2022
+
+Certifications:
+- Oracle Certified Associate, Java SE Programmer
+
+
+==============================
+CANDIDATE candidate_017
+==============================
+
+Candidate ID: candidate_017
+Name: Rajesh Menon
+Email: rajesh.menon.switch@example.com
+Phone: +91-90000-11217
+Location: Trivandrum, India
+
+Professional Summary:
+Former QA Engineer with 4 years of manual and automation testing background who transitioned into Python Backend Development. Holds 1 year of practical backend experience writing Django microservices and executing SQL database queries.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- Selenium
+- Automated Testing
+- Git
+
+Work Experience:
+Company: TechLogix Systems
+Role: Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API modules using Django REST Framework and PostgreSQL for customer management modules. Wrote unit tests for backend API routes.
+
+Company: QualityFirst Labs
+Role: Senior QA Automation Engineer
+Duration: June 2021 – July 2025 (4 years 2 months)
+Description:
+Automated web testing frameworks using Python and Selenium. Conducted API testing with Postman and maintained regression test suites.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Test Report Portal
+Description: Built a internal reporting web application in Django and PostgreSQL that logs automated QA run runs and outputs analytics.
+Technologies: Python, Django, PostgreSQL, Automated Testing
+
+Education:
+Degree: B.Tech in Electronics & Communication
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2021
+
+Certifications:
+- ISTQB Certified Tester
+- Python Developer Certification (Coursera)
+
+
+==============================
+CANDIDATE candidate_018
+==============================
+
+Candidate ID: candidate_018
+Name: Tarun Saxena
+Email: tarun.saxena.py@example.com
+Phone: +91-90000-11218
+Location: Jaipur, India
+
+Professional Summary:
+Backend Software Developer with 2 years of experience focusing on Python API development, Flask application development, and database integrations using PostgreSQL and SQLite.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- SQLite
+- REST APIs
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: AppDynamics Studio
+Role: Python Backend Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Built lightweight microservices using Flask and PostgreSQL for web applications. Implemented database access logic and integrated third-party REST API APIs.
+
+Company: WebTech Solutions
+Role: Software Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Constructed simple CRUD web tools using Flask and SQLite databases. Conducted API testing and basic database debugging.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Order Tracking Microservice
+Description: Developed a REST API service using Python, Flask, and PostgreSQL for order processing systems.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Malaviya National Institute of Technology (MNIT), Jaipur
+Graduation Year: 2024
+
+Certifications:
+- Python Specialist Certification
+
+
+==============================
+CANDIDATE candidate_019
+==============================
+
+Candidate ID: candidate_019
+Name: Simran Bhatia
+Email: simran.bhatia.kw@example.com
+Phone: +91-90000-11219
+Location: Chandigarh, India
+
+Professional Summary:
+Technical Recruiter and HR Operations Coordinator listing technical keywords including React, Node.js, Python, PostgreSQL, and Cloud Computing on profile resume. Experienced in candidate sourcing and technical screening, though lacks hands-on engineering production experience.
+
+Skills:
+- Technical Sourcing
+- HR Operations
+- Python (Basic)
+- HTML/CSS (Basic)
+- Candidate Screening
+- SQL (Basic)
+
+Work Experience:
+Company: Global Talent Partners
+Role: Senior IT Recruiter
+Duration: March 2023 – Present (3 years 5 months)
+Description:
+Sourced software engineering profiles across React, Node.js, Python, AWS, and PostgreSQL technologies. Screened candidate resumes for key technical skills and conducted preliminary HR interviews.
+
+Company: Workforce Tech
+Role: HR Assistant
+Duration: July 2021 – February 2023 (1 year 8 months)
+Description:
+Managed onboarding documentation and recruitment tracking databases. Updated internal HR web pages using basic HTML/CSS.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal HR Applicant Portal
+Description: Configured internal recruitment tracking board and documented user requirements for dev team.
+Technologies: HTML, Basic SQL
+
+Education:
+Degree: B.B.A. (Bachelor of Business Administration)
+Institution: Panjab University
+Graduation Year: 2021
+
+Certifications:
+- Certified HR Professional
+
+
+==============================
+CANDIDATE candidate_020
+==============================
+
+Candidate ID: candidate_020
+Name: Harsh Vardhan
+Email: harsh.vardhan.grad@example.com
+Phone: +91-90000-11220
+Location: Indore, India
+
+Professional Summary:
+Enthusiastic Recent Computer Science Graduate with strong core fundamentals in object-oriented programming, data structures, and database design. Hands-on experience developing web projects using Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- PostgreSQL
+- SQL
+- JavaScript
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: SoftCore Systems
+Role: Python Developer Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted core dev team in implementing Django REST APIs, writing basic SQL queries on PostgreSQL, and debugging frontend UI components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Campus Event Portal
+Description: Created a full web portal using Django framework and PostgreSQL database to manage campus event registrations.
+Technologies: Python, Django, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science & Engineering
+Institution: IPS Academy, Indore
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)
+
+==============================
+CANDIDATE candidate_021
+==============================
+
+Candidate ID: candidate_021
+Name: Priya Varma
+Email: priya.varma.pydev@example.com
+Phone: +91-90000-11221
+Location: Kochi, India
+
+Professional Summary:
+Python Developer with 2.5 years of experience building microservices and web backends using FastAPI, Django, and PostgreSQL. Adept at database schema design, containerizing services with Docker, and setting up automated CI/CD workflows using GitHub Actions.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Docker
+- GitHub Actions
+- REST APIs
+- Redis
+- Git
+
+Work Experience:
+Company: TechVanguard Labs
+Role: Python Software Engineer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Designed and deployed async backend microservices using FastAPI and PostgreSQL. Streamlined local and staging environment workflows using Docker containers. Implemented automated testing pipelines via GitHub Actions.
+
+Company: SoftCell Solutions
+Role: Junior Software Trainee
+Duration: February 2024 – February 2024 (1 month)
+Description:
+Supported backend developers in writing basic SQL queries and updating internal API documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Fleet Tracking API
+Description: Developed a high-throughput location-tracking REST API using FastAPI, AsyncPG, and PostgreSQL with a Redis caching layer.
+Technologies: Python, FastAPI, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2023
+
+Certifications:
+- Certified Associate in Python Programming (PCAP)
+
+
+==============================
+CANDIDATE candidate_022
+==============================
+
+Candidate ID: candidate_022
+Name: Amitav Banerjee
+Email: amitav.banerjee.fe@example.com
+Phone: +91-90000-11222
+Location: Kolkata, India
+
+Professional Summary:
+Frontend Developer with 4 years of experience specializing in React, TypeScript, and modern state management libraries. Proficient in crafting responsive web applications, integrating RESTful APIs, and implementing atomic design systems.
+
+Skills:
+- React
+- TypeScript
+- JavaScript
+- Redux
+- HTML5
+- CSS3
+- Tailwind CSS
+- REST APIs
+- Git
+
+Work Experience:
+Company: Nexa Digital Systems
+Role: Senior Frontend Developer
+Duration: January 2024 – Present (2 years 7 months)
+Description:
+Led frontend development for multi-tenant enterprise dashboards using React, TypeScript, and Redux. Reduced bundle size by 30% through code splitting and tree shaking. Conducted code reviews and maintained shared UI component libraries.
+
+Company: WebCraft Media
+Role: Frontend Engineer
+Duration: August 2022 – December 2023 (1 year 5 months)
+Description:
+Created interactive UI web components using React and Tailwind CSS based on Figma designs. Integrated backend REST APIs and handled frontend error boundary states.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Financial Analytics Dashboard
+Description: Built a real-time data visualization portal with React, TypeScript, and Chart.js featuring dynamic filtering and dark mode support.
+Technologies: React, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Heritage Institute of Technology, Kolkata
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_023
+==============================
+
+Candidate ID: candidate_023
+Name: Kirti Sundaram
+Email: kirti.sundaram.fullstack@example.com
+Phone: +91-90000-11223
+Location: Coimbatore, India
+
+Professional Summary:
+Full-Stack Engineer with 3 years of experience developing end-to-end web applications utilizing React on the frontend and Node.js with Express on the backend, backed by PostgreSQL databases. Familiar with Docker and RESTful API design.
+
+Skills:
+- JavaScript
+- React
+- Node.js
+- Express
+- PostgreSQL
+- REST APIs
+- HTML/CSS
+- Docker
+- Git
+
+Work Experience:
+Company: Enterprise App Studio
+Role: Full-Stack Engineer
+Duration: July 2023 – Present (3 years 1 month)
+Description:
+Architected customer-facing portals using React for front-end interface and Node.js/Express for server backend. Created relational database models in PostgreSQL and implemented containerized deployments with Docker.
+
+Company: DataLogix Tech
+Role: Software Intern
+Duration: January 2023 – June 2023 (6 months)
+Description:
+Assisted in constructing Express REST APIs and maintaining backend PostgreSQL database scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Customer Support Ticketing System
+Description: Developed a full-stack ticketing platform featuring role-based authentication, interactive ticket tracking in React, and PostgreSQL storage.
+Technologies: React, Node.js, Express, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: PSG College of Technology, Coimbatore
+Graduation Year: 2023
+
+Certifications:
+- FreeCodeCamp Full Stack Developer Certification
+
+
+==============================
+CANDIDATE candidate_024
+==============================
+
+Candidate ID: candidate_024
+Name: Gaurav Mehra
+Email: gaurav.mehra.devops@example.com
+Phone: +91-90000-11224
+Location: Delhi, India
+
+Professional Summary:
+DevOps & Infrastructure Engineer with 4 years of experience automating cloud operations on AWS using Terraform, Docker, Kubernetes, and CI/CD tools. Expert in container orchestrations and server management on Linux environments.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Jenkins
+- GitHub Actions
+- CI/CD
+- Linux
+- Terraform
+- Python
+- Git
+
+Work Experience:
+Company: CloudScale Infrastructure
+Role: DevOps Lead Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Designed enterprise CI/CD deployment pipelines using Jenkins and GitHub Actions. Automated provisioning of AWS EKS clusters using Terraform modules. Implemented centralized monitoring via Prometheus and Grafana.
+
+Company: Systems Core Ops
+Role: Cloud Administrator
+Duration: August 2022 – January 2024 (1 year 6 months)
+Description:
+Managed AWS EC2, S3, and RDS resources. Containerized legacy monolith applications using Docker and authored infrastructure runbooks.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Infrastructure Automation Platform
+Description: Built an automated pipeline deploying multi-environment infrastructure on AWS with Terraform, Kubernetes, and GitHub Actions.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.Tech in Computer Engineering
+Institution: Jamia Millia Islamia, New Delhi
+Graduation Year: 2022
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate
+
+
+==============================
+CANDIDATE candidate_025
+==============================
+
+Candidate ID: candidate_025
+Name: Shalini Ranganathan
+Email: shalini.r.ai@example.com
+Phone: +91-90000-11225
+Location: Bengaluru, India
+
+Professional Summary:
+AI Research Engineer with 1.5 years of experience developing Generative AI applications, RAG pipelines, and NLP solutions using Python, LangChain, and ChromaDB. Proficient in vector search techniques and LLM fine-tuning.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- Machine Learning
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- Git
+
+Work Experience:
+Company: DeepMind Analytics Studio
+Role: AI Software Engineer
+Duration: March 2025 – Present (1 year 5 months)
+Description:
+Developed retrieval-augmented generation pipelines using LangChain, ChromaDB, and OpenAI APIs for enterprise document search. Engineered data preprocessing routines using Python and Pandas.
+
+Company: DataSphere Systems
+Role: Data Trainee
+Duration: July 2024 – February 2025 (8 months)
+Description:
+Executed exploratory data analysis and built SQL data extraction scripts for machine learning models.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Legal Document Query Assistant
+Description: Built a RAG-backed Q&A engine using ChromaDB vector database and LangChain framework to analyze dense legal contracts.
+Technologies: Python, LangChain, RAG, ChromaDB, SQL
+
+Education:
+Degree: M.Tech in Data Science
+Institution: IISc Bengaluru
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI Building Systems with ChatGPT API
+
+
+==============================
+CANDIDATE candidate_026
+==============================
+
+Candidate ID: candidate_026
+Name: Deepak Kulkarni
+Email: deepak.kulkarni.java@example.com
+Phone: +91-90000-11226
+Location: Pune, India
+
+Professional Summary:
+Backend Java Engineer with 5 years of enterprise application development experience utilizing Java, Spring Boot, Microservices, and REST APIs. Strong background in relational database architecture with MySQL and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- MySQL
+- PostgreSQL
+- Docker
+- Kafka
+- Git
+
+Work Experience:
+Company: Global Banking Tech Solutions
+Role: Senior Java Developer
+Duration: June 2023 – Present (3 years 2 months)
+Description:
+Architected enterprise microservices utilizing Java and Spring Boot. Managed database schema optimization for high-concurrency PostgreSQL databases. Integrated Kafka message queues for asynchronous data processing.
+
+Company: Infotech Enterprise Labs
+Role: Java Developer
+Duration: July 2021 – May 2023 (1 year 11 months)
+Description:
+Developed REST API modules for internal business systems using Spring Boot and Hibernate. Conducted unit testing and integration testing using JUnit.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: High-Speed Payment Routing Service
+Description: Designed a resilient microservice architecture for transactional payment handling leveraging Java, Spring Boot, MySQL, and Docker.
+Technologies: Java, Spring Boot, Microservices, MySQL, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Vishwakarma Institute of Technology, Pune
+Graduation Year: 2021
+
+Certifications:
+- Oracle Certified Professional: Java SE 11 Developer
+
+
+==============================
+CANDIDATE candidate_027
+==============================
+
+Candidate ID: candidate_027
+Name: Nidhi Agarwal
+Email: nidhi.agarwal.switch@example.com
+Phone: +91-90000-11227
+Location: Lucknow, India
+
+Professional Summary:
+Former Data Analyst with 3 years of experience in data visualization and reporting who transitioned into Web Backend Engineering. Holds 1 year of software experience building web applications using Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- PostgreSQL
+- SQL
+- Pandas
+- REST APIs
+- HTML/CSS
+- Git
+
+Work Experience:
+Company: WebMatrix Solutions
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API endpoints using Django REST framework and PostgreSQL database models. Built automated unit test suites for API validation.
+
+Company: Enterprise Business Analytics
+Role: Data Analyst
+Duration: July 2022 – July 2025 (3 years 0 months)
+Description:
+Extracted and analyzed business datasets using SQL, Python (Pandas), and Tableau. Presented monthly operational metrics reports to key stakeholders.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Commerce Product Catalog API
+Description: Created a structured API backend utilizing Django and PostgreSQL for indexing and querying store product inventories.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Sc in Statistics
+Institution: Lucknow University
+Graduation Year: 2022
+
+Certifications:
+- Complete Python Developer (Udemy)
+
+
+==============================
+CANDIDATE candidate_028
+==============================
+
+Candidate ID: candidate_028
+Name: Vivek Namboodiri
+Email: vivek.namboodiri.py@example.com
+Phone: +91-90000-11228
+Location: Thiruvananthapuram, India
+
+Professional Summary:
+Python Developer with 2 years of experience developing web backends using Flask and PostgreSQL. Proficient in database modeling, RESTful API implementation, and basic frontend integration with HTML and CSS.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: CyberByte Labs
+Role: Python Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Engineered RESTful web services in Python using the Flask framework. Managed database connection pools and database schema models in PostgreSQL.
+
+Company: CodeCraft Systems
+Role: Junior Developer Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted in constructing basic Flask server routes and writing basic SQL query functions.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal Asset Booking Engine
+Description: Built a lightweight web application leveraging Flask, PostgreSQL, and basic JavaScript to manage corporate asset reservations.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Mar Baselios College of Engineering and Technology, Trivandrum
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)
+
+
+==============================
+CANDIDATE candidate_029
+==============================
+
+Candidate ID: candidate_029
+Name: Ritika Deshmukh
+Email: ritika.deshmukh.kw@example.com
+Phone: +91-90000-11229
+Location: Nagpur, India
+
+Professional Summary:
+Technical Writer and Documentation Specialist listing Docker, AWS, Kubernetes, React, Python, and PostgreSQL in profile skills. Skilled in writing user manuals and developer guides, though lacks production engineering coding experience.
+
+Skills:
+- Technical Writing
+- API Documentation
+- Python (Basic)
+- HTML/CSS
+- Git
+- Software Documentation
+
+Work Experience:
+Company: TechDoc Services
+Role: Lead Technical Writer
+Duration: April 2023 – Present (3 years 4 months)
+Description:
+Authored detailed API documentation, system manuals, and cloud migration guides covering technologies such as Docker, AWS, Kubernetes, and Python backends.
+
+Company: ContentCraft Inc
+Role: Junior Technical Writer
+Duration: June 2021 – March 2023 (1 year 10 months)
+Description:
+Created technical user guides and released release documentation for web application updates.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Open Source API Reference Guide
+Description: Created comprehensive Markdown documentation and OpenAPI specs for open-source backend API endpoints.
+Technologies: HTML, Markdown, Git
+
+Education:
+Degree: B.A. in Mass Communication & English Literature
+Institution: Nagpur University
+Graduation Year: 2021
+
+Certifications:
+- Technical Writing Certification (Coursera)
+
+
+==============================
+CANDIDATE candidate_030
+==============================
+
+Candidate ID: candidate_030
+Name: Nikhil Reddy
+Email: nikhil.reddy.grad@example.com
+Phone: +91-90000-11230
+Location: Hyderabad, India
+
+Professional Summary:
+Recent Information Technology Graduate with foundational knowledge in web development, object-oriented programming, and databases. Project experience centered on building Python web applications using FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: Innovate Tech Solutions
+Role: Software Developer Intern
+Duration: January 2026 – May 2026 (5 months)
+Description:
+Assisted backend software teams with writing REST endpoints using FastAPI, executing SQL scripts on PostgreSQL, and maintaining documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Online Book Library Portal
+Description: Built a backend RESTful service using FastAPI and PostgreSQL database for managing book inventories and loans as a final project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Vasavi College of Engineering, Hyderabad
+Graduation Year: 2026
+
+Certifications:
+- Python for Everybody (Coursera)
+
+==============================
+CANDIDATE candidate_031
+==============================
+
+Candidate ID: candidate_031
+Name: Siddharth Saxena
+Email: siddharth.saxena.py@example.com
+Phone: +91-90000-11231
+Location: Gurugram, India
+
+Professional Summary:
+Python Backend Developer with 2 years of hands-on experience in building scalable REST APIs and microservices using FastAPI, Python, and PostgreSQL. Experienced in database design, Docker containerization, and writing clean, maintainable async code.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- Docker
+- REST APIs
+- Redis
+- Git
+- SQL
+- Linux
+
+Work Experience:
+Company: Datatech Systems
+Role: Backend Software Engineer
+Duration: August 2024 – Present (2 years 0 months)
+Description:
+Designed and maintained high-concurrency RESTful APIs using Python and FastAPI. Optimized PostgreSQL database queries and indexes, improving query performance by 30%. Containerized microservices using Docker for consistent multi-environment deployments.
+
+Company: ByteCode Solutions
+Role: Junior Developer Intern
+Duration: January 2024 – July 2024 (7 months)
+Description:
+Assisted in developing API endpoints, writing SQL migration scripts, and fixing bugs across backend Python services.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Payment Webhook Processor
+Description: Created an asynchronous webhook processing engine using FastAPI, PostgreSQL, and Redis to log and handle third-party payment notifications reliably.
+Technologies: Python, FastAPI, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Sushant University, Gurugram
+Graduation Year: 2024
+
+Certifications:
+- PCAP – Certified Associate in Python Programming
+
+
+==============================
+CANDIDATE candidate_032
+==============================
+
+Candidate ID: candidate_032
+Name: Megha Shah
+Email: megha.shah.fe@example.com
+Phone: +91-90000-11232
+Location: Ahmedabad, India
+
+Professional Summary:
+Frontend Engineer with 3 years of experience specializing in React, Next.js, and modern UI frameworks. Proven track record in building responsive, stateful web applications, integrating complex REST APIs, and implementing clean design systems.
+
+Skills:
+- React
+- Next.js
+- JavaScript
+- TypeScript
+- HTML5 / CSS3
+- Tailwind CSS
+- Redux
+- REST APIs
+- Git
+
+Work Experience:
+Company: WebMatrix Infotech
+Role: Frontend Developer
+Duration: July 2023 – Present (3 years 1 month)
+Description:
+Architected dynamic single-page applications using React and Next.js. Standardized frontend component library using Tailwind CSS. Collaborated closely with UI/UX designers and backend teams to integrate REST endpoints.
+
+Company: Creative Code Labs
+Role: Junior Frontend Developer
+Duration: June 2023 – June 2023 (1 month)
+Description:
+Developed accessible web pages and converted UI mockups into responsive HTML/CSS/JavaScript components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Patient Portal
+Description: Built a healthcare dashboard using React, Next.js, and Redux for viewing patient records, medical charts, and online appointment slots.
+Technologies: React, Next.js, TypeScript, Tailwind CSS
+
+Education:
+Degree: B.E. in Information Technology
+Institution: Nirma University, Ahmedabad
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_033
+==============================
+
+Candidate ID: candidate_033
+Name: Abhishek Pillai
+Email: abhishek.pillai.fs@example.com
+Phone: +91-90000-11233
+Location: Kochi, India
+
+Professional Summary:
+Full-Stack Engineer with 3.5 years of experience delivering web applications using React, Node.js, Express, and PostgreSQL databases. Skilled in JWT authentication, API design, and containerized deployments with Docker on AWS.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- PostgreSQL
+- REST APIs
+- JWT
+- Docker
+- AWS (EC2, S3)
+- Git
+
+Work Experience:
+Company: CyberNest Solutions
+Role: Full-Stack Developer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Engineered full-stack features using React frontend and Node.js/Express backend services. Designed schema models and complex queries in PostgreSQL. Deployed applications onto AWS infrastructure using Docker containers.
+
+Company: SoftTech Kerala
+Role: Junior Web Developer
+Duration: March 2023 – October 2023 (8 months)
+Description:
+Assisted in developing Node.js microservices and building interactive UI components in React.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Resource Management System
+Description: Developed a multi-tenant business resource tracker featuring real-time reporting, React UI, and a secure Express/PostgreSQL core.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, AWS
+
+Education:
+Degree: B.Tech in Computer Science & Engineering
+Institution: Government Model Engineering College, Kochi
+Graduation Year: 2023
+
+Certifications:
+- AWS Certified Developer – Associate
+
+
+==============================
+CANDIDATE candidate_034
+==============================
+
+Candidate ID: candidate_034
+Name: Alok Pandey
+Email: alok.pandey.cloud@example.com
+Phone: +91-90000-11234
+Location: Noida, India
+
+Professional Summary:
+Cloud & Infrastructure Engineer with 4 years of experience specializing in AWS cloud infrastructure, container management with Docker and Kubernetes, and automated deployment pipelines via Jenkins and GitHub Actions.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- Jenkins
+- GitHub Actions
+- Linux
+- CI/CD
+- Python
+- Git
+
+Work Experience:
+Company: InfraOps Global
+Role: Senior Cloud Infrastructure Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Architected and deployed AWS cloud infrastructure using Terraform. Provisioned and maintained production EKS Kubernetes clusters. Built standardized CI/CD automated deployment pipelines using GitHub Actions.
+
+Company: NetSolutions Ltd
+Role: DevOps Specialist
+Duration: August 2022 – January 2024 (1 year 6 months)
+Description:
+Managed cloud virtual machines, configured Nginx web servers, and wrote automated Bash/Python scripts for system monitoring and backups.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Disaster Recovery Framework
+Description: Implemented automated multi-region backup and failover routines on AWS using Terraform and Python scripting.
+Technologies: AWS, Kubernetes, Terraform, Docker, CI/CD
+
+Education:
+Degree: B.Tech in Electronics and Computer Engineering
+Institution: Noida Institute of Engineering and Technology
+Graduation Year: 2022
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate
+
+
+==============================
+CANDIDATE candidate_035
+==============================
+
+Candidate ID: candidate_035
+Name: Divya Sharma
+Email: divya.sharma.ai@example.com
+Phone: +91-90000-11235
+Location: Bengaluru, India
+
+Professional Summary:
+AI Solutions Engineer with 2 years of experience specializing in Generative AI architectures, RAG frameworks, and NLP pipelines using Python, LangChain, and ChromaDB. Proficient in embedding generation and LLM prompt engineering.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- Machine Learning
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- REST APIs
+- Git
+
+Work Experience:
+Company: Cognitive AI Tech
+Role: AI & NLP Engineer
+Duration: August 2024 – Present (2 years 0 months)
+Description:
+Designed enterprise Retrieval-Augmented Generation (RAG) applications integrating LangChain and ChromaDB. Developed specialized Python preprocessing scripts for unstructured textual datasets. Exposed backend AI features through RESTful endpoints.
+
+Company: DataInsight Systems
+Role: AI Intern
+Duration: February 2024 – July 2024 (6 months)
+Description:
+Assisted in training baseline machine learning models and evaluating LLM generation outputs.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Financial News Semantic Search
+Description: Built a semantic search platform indexing real-time news articles using ChromaDB vector database and LangChain retrieval pipelines.
+Technologies: Python, LangChain, RAG, ChromaDB, SQL
+
+Education:
+Degree: B.Tech in Computer Science with AI Specialization
+Institution: PES University, Bengaluru
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development
+
+
+==============================
+CANDIDATE candidate_036
+==============================
+
+Candidate ID: candidate_036
+Name: Rajesh Iyer
+Email: rajesh.iyer.java@example.com
+Phone: +91-90000-11236
+Location: Mumbai, India
+
+Professional Summary:
+Senior Java Backend Engineer with 6.5 years of enterprise application development experience. Deep expertise in building high-throughput microservices using Java, Spring Boot, REST APIs, and relational databases like MySQL and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Maven
+- Git
+
+Work Experience:
+Company: Apex Banking Solutions
+Role: Lead Java Architect
+Duration: March 2023 – Present (3 years 5 months)
+Description:
+Engineered resilient, transactional backend microservices using Java and Spring Boot. Managed database schema optimization, query execution plans, and caching in PostgreSQL. Supervised a team of 6 backend developers.
+
+Company: Core Logic Systems
+Role: Senior Java Developer
+Duration: July 2020 – February 2023 (2 years 8 months)
+Description:
+Developed enterprise web applications with Java and Spring Boot. Integrated Spring Security and OAuth2 authentication frameworks.
+
+Company: Enterprise InfoTech
+Role: Java Developer
+Duration: June 2018 – June 2020 (2 years 1 month)
+Description:
+Maintained legacy Java J2EE modules, wrote unit test suites with JUnit, and managed relational database schema migrations.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Distributed Ledger Clearing Gateway
+Description: Built a high-concurrency event-driven processing system utilizing Java, Spring Boot, PostgreSQL, and Docker microservices.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Veermata Jijabai Technological Institute (VJTI), Mumbai
+Graduation Year: 2018
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer
+
+
+==============================
+CANDIDATE candidate_037
+==============================
+
+Candidate ID: candidate_037
+Name: Varun Singhal
+Email: varun.singhal.switch@example.com
+Phone: +91-90000-11237
+Location: Pune, India
+
+Professional Summary:
+Former Business Analyst with 3 years of experience in product requirements gathering who transitioned into Backend Software Development. Possesses 1 year of practical coding experience developing Python web applications with Django and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Agile / Jira
+- Git
+
+Work Experience:
+Company: NextGen Digital
+Role: Junior Python Developer
+Duration: September 2025 – Present (1 year 0 months)
+Description:
+Built RESTful API services using Django REST Framework and PostgreSQL backend models. Wrote API test cases and integrated frontend endpoints.
+
+Company: Enterprise Consulting Group
+Role: Senior Business Analyst
+Duration: July 2022 – August 2025 (3 years 2 months)
+Description:
+Gathered software requirements, drafted user stories, managed sprint backlogs, and conducted user acceptance testing for enterprise software projects.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Inventory Management Web Portal
+Description: Created an administrative web interface and API service in Django and PostgreSQL for tracking corporate office supplies.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.B.A. in Information Systems
+Institution: Symbiosis International University, Pune
+Graduation Year: 2022
+
+Certifications:
+- Professional Scrum Master I (PSM I)
+- Complete Python Developer (Udemy)
+
+
+==============================
+CANDIDATE candidate_038
+==============================
+
+Candidate ID: candidate_038
+Name: Snehal Patil
+Email: snehal.patil.py@example.com
+Phone: +91-90000-11238
+Location: Pune, India
+
+Professional Summary:
+Backend Software Developer with 2 years of experience specializing in Python API development using Flask and PostgreSQL. Familiar with lightweight web architecture, database migrations, and basic frontend integrations.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: CodeCraft Labs
+Role: Python Backend Developer
+Duration: October 2024 – Present (1 year 10 months)
+Description:
+Developed microservices and RESTful API routes using Python and Flask. Designed relational schemas and managed migration scripts in PostgreSQL.
+
+Company: TechSpark Solutions
+Role: Software Intern
+Duration: February 2024 – September 2024 (8 months)
+Description:
+Assisted in writing unit tests for Flask API routes and maintaining technical documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Event Ticketing Backend
+Description: Engineered a lightweight REST API using Flask and PostgreSQL to handle event registration and ticket allocation.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Pune Institute of Computer Technology (PICT)
+Graduation Year: 2024
+
+Certifications:
+- Certified Associate in Python Programming (PCAP)
+
+
+==============================
+CANDIDATE candidate_039
+==============================
+
+Candidate ID: candidate_039
+Name: Rahul Mehra
+Email: rahul.mehra.kw@example.com
+Phone: +91-90000-11239
+Location: Delhi, India
+
+Professional Summary:
+IT Procurement Manager listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL in key skills summary. Experienced in vendor management, software licensing, and hardware acquisition, but lacks hands-on engineering codebase experience.
+
+Skills:
+- Vendor Management
+- Technical Procurement
+- IT Asset Management
+- Python (Basic)
+- HTML (Basic)
+- Contract Negotiation
+
+Work Experience:
+Company: Enterprise IT Procurement Ltd
+Role: IT Sourcing Manager
+Duration: April 2022 – Present (4 years 4 months)
+Description:
+Managed procurement contracts for enterprise cloud platforms (AWS), container management software (Docker, Kubernetes), and database licenses (PostgreSQL). Coordinated with engineering leads to evaluate software vendor proposals.
+
+Company: Tech Solutions Corp
+Role: Procurement Executive
+Duration: June 2020 – March 2022 (1 year 10 months)
+Description:
+Processed hardware purchase orders, verified IT inventory logs, and maintained procurement databases.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: License Management Portal Setup
+Description: Overseeing vendor setup and requirements specification for an internal software asset tracking portal.
+Technologies: IT Asset Management, Software Licensing
+
+Education:
+Degree: B.Com in Information Systems
+Institution: Delhi University
+Graduation Year: 2020
+
+Certifications:
+- Certified IT Asset Manager (CITAM)
+
+
+==============================
+CANDIDATE candidate_040
+==============================
+
+Candidate ID: candidate_040
+Name: Anish Kulkarni
+Email: anish.kulkarni.grad@example.com
+Phone: +91-90000-11240
+Location: Bengaluru, India
+
+Professional Summary:
+Motivated Recent Computer Science Graduate with strong core skills in object-oriented programming, relational databases, and web backends. Hands-on project experience building API backends with Python, FastAPI, and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: NextGen Software Studio
+Role: Backend Engineering Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted core developers in constructing REST API endpoints using Python and FastAPI. Authored unit test cases and performed database queries on PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Customer Feedback Microservice
+Description: Developed a REST API web application using FastAPI and PostgreSQL backend as a final-year engineering capstone project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science & Engineering
+Institution: BMS Institute of Technology and Management, Bengaluru
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)
+
+==============================
+CANDIDATE candidate_041
+==============================
+
+Candidate ID: candidate_041
+Name: Aditya Verma
+Email: aditya.verma.py@example.com
+Phone: +91-90000-11241
+Location: Noida, India
+
+Professional Summary:
+Python Backend Developer with 2.5 years of experience building scalable backend microservices using FastAPI, Django, and PostgreSQL. Demonstrated expertise in API design, asynchronous task execution with Celery/Redis, and containerizing applications with Docker.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: CloudScale Solutions
+Role: Backend Software Engineer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Architected high-concurrency microservices utilizing FastAPI and PostgreSQL. Implemented asynchronous background workers using Celery and Redis. Containerized applications via Docker to streamline development and deployment workflows.
+
+Company: SoftTech Systems
+Role: Software Engineering Trainee
+Duration: July 2023 – February 2024 (8 months)
+Description:
+Assisted in developing RESTful endpoints using Django REST Framework. Wrote database migrations and SQL queries for PostgreSQL databases.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Payment Gateway Webhooks
+Description: Built a high-throughput event processing backend service using FastAPI, AsyncPG, and PostgreSQL to handle incoming payment status webhooks.
+Technologies: Python, FastAPI, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Jaypee Institute of Information Technology, Noida
+Graduation Year: 2023
+
+Certifications:
+- Certified Associate in Python Programming (PCAP)
+
+
+==============================
+CANDIDATE candidate_042
+==============================
+
+Candidate ID: candidate_042
+Name: Ritu Sen
+Email: ritu.sen.fe@example.com
+Phone: +91-90000-11242
+Location: Kolkata, India
+
+Professional Summary:
+Frontend Developer with 3 years of experience specializing in React, Next.js, and modern TypeScript web applications. Proficient in dynamic UI development, state management using Redux Toolkit, and styling with Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: WebTech Solutions
+Role: Frontend Engineer
+Duration: August 2023 – Present (3 years 0 months)
+Description:
+Built customer-facing web interfaces using React and Next.js. Optimized web pages to achieve high lighthouse performance scores and executed responsive UI components with Tailwind CSS.
+
+Company: Digital Craft Studio
+Role: Junior Web Developer
+Duration: June 2023 – July 2023 (1 month)
+Description:
+Converted static mockups into HTML/CSS pages and integrated basic React components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Healthcare Appointment Portal
+Description: Created a responsive web app using Next.js, React, and Tailwind CSS allowing users to browse doctors, schedule slots, and view medical reports.
+Technologies: React, Next.js, TypeScript, Tailwind CSS
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Techno Main Salt Lake, Kolkata
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_043
+==============================
+
+Candidate ID: candidate_043
+Name: Krunal Patel
+Email: krunal.patel.fs@example.com
+Phone: +91-90000-11243
+Location: Vadodara, India
+
+Professional Summary:
+Full-Stack Developer with 4 years of experience delivering web applications using React on the frontend and Node.js with Express on the backend, backed by PostgreSQL databases. Proficient in building secure REST APIs and containerized deployments.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: Innovate Software Labs
+Role: Full-Stack Developer
+Duration: October 2023 – Present (2 years 10 months)
+Description:
+Engineered full-stack features using React frontend and Node.js/Express APIs. Designed normalized database schemas in PostgreSQL and integrated JWT authentication workflows.
+
+Company: Enterprise Web Tech
+Role: Junior Software Developer
+Duration: July 2022 – September 2023 (1 year 3 months)
+Description:
+Maintained Node.js microservices and wrote custom database migration scripts for PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Multi-Tenant SaaS Portal
+Description: Built an end-to-end admin web platform with React, Express, and PostgreSQL featuring automated subscription billing tracking.
+Technologies: React, Node.js, Express, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Information Technology
+Institution: Maharaja Sayajirao University of Baroda
+Graduation Year: 2022
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)
+
+
+==============================
+CANDIDATE candidate_044
+==============================
+
+Candidate ID: candidate_044
+Name: Shweta Deshmukh
+Email: shweta.d.devops@example.com
+Phone: +91-90000-11244
+Location: Pune, India
+
+Professional Summary:
+DevOps & Cloud Engineer with 5 years of experience architecting cloud infrastructure on AWS, orchestrating containers via Docker and Kubernetes, and building automated CI/CD pipelines using GitHub Actions and Jenkins.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: CloudNative Operations
+Role: Senior DevOps Engineer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Architected AWS EKS Kubernetes clusters and automated resource provisioning using Terraform. Built standardized CI/CD automated deployment pipelines with GitHub Actions.
+
+Company: InfoTech Enterprise
+Role: Systems & Cloud Administrator
+Duration: June 2021 – October 2023 (2 years 5 months)
+Description:
+Managed AWS EC2, S3, and RDS infrastructure. Containerized internal applications using Docker and set up Prometheus/Grafana monitoring dashboards.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Infrastructure as Code Framework
+Description: Designed a modular Terraform template library to provision multi-region AWS microservices environments with Kubernetes clusters.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.E. in Computer Science
+Institution: College of Engineering Pune (COEP)
+Graduation Year: 2021
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate
+
+
+==============================
+CANDIDATE candidate_045
+==============================
+
+Candidate ID: candidate_045
+Name: Tarun Kumar
+Email: tarun.kumar.ai@example.com
+Phone: +91-90000-11245
+Location: Hyderabad, India
+
+Professional Summary:
+AI Developer with 2 years of experience specializing in Natural Language Processing, Retrieval-Augmented Generation (RAG) architectures, and LLM orchestration using Python, LangChain, and ChromaDB.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- Machine Learning
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: NextGen AI Solutions
+Role: Generative AI Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Constructed document semantic search pipelines using LangChain, ChromaDB vector store, and OpenAI API embeddings. Wrapped AI processing pipelines into high-performance FastAPI backend endpoints.
+
+Company: DataTech Analytics
+Role: Junior Data Analyst
+Duration: February 2024 – August 2024 (7 months)
+Description:
+Cleaned unstructured datasets using Python and Pandas and authored automated SQL analytical reports.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal Knowledgebase Search Bot
+Description: Developed a vector search Q&A application using LangChain and ChromaDB to perform accurate semantic retrieval over enterprise PDFs.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science (Data Science)
+Institution: Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development
+
+
+==============================
+CANDIDATE candidate_046
+==============================
+
+Candidate ID: candidate_046
+Name: Ankur Bhattacharya
+Email: ankur.b.java@example.com
+Phone: +91-90000-11246
+Location: Bengaluru, India
+
+Professional Summary:
+Senior Java Backend Engineer with 7 years of enterprise experience building high-performance microservices, REST APIs, and transactional banking modules using Java, Spring Boot, MySQL, and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Kafka
+- Maven
+- Git
+
+Work Experience:
+Company: Global Financial Tech
+Role: Lead Backend Engineer
+Duration: January 2023 – Present (3 years 7 months)
+Description:
+Architected core transaction engines and microservices utilizing Java and Spring Boot. Managed database performance tuning and schema migrations on PostgreSQL. Integrated Kafka for asynchronous processing.
+
+Company: Enterprise Systems Ltd
+Role: Senior Java Developer
+Duration: August 2019 – December 2022 (3 years 5 months)
+Description:
+Developed microservice applications using Spring Boot and Hibernate. Implemented Spring Security and JWT authentication.
+
+Company: TechSoft Solutions
+Role: Java Developer
+Duration: July 2017 – July 2019 (2 years 1 month)
+Description:
+Built enterprise Java modules and maintained relational database queries in MySQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Payment Settlement System
+Description: Engineered a microservices settlement platform handling high transaction volume using Java, Spring Boot, PostgreSQL, and Kafka.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Jadavpur University, Kolkata
+Graduation Year: 2017
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer
+
+
+==============================
+CANDIDATE candidate_047
+==============================
+
+Candidate ID: candidate_047
+Name: Pooja Nair
+Email: pooja.nair.switch@example.com
+Phone: +91-90000-11247
+Location: Trivandrum, India
+
+Professional Summary:
+Former Civil Engineer who transitioned into Software Engineering. Holds 1 year of practical backend experience developing Python web applications with Django and PostgreSQL, accompanied by a strong foundation in database management.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Git
+
+Work Experience:
+Company: ByteCraft Studios
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed backend REST APIs using Django REST framework and PostgreSQL database models. Authored unit test suites for API validation.
+
+Company: Apex Infrastructure Ltd
+Role: Civil Design Engineer
+Duration: July 2021 – July 2025 (4 years 1 month)
+Description:
+Managed structural CAD designs, budget calculations, and site safety audits for infrastructure projects.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Construction Resource Booking API
+Description: Created a web backend service using Django and PostgreSQL to track equipment assignments across construction job sites.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Civil Engineering
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2021
+
+Certifications:
+- Complete Python Developer (Udemy)
+
+
+==============================
+CANDIDATE candidate_048
+==============================
+
+Candidate ID: candidate_048
+Name: Kunal Shah
+Email: kunal.shah.py@example.com
+Phone: +91-90000-11248
+Location: Ahmedabad, India
+
+Professional Summary:
+Backend Developer with 2 years of experience specializing in building lightweight web services and REST APIs with Python, Flask, and PostgreSQL. Experienced in database schema modeling and Git version control.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: WebTech Studios
+Role: Python Backend Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Developed REST API routes using Python and Flask. Designed database schemas and optimized SQL queries in PostgreSQL.
+
+Company: Digital Edge Labs
+Role: Software Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted in writing Flask application routes and creating technical API documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Client Portal Backend
+Description: Built a lightweight REST service in Flask and PostgreSQL for managing client account records and support requests.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: LD College of Engineering, Ahmedabad
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)
+
+
+==============================
+CANDIDATE candidate_049
+==============================
+
+Candidate ID: candidate_049
+Name: Neeta Rao
+Email: neeta.rao.kw@example.com
+Phone: +91-90000-11249
+Location: Bengaluru, India
+
+Professional Summary:
+IT Compliance & Audit Officer listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL in resume qualifications. Professional experience focuses on IT policy enforcement, security compliance, and vendor risk auditing.
+
+Skills:
+- IT Compliance
+- Security Auditing
+- Risk Assessment
+- Python (Basic)
+- HTML (Basic)
+- Policy Documentation
+
+Work Experience:
+Company: Global Risk Services
+Role: IT Compliance Specialist
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Conducted compliance audits across cloud environments (AWS), container infrastructures (Docker, Kubernetes), and database deployments (PostgreSQL). Verified software adherence to ISO 27001 standards.
+
+Company: Enterprise InfoSec Ltd
+Role: Associate Auditor
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Documented internal IT security controls and conducted access log reviews across corporate systems.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Audit Checklist Tool
+Description: Drafted specifications and compliance requirements for an internal software audit logging portal.
+Technologies: Compliance Auditing, Documentation
+
+Education:
+Degree: B.Sc in Computer Applications
+Institution: Bangalore University
+Graduation Year: 2020
+
+Certifications:
+- Certified Information Systems Auditor (CISA)
+
+
+==============================
+CANDIDATE candidate_050
+==============================
+
+Candidate ID: candidate_050
+Name: Rahul Sen
+Email: rahul.sen.grad@example.com
+Phone: +91-90000-11250
+Location: Chennai, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core competencies in web development, object-oriented programming, and relational databases. Project experience centered on constructing Python backends using FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CyberCode Labs
+Role: Backend Developer Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted backend engineering teams in building REST APIs with FastAPI, managing PostgreSQL schema updates, and performing unit testing.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Quiz & Examination API
+Description: Developed a REST backend application using FastAPI and PostgreSQL database for managing online student assessments.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: SRM Institute of Science and Technology, Chennai
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)
+
+==============================
+CANDIDATE candidate_051
+==============================
+
+Candidate ID: candidate_051
+Name: Siddharth Mehta
+Email: siddharth.mehta.dev@example.com
+Phone: +91-90000-11251
+Location: Pune, India
+
+Professional Summary:
+Python Backend Developer with 3 years of experience in architecting resilient microservices and RESTful web applications using Python, Django, FastAPI, and PostgreSQL. Highly skilled in asynchronous task execution, Docker containerization, and writing scalable database queries.
+
+Skills:
+- Python
+- Django
+- FastAPI
+- PostgreSQL
+- Docker
+- Redis
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: TechPulse Innovations
+Role: Backend Software Engineer
+Duration: July 2023 – Present (3 years 1 month)
+Description:
+Designed and maintained high-throughput REST APIs using FastAPI and Django. Designed database schemas in PostgreSQL and integrated Redis caching layers to reduce read latency. Optimized container deployments using Docker.
+
+Company: CodeCraft Studio
+Role: Junior Python Developer
+Duration: August 2022 – June 2023 (11 months)
+Description:
+Built RESTful API endpoints using Django REST Framework. Authored database migration scripts and maintained API documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Task Scheduling Engine
+Description: Built a real-time event routing system using FastAPI, Celery, Redis, and PostgreSQL for queued task processing.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Vishwakarma Institute of Technology (VIT), Pune
+Graduation Year: 2022
+
+Certifications:
+- PCAP – Certified Associate in Python Programming
+
+
+==============================
+CANDIDATE candidate_052
+==============================
+
+Candidate ID: candidate_052
+Name: Anjali Iyer
+Email: anjali.iyer.fe@example.com
+Phone: +91-90000-11252
+Location: Bengaluru, India
+
+Professional Summary:
+Frontend Engineer with 4 years of experience crafting interactive, high-performance web applications using React, Next.js, and TypeScript. Expert in modular state management with Redux Toolkit and modern styling using Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: Apex Cloud Media
+Role: Senior Frontend Engineer
+Duration: January 2024 – Present (2 years 7 months)
+Description:
+Led web dashboard architecture using Next.js, React, and TypeScript. Reduced bundle sizes by 32% via dynamic imports and code splitting. Enforced consistent design patterns with Tailwind CSS.
+
+Company: WebSphere Interactive
+Role: Frontend Developer
+Duration: June 2022 – December 2023 (1 year 7 months)
+Description:
+Built dynamic UI components from Figma mockups using React and Redux Toolkit. Integrated RESTful endpoints and optimized frontend rendering speeds.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Interactive Analytics Workbench
+Description: Developed a dynamic data visualization dashboard utilizing Next.js, Tailwind CSS, and Chart.js for real-time reporting.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: RV College of Engineering, Bengaluru
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_053
+==============================
+
+Candidate ID: candidate_053
+Name: Harsh Vardhan
+Email: harsh.vardhan.fs@example.com
+Phone: +91-90000-11253
+Location: Noida, India
+
+Professional Summary:
+Full-Stack Developer with 2.5 years of experience delivering robust web platforms using React, Node.js, Express, and PostgreSQL. Experienced in designing normalized relational schemas, handling REST APIs, and containerizing apps with Docker.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: NextGen Systems
+Role: Full-Stack Developer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Developed microservices in Node.js/Express and client applications in React. Created schema models in PostgreSQL and implemented user authentication using JWT.
+
+Company: CoreTech Labs
+Role: Web Developer Intern
+Duration: June 2023 – January 2024 (8 months)
+Description:
+Assisted backend teams in writing Express REST API routes and executing PostgreSQL database scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Collaborative Project Manager
+Description: Built a full-stack project tracking board using React, Node.js, Express, and PostgreSQL with containerized Docker environments.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, JWT
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Jaypee Institute of Information Technology, Noida
+Graduation Year: 2023
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)
+
+
+==============================
+CANDIDATE candidate_054
+==============================
+
+Candidate ID: candidate_054
+Name: Vikramaditya Singh
+Email: vikramaditya.s.cloud@example.com
+Phone: +91-90000-11254
+Location: Hyderabad, India
+
+Professional Summary:
+DevOps & Infrastructure Architect with 6+ years of experience in orchestrating cloud environments on AWS, managing EKS Kubernetes clusters, and constructing automated CI/CD pipelines via GitHub Actions and Jenkins.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- Helm
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: Enterprise Infra Labs
+Role: Principal Cloud Engineer
+Duration: February 2023 – Present (3 years 6 months)
+Description:
+Architected production Kubernetes clusters on AWS EKS using Terraform. Standardized microservices deployment pipelines across teams using Helm and GitHub Actions. Reduced infrastructure costs by 25%.
+
+Company: CloudScale Tech
+Role: Senior DevOps Specialist
+Duration: July 2020 – January 2023 (2 years 7 months)
+Description:
+Automated build pipelines using Jenkins. Maintained AWS EC2, S3, RDS, and CloudWatch infrastructure using Terraform scripts.
+
+Company: SysOps Services
+Role: System Administrator
+Duration: June 2018 – June 2020 (2 years 1 month)
+Description:
+Managed Linux servers, configured firewalls, and automated routine system checks using Python and Bash scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise GitOps Infrastructure Pipeline
+Description: Built a zero-downtime deployment engine using AWS, Terraform, Kubernetes, Helm, and ArgoCD.
+Technologies: AWS, Kubernetes, Docker, Terraform, GitHub Actions
+
+Education:
+Degree: B.Tech in Computer Engineering
+Institution: National Institute of Technology, Warangal
+Graduation Year: 2018
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Professional
+
+
+==============================
+CANDIDATE candidate_055
+==============================
+
+Candidate ID: candidate_055
+Name: Radhika Nambiar
+Email: radhika.nambiar.ai@example.com
+Phone: +91-90000-11255
+Location: Kochi, India
+
+Professional Summary:
+AI Solutions Engineer with 1.5 years of experience building Generative AI applications, RAG pipelines, and NLP solutions using Python, LangChain, and ChromaDB vector stores. Skilled in embedding generation and exposing models via FastAPI.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: Cognitive AI Labs
+Role: AI Software Engineer
+Duration: March 2025 – Present (1 year 5 months)
+Description:
+Architected semantic document search engines using LangChain and ChromaDB. Created REST backend wrapper endpoints in FastAPI to process LLM queries.
+
+Company: DataSphere Systems
+Role: AI Intern
+Duration: August 2024 – February 2025 (7 months)
+Description:
+Engineered textual preprocessing routines using Python and Pandas and authored SQL query extraction scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Research Summarizer
+Description: Developed a RAG-backed Q&A platform indexing academic PDFs with ChromaDB and LangChain pipelines.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI Building Systems with ChatGPT API
+
+
+==============================
+CANDIDATE candidate_056
+==============================
+
+Candidate ID: candidate_056
+Name: Sandeep Kulkarni
+Email: sandeep.kulkarni.java@example.com
+Phone: +91-90000-11256
+Location: Mumbai, India
+
+Professional Summary:
+Enterprise Java Backend Engineer with 5 years of experience delivering robust backend applications using Java, Spring Boot, Microservices, and REST APIs. Strong background in relational database architecture with MySQL and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- MySQL
+- PostgreSQL
+- Hibernate
+- Docker
+- Maven
+- Git
+
+Work Experience:
+Company: Core FinTech Solutions
+Role: Senior Java Developer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Architected secure backend microservices using Java and Spring Boot. Managed database performance tuning and complex queries on PostgreSQL. Integrated Spring Security and JWT authentication.
+
+Company: Software Dynamics Ltd
+Role: Java Software Engineer
+Duration: July 2021 – August 2023 (2 years 2 months)
+Description:
+Constructed RESTful web services in Java and Spring Boot. Managed relational schemas in MySQL and automated unit tests with JUnit.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: High-Speed Payment Routing Gateway
+Description: Designed a resilient microservices transaction layer using Java, Spring Boot, PostgreSQL, and Docker.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Veermata Jijabai Technological Institute (VJTI), Mumbai
+Graduation Year: 2021
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer
+
+
+==============================
+CANDIDATE candidate_057
+==============================
+
+Candidate ID: candidate_057
+Name: Pooja Deshmukh
+Email: pooja.deshmukh.switch@example.com
+Phone: +91-90000-11257
+Location: Nagpur, India
+
+Professional Summary:
+Former Quality Assurance Specialist with 3.5 years of experience in manual and automated testing who transitioned into Software Engineering. Holds 1 year of practical web backend experience building apps with Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- Selenium
+- Automated Testing
+- Git
+
+Work Experience:
+Company: WebMatrix Labs
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API endpoints using Django REST Framework and PostgreSQL models. Wrote backend unit test suites for API validation.
+
+Company: QualityTech Solutions
+Role: Senior QA Engineer
+Duration: February 2022 – July 2025 (3 years 6 months)
+Description:
+Designed and executed automated web testing frameworks using Python and Selenium. Conducted API validation testing using Postman.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated QA Execution Dashboard
+Description: Created a web application using Django and PostgreSQL to collect, log, and visualize automated test run metrics.
+Technologies: Python, Django, PostgreSQL, Automated Testing
+
+Education:
+Degree: B.E. in Electronics Engineering
+Institution: Visvesvaraya National Institute of Technology (VNIT), Nagpur
+Graduation Year: 2022
+
+Certifications:
+- Complete Python Developer (Udemy)
+- ISTQB Certified Tester
+
+
+==============================
+CANDIDATE candidate_058
+==============================
+
+Candidate ID: candidate_058
+Name: Amitav Roy
+Email: amitav.roy.py@example.com
+Phone: +91-90000-11258
+Location: Kolkata, India
+
+Professional Summary:
+Backend Developer with 2 years of experience specializing in Python API development using Flask and PostgreSQL. Proficient in web service design, database migrations, and basic frontend integrations.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: Digital Edge Studios
+Role: Python Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Constructed RESTful web services in Python using Flask. Designed database schemas and managed migration scripts on PostgreSQL.
+
+Company: WebCraft Systems
+Role: Software Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted core backend teams in writing Flask application routes and creating technical API documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal Asset Tracker
+Description: Built a lightweight web backend using Flask and PostgreSQL to handle asset allocations across internal departments.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Heritage Institute of Technology, Kolkata
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)
+
+
+==============================
+CANDIDATE candidate_059
+==============================
+
+Candidate ID: candidate_059
+Name: Shalini Kapoor
+Email: shalini.kapoor.kw@example.com
+Phone: +91-90000-11259
+Location: Delhi, India
+
+Professional Summary:
+IT Infrastructure Project Manager listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL on profile resume. Experienced in managing cross-functional IT deliverables and vendor SLAs, but lacks direct hands-on software development experience.
+
+Skills:
+- Project Management
+- IT Governance
+- Vendor Management
+- Python (Basic)
+- HTML (Basic)
+- Agile / Scrum
+
+Work Experience:
+Company: Global IT Solutions
+Role: IT Project Manager
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Oversees enterprise migration projects covering AWS infrastructure, Docker/Kubernetes container management, and PostgreSQL database updates. Facilitated daily standups and sprint planning sessions.
+
+Company: Enterprise Systems Ltd
+Role: Associate Project Coordinator
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Tracked project timelines, documented operational workflows, and managed client status reports.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Cloud Migration Tracking Tool
+Description: Defined software requirements and user acceptance criteria for an internal migration tracking dashboard.
+Technologies: Project Management, Agile
+
+Education:
+Degree: B.Sc in Information Technology
+Institution: Delhi University
+Graduation Year: 2020
+
+Certifications:
+- Project Management Professional (PMP)
+
+
+==============================
+CANDIDATE candidate_060
+==============================
+
+Candidate ID: candidate_060
+Name: Rohit Nair
+Email: rohit.nair.grad@example.com
+Phone: +91-90000-11260
+Location: Thiruvananthapuram, India
+
+Professional Summary:
+Enthusiastic Recent Computer Science Graduate with strong core competencies in web development, database architecture, and object-oriented programming. Hands-on project experience building Python backends with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CyberByte Systems
+Role: Backend Software Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted core developers in constructing REST API endpoints using Python and FastAPI, executing SQL scripts on PostgreSQL, and maintaining unit tests.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Digital Library Management API
+Description: Developed a REST API web service using FastAPI and PostgreSQL backend as a final-year engineering capstone project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)
+
+==============================
+CANDIDATE candidate_061
+==============================
+
+Candidate ID: candidate_061
+Name: Vivek Sharma
+Email: vivek.sharma.py@example.com
+Phone: +91-90000-11261
+Location: Gurgaon, India
+
+Professional Summary:
+Python Backend Developer with 3.5 years of experience architecting scalable backend systems using FastAPI, Django, and PostgreSQL. Experienced in asynchronous task processing with Celery/Redis and containerizing microservices with Docker.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: NextWave Technologies
+Role: Backend Software Engineer
+Duration: October 2023 – Present (2 years 10 months)
+Description:
+Designed and deployed high-concurrency microservices utilizing FastAPI and PostgreSQL. Implemented task queuing architectures using Celery and Redis. Streamlined development environments using Docker.
+
+Company: ByteCode Solutions
+Role: Junior Backend Developer
+Duration: March 2023 – September 2023 (7 months)
+Description:
+Built RESTful API endpoints using Django REST Framework and optimized database models in PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Distributed Notification Gateway
+Description: Built a high-performance notification dispatcher backend using FastAPI, Celery, Redis, and PostgreSQL.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Delhi Technological University (DTU), New Delhi
+Graduation Year: 2023
+
+Certifications:
+- PCAP – Certified Associate in Python Programming
+
+
+==============================
+CANDIDATE candidate_062
+==============================
+
+Candidate ID: candidate_062
+Name: Sneha Kulkarni
+Email: sneha.k.fe@example.com
+Phone: +91-90000-11262
+Location: Pune, India
+
+Professional Summary:
+Frontend Developer with 2.5 years of experience building modern web applications with React, Next.js, and TypeScript. Proficient in dynamic UI component creation, state management via Redux Toolkit, and layout design with Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: PixelCraft Media
+Role: Frontend Engineer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Developed client dashboards using React, Next.js, and TypeScript. Implemented modular components styled with Tailwind CSS and integrated backend REST APIs.
+
+Company: Digital Innovators
+Role: Web Developer Intern
+Duration: July 2023 – February 2024 (8 months)
+Description:
+Assisted in building responsive web layouts using React and HTML5/CSS3.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Commerce Vendor Dashboard
+Description: Built an interactive, full-featured admin portal using Next.js, React, Tailwind CSS, and Redux Toolkit.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.E. in Information Technology
+Institution: Pune Institute of Computer Technology (PICT), Pune
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_063
+==============================
+
+Candidate ID: candidate_063
+Name: Deepak Verma
+Email: deepak.verma.fs@example.com
+Phone: +91-90000-11263
+Location: Bengaluru, India
+
+Professional Summary:
+Full-Stack Developer with 3.5 years of experience building scalable web applications using React on the frontend and Node.js/Express on the backend, alongside PostgreSQL databases. Skilled in JWT authentication, API design, and containerization with Docker.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: Apex Software Labs
+Role: Full-Stack Engineer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Engineered full-stack features using React and Express APIs. Managed relational schema designs in PostgreSQL and implemented containerized deployments via Docker.
+
+Company: WebCloud Tech
+Role: Software Developer
+Duration: March 2023 – August 2023 (6 months)
+Description:
+Built REST APIs using Express and integrated frontend components in React.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Corporate Resource Scheduler
+Description: Developed an enterprise resource scheduling platform using React, Node.js, Express, and PostgreSQL.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, JWT
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2023
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)
+
+
+==============================
+CANDIDATE candidate_064
+==============================
+
+Candidate ID: candidate_064
+Name: Megha Joshi
+Email: megha.joshi.devops@example.com
+Phone: +91-90000-11264
+Location: Mumbai, India
+
+Professional Summary:
+DevOps Engineer with 4 years of experience specializing in AWS cloud infrastructure management, Kubernetes orchestration, Docker containerization, and building automated CI/CD pipelines with GitHub Actions and Terraform.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: CloudOps Dynamics
+Role: Senior DevOps Engineer
+Duration: December 2023 – Present (2 years 8 months)
+Description:
+Managed AWS EKS Kubernetes cluster provisioning using Terraform. Designed and automated CI/CD deployment pipelines using GitHub Actions.
+
+Company: Core Infra Solutions
+Role: DevOps Engineer
+Duration: August 2022 – November 2023 (1 year 4 months)
+Description:
+Containerized microservices using Docker and maintained AWS EC2 and RDS cloud instances.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Multi-Cloud Automated CI/CD Engine
+Description: Constructed an automated deployment pipeline utilizing GitHub Actions, Terraform, AWS, and Docker.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Sardar Patel Institute of Technology (SPIT), Mumbai
+Graduation Year: 2022
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate
+
+
+==============================
+CANDIDATE candidate_065
+==============================
+
+Candidate ID: candidate_065
+Name: Rohan Kapoor
+Email: rohan.kapoor.ai@example.com
+Phone: +91-90000-11265
+Location: New Delhi, India
+
+Professional Summary:
+AI Developer with 2 years of experience specializing in NLP, Retrieval-Augmented Generation (RAG) architectures, and LLM orchestration using Python, LangChain, and ChromaDB. Hands-on experience exposing AI backend services via FastAPI.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: SynthAI Systems
+Role: AI Software Engineer
+Duration: October 2024 – Present (1 year 10 months)
+Description:
+Constructed RAG semantic search pipelines using LangChain and ChromaDB vector databases. Built API wrapper endpoints using FastAPI to deliver LLM inference capabilities.
+
+Company: Insight Data Labs
+Role: Data Analyst Intern
+Duration: March 2024 – September 2024 (7 months)
+Description:
+Processed unstructured text datasets using Python and authored automated data queries in SQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Knowledge Retrieval Bot
+Description: Built a vector search application using LangChain, RAG, and ChromaDB to query documentation sets.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Indraprastha Institute of Information Technology (IIIT), Delhi
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development
+
+
+==============================
+CANDIDATE candidate_066
+==============================
+
+Candidate ID: candidate_066
+Name: Manoj Menon
+Email: manoj.menon.java@example.com
+Phone: +91-90000-11266
+Location: Chennai, India
+
+Professional Summary:
+Senior Java Backend Engineer with 6 years of experience building scalable backend microservices, REST APIs, and database-intensive applications using Java, Spring Boot, MySQL, and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Kafka
+- Maven
+- Git
+
+Work Experience:
+Company: FinTech Architecture Labs
+Role: Senior Java Backend Lead
+Duration: February 2023 – Present (3 years 6 months)
+Description:
+Designed enterprise microservice modules using Java and Spring Boot. Handled database design, query optimization, and schema migrations on PostgreSQL databases. Integrated Kafka messaging queues.
+
+Company: Enterprise Software Corp
+Role: Java Developer
+Duration: June 2020 – January 2023 (2 years 8 months)
+Description:
+Constructed RESTful web endpoints with Spring Boot and Hibernate. Managed database schemas in MySQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: High-Throughput Core Banking Engine
+Description: Built a transactional backend engine utilizing Java, Spring Boot, PostgreSQL, Kafka, and Docker.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Anna University (CEG Campus), Chennai
+Graduation Year: 2020
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer
+
+
+==============================
+CANDIDATE candidate_067
+==============================
+
+Candidate ID: candidate_067
+Name: Divya Pillai
+Email: divya.pillai.switch@example.com
+Phone: +91-90000-11267
+Location: Kochi, India
+
+Professional Summary:
+Former Data Analyst with 3 years of experience in data reporting who transitioned into Software Development. Holds 1 year of hands-on web backend experience building apps with Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- Pandas
+- Data Analysis
+- Git
+
+Work Experience:
+Company: NextGen Software Studio
+Role: Junior Python Backend Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API routes using Django REST Framework and PostgreSQL database models. Built automated unit testing scripts.
+
+Company: Insight Analytics Solutions
+Role: Data Analyst
+Duration: July 2022 – July 2025 (3 years 1 month)
+Description:
+Authored complex SQL analytical scripts and generated visualization dashboards using Python and Pandas.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Analytics Data Ingestion Portal
+Description: Created a backend service using Django and PostgreSQL to process and catalog incoming raw telemetry data.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Model Engineering College, Thrikkakara, Kochi
+Graduation Year: 2022
+
+Certifications:
+- Complete Python Developer (Udemy)
+
+
+==============================
+CANDIDATE candidate_068
+==============================
+
+Candidate ID: candidate_068
+Name: Alok Tripathi
+Email: alok.tripathi.py@example.com
+Phone: +91-90000-11268
+Location: Lucknow, India
+
+Professional Summary:
+Backend Developer with 2 years of experience building lightweight backend services and REST APIs with Python, Flask, and PostgreSQL. Knowledgeable in database schema creation and SQL optimization.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: WebTech Solutions
+Role: Python Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Engineered REST API services using Python and Flask. Designed database schemas and authored optimized queries in PostgreSQL.
+
+Company: CodeCraft Labs
+Role: Junior Developer Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted in developing Flask API application endpoints and maintaining documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Customer Feedback Collector Backend
+Description: Built a lightweight REST API service in Flask and PostgreSQL to process and query customer feedback.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Institute of Engineering and Technology (IET), Lucknow
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)
+
+
+==============================
+CANDIDATE candidate_069
+==============================
+
+Candidate ID: candidate_069
+Name: Smita Kulkarni
+Email: smita.kulkarni.kw@example.com
+Phone: +91-90000-11269
+Location: Pune, India
+
+Professional Summary:
+Enterprise Software Product Manager listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL on profile resume. Focuses on product roadmap planning, user story generation, and release management, but lacks hands-on engineering experience.
+
+Skills:
+- Product Management
+- Agile / Scrum
+- User Stories
+- Python (Basic)
+- HTML (Basic)
+- Roadmapping
+
+Work Experience:
+Company: Enterprise Software Labs
+Role: Technical Product Manager
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Managed product backlogs for cloud platforms deployed on AWS, Docker, and Kubernetes with PostgreSQL databases. Collaborated with cross-functional engineering teams during sprint planning.
+
+Company: Digital Tech Solutions
+Role: Associate Product Analyst
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Gathered user requirements, created feature specifications, and tracked key performance indicators.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Cloud Operations Monitoring Portal
+Description: Authored technical requirements and functional wireframes for a unified infrastructure monitoring console.
+Technologies: Product Management, Agile
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Savitribai Phule Pune University
+Graduation Year: 2020
+
+Certifications:
+- Certified Scrum Product Owner (CSPO)
+
+
+==============================
+CANDIDATE candidate_070
+==============================
+
+Candidate ID: candidate_070
+Name: Nitin Deshmukh
+Email: nitin.deshmukh.grad@example.com
+Phone: +91-90000-11270
+Location: Nagpur, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core skills in backend programming, relational databases, and REST APIs. Project experience centered on building Python web services with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CloudCode Solutions
+Role: Backend Engineering Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted core development teams by building REST endpoints using Python and FastAPI, writing SQL scripts for PostgreSQL, and executing unit tests.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Online Course Scheduling API
+Description: Developed a REST API web application using FastAPI and PostgreSQL backend as a final-year degree project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Shri Ramdeobaba College of Engineering and Management, Nagpur
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank) 
+
+==============================
+CANDIDATE candidate_071
+==============================
+
+Candidate ID: candidate_071
+Name: Rohan Sharma
+Email: rohan.sharma.py@example.com
+Phone: +91-90000-11271
+Location: Delhi, India
+
+Professional Summary:
+Python Backend Developer with 3 years of experience building scalable backend microservices using FastAPI, Django, and PostgreSQL. Demonstrated expertise in database architecture, asynchronous task execution with Celery/Redis, and containerizing applications using Docker.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: NextGen Cloud Solutions
+Role: Backend Software Engineer
+Duration: August 2023 – Present (3 years 0 months)
+Description:
+Architected high-throughput microservices using FastAPI and PostgreSQL. Implemented asynchronous task queuing systems with Celery and Redis. Maintained containerized deployment setups via Docker.
+
+Company: ByteTech Systems
+Role: Junior Python Developer
+Duration: September 2022 – July 2023 (11 months)
+Description:
+Assisted in developing REST API endpoints using Django REST Framework and writing database migration scripts for PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Event Analytics Engine
+Description: Built a high-throughput event processing backend service using FastAPI, Redis, and PostgreSQL to handle incoming live stream metrics.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Delhi Technological University (DTU), New Delhi
+Graduation Year: 2022
+
+Certifications:
+- PCAP – Certified Associate in Python Programming
+
+
+==============================
+CANDIDATE candidate_072
+==============================
+
+Candidate ID: candidate_072
+Name: Ananya Roy
+Email: ananya.roy.fe@example.com
+Phone: +91-90000-11272
+Location: Kolkata, India
+
+Professional Summary:
+Frontend Developer with 3.5 years of experience specializing in React, Next.js, and modern TypeScript web applications. Experienced in dynamic UI component design, state management with Redux Toolkit, and modern responsive layouts using Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: WebMatrix Interactive
+Role: Frontend Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Engineered modern web applications using React, Next.js, and TypeScript. Optimized page loading times and built responsive client dashboards styled with Tailwind CSS.
+
+Company: Digital Craft Labs
+Role: Web Developer
+Duration: August 2022 – January 2024 (1 year 6 months)
+Description:
+Built interactive web components using React and Redux Toolkit. Integrated backend REST APIs and maintained UI performance metrics.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Learning Course Portal
+Description: Created a responsive web app using Next.js, React, and Tailwind CSS allowing users to enroll in courses, stream video modules, and track progress.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Jadavpur University, Kolkata
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_073
+==============================
+
+Candidate ID: candidate_073
+Name: Chirag Mehta
+Email: chirag.mehta.fs@example.com
+Phone: +91-90000-11273
+Location: Ahmedabad, India
+
+Professional Summary:
+Full-Stack Developer with 3 years of experience building web applications using React on the frontend and Node.js with Express on the backend, integrated with PostgreSQL databases. Skilled in REST API design, JWT authentication, and containerized deployment with Docker.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: CloudTech Labs
+Role: Full-Stack Developer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Engineered end-to-end full-stack features using React frontends and Node.js/Express APIs. Designed normalized schemas in PostgreSQL and integrated Docker environments.
+
+Company: Software Edge Solutions
+Role: Software Developer Trainee
+Duration: January 2023 – August 2023 (8 months)
+Description:
+Assisted backend teams with writing Express routes and maintaining database query performance on PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Resource Management System
+Description: Built a multi-tenant business admin portal using React, Node.js, Express, and PostgreSQL featuring custom JWT authentication.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, JWT
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Nirma University, Ahmedabad
+Graduation Year: 2023
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)
+
+
+==============================
+CANDIDATE candidate_074
+==============================
+
+Candidate ID: candidate_074
+Name: Preeti Kulkarni
+Email: preeti.k.devops@example.com
+Phone: +91-90000-11274
+Location: Pune, India
+
+Professional Summary:
+DevOps & Cloud Engineer with 4.5 years of experience managing AWS cloud infrastructure, provisioning EKS Kubernetes clusters, and creating automated CI/CD pipelines with Terraform, GitHub Actions, and Docker.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: CloudScale Infrastructure
+Role: Senior DevOps Engineer
+Duration: January 2024 – Present (2 years 7 months)
+Description:
+Provisioned production-grade AWS Kubernetes clusters using Terraform. Built modular CI/CD build pipelines using GitHub Actions to streamline microservice deployments.
+
+Company: Enterprise IT Ops
+Role: Cloud Engineer
+Duration: July 2021 – December 2023 (2 years 6 months)
+Description:
+Managed AWS EC2, S3, and RDS infrastructure setups. Containerized internal backend applications using Docker and authored automation scripts in Python.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Cloud-Native Automated Provisioning Pipeline
+Description: Built an automated infrastructure stack using AWS, Terraform, Kubernetes, and GitHub Actions to handle zero-downtime microservice updates.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.E. in Information Technology
+Institution: College of Engineering Pune (COEP)
+Graduation Year: 2021
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate
+
+
+==============================
+CANDIDATE candidate_075
+==============================
+
+Candidate ID: candidate_075
+Name: Varun Nair
+Email: varun.nair.ai@example.com
+Phone: +91-90000-11275
+Location: Kochi, India
+
+Professional Summary:
+AI Solutions Engineer with 2 years of experience specializing in NLP, Retrieval-Augmented Generation (RAG) frameworks, and vector search implementations using Python, LangChain, and ChromaDB.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: Cognitive Edge Systems
+Role: AI Backend Engineer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Architected document semantic search workflows using LangChain and ChromaDB. Exposed model processing pipelines through high-performance FastAPI microservices.
+
+Company: DataSphere Analytics
+Role: Junior Data Analyst
+Duration: February 2024 – August 2024 (7 months)
+Description:
+Authored automated SQL data extraction scripts and cleaned unstructured textual datasets using Python and Pandas.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Smart Knowledge Base API
+Description: Developed a RAG-backed Q&A application using LangChain, ChromaDB, and FastAPI to perform semantic retrieval over internal technical manuals.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Model Engineering College, Thrikkakara, Kochi
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development
+
+
+==============================
+CANDIDATE candidate_076
+==============================
+
+Candidate ID: candidate_076
+Name: Arvind Swaminathan
+Email: arvind.s.java@example.com
+Phone: +91-90000-11276
+Location: Bengaluru, India
+
+Professional Summary:
+Senior Java Developer with 6.5 years of experience architecting transactional microservices, REST APIs, and enterprise web applications using Java, Spring Boot, MySQL, and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Kafka
+- Maven
+- Git
+
+Work Experience:
+Company: FinCore Solutions
+Role: Lead Java Developer
+Duration: March 2023 – Present (3 years 5 months)
+Description:
+Architected high-throughput banking microservices utilizing Java and Spring Boot. Managed schema migrations and query optimizations on PostgreSQL. Integrated Kafka for message streaming.
+
+Company: Software Systems Ltd
+Role: Senior Software Engineer
+Duration: October 2019 – February 2023 (3 years 5 months)
+Description:
+Constructed backend REST web services using Spring Boot and Hibernate. Managed database schemas in MySQL.
+
+Company: Enterprise Soft
+Role: Java Developer
+Duration: July 2017 – September 2019 (2 years 3 months)
+Description:
+Built backend Java modules and maintained relational database tables.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Core Banking Settlement Platform
+Description: Designed a microservices transaction engine handling high volume settlement requests using Java, Spring Boot, PostgreSQL, and Kafka.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2017
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer
+
+
+==============================
+CANDIDATE candidate_077
+==============================
+
+Candidate ID: candidate_077
+Name: Nidhi Agarwal
+Email: nidhi.agarwal.switch@example.com
+Phone: +91-90000-11277
+Location: Jaipur, India
+
+Professional Summary:
+Former Business Analyst with 3 years of domain experience in requirements modeling who transitioned into Backend Software Development. Possesses 1 year of practical web development experience with Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Git
+
+Work Experience:
+Company: WebCode Labs
+Role: Junior Backend Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API routes using Django REST Framework and PostgreSQL database models. Wrote backend validation test suites.
+
+Company: Apex Business Solutions
+Role: Business Analyst
+Duration: July 2022 – July 2025 (3 years 1 month)
+Description:
+Gathered software user specifications, mapped workflow diagrams, and translated requirements into functional user stories.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Business Expense Tracking Portal
+Description: Built a backend web service using Django and PostgreSQL to track internal departmental budgets and approval workflows.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Malaviya National Institute of Technology (MNIT), Jaipur
+Graduation Year: 2022
+
+Certifications:
+- Complete Python Developer (Udemy)
+
+
+==============================
+CANDIDATE candidate_078
+==============================
+
+Candidate ID: candidate_078
+Name: Gaurav Saxena
+Email: gaurav.saxena.py@example.com
+Phone: +91-90000-11278
+Location: Noida, India
+
+Professional Summary:
+Backend Developer with 2 years of experience specializing in building lightweight microservices and REST APIs using Python, Flask, and PostgreSQL. Skilled in database schema design, SQL query creation, and API documentation.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: Digital Core Studios
+Role: Python Backend Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Constructed backend REST APIs using Python and Flask. Designed normalized database schemas and optimized SQL queries in PostgreSQL.
+
+Company: ByteCraft Tech
+Role: Junior Developer Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted core teams in building Flask API application routes and maintaining Swagger API docs.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Service Ticket Management Backend
+Description: Built a lightweight REST API service using Flask and PostgreSQL to process and catalog internal IT service tickets.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Amity University, Noida
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)
+
+
+==============================
+CANDIDATE candidate_079
+==============================
+
+Candidate ID: candidate_079
+Name: Rashmi Joshi
+Email: rashmi.joshi.kw@example.com
+Phone: +91-90000-11279
+Location: Mumbai, India
+
+Professional Summary:
+IT Procurement & Resource Specialist listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL qualifications on resume profile. Experienced in IT vendor negotiation, license tracking, and hardware procurement, but lacks direct hands-on software development experience.
+
+Skills:
+- Vendor Management
+- IT Procurement
+- Contract Negotiation
+- Python (Basic)
+- HTML (Basic)
+- Asset Tracking
+
+Work Experience:
+Company: Global Tech Operations
+Role: IT Operations & Procurement Officer
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Managed licensing compliance and vendor contracts across cloud infrastructure (AWS), container platforms (Docker, Kubernetes), and database deployments (PostgreSQL).
+
+Company: Enterprise Systems Ltd
+Role: Procurement Assistant
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Assisted in hardware acquisition planning, vendor invoice auditing, and software subscription tracking.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Asset Allocation Management Portal
+Description: Documented operational guidelines for an internal hardware and software inventory tracking system.
+Technologies: Procurement, IT Asset Management
+
+Education:
+Degree: B.Sc in Computer Science
+Institution: University of Mumbai
+Graduation Year: 2020
+
+Certifications:
+- ITIL Foundation Certificate in IT Service Management
+
+
+==============================
+CANDIDATE candidate_080
+==============================
+
+Candidate ID: candidate_080
+Name: Akash Sharma
+Email: akash.sharma.grad@example.com
+Phone: +91-90000-11280
+Location: Bengaluru, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core competencies in web software development, database design, and object-oriented programming. Hands-on project experience focused on constructing Python web backends with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CodeEdge Labs
+Role: Backend Engineering Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted backend engineering teams in constructing REST endpoints using Python and FastAPI, executing SQL scripts on PostgreSQL, and maintaining API tests.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Commerce Inventory API
+Description: Developed a REST API web service using FastAPI and PostgreSQL backend as a final-year engineering capstone project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.E. in Computer Science
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)
+
+==============================
+CANDIDATE candidate_081
+==============================
+
+Candidate ID: candidate_081
+Name: Abhinav Pillai
+Email: abhinav.pillai.py@example.com
+Phone: +91-90000-11281
+Location: Kochi, India
+
+Professional Summary:
+Python Backend Developer with 3 years of experience building scalable backend microservices using FastAPI, Django, and PostgreSQL. Highly skilled in asynchronous task processing with Celery/Redis, database optimization, and Docker containerization.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: Kerala Tech Innovations
+Role: Backend Software Engineer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Architected high-concurrency microservices utilizing FastAPI and PostgreSQL. Implemented background task queues with Celery and Redis. Containerized applications via Docker to streamline development workflows.
+
+Company: ByteCraft Solutions
+Role: Junior Python Developer
+Duration: October 2022 – August 2023 (11 months)
+Description:
+Developed RESTful API endpoints using Django REST Framework and optimized database models in PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Logistics Tracking Engine
+Description: Built a high-throughput event processing backend service using FastAPI, Redis, and PostgreSQL for live fleet tracking.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2022
+
+Certifications:
+- PCAP – Certified Associate in Python Programming
+
+
+==============================
+CANDIDATE candidate_082
+==============================
+
+Candidate ID: candidate_082
+Name: Meera Nambiar
+Email: meera.nambiar.fe@example.com
+Phone: +91-90000-11282
+Location: Trivandrum, India
+
+Professional Summary:
+Frontend Engineer with 3 years of experience crafting dynamic, high-performance web applications using React, Next.js, and TypeScript. Expert in state management with Redux Toolkit and layout design using Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: WebWave Digital
+Role: Frontend Engineer
+Duration: August 2023 – Present (3 years 0 months)
+Description:
+Built customer-facing web interfaces using React and Next.js. Optimized dynamic pages for high performance and engineered responsive components with Tailwind CSS.
+
+Company: Pixel Studio
+Role: Junior Web Developer
+Duration: June 2023 – July 2023 (1 month)
+Description:
+Converted UI mockups into responsive HTML/CSS pages and integrated basic React components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Telehealth Patient Portal
+Description: Created a responsive web app using Next.js, React, and Tailwind CSS allowing users to schedule appointments and view diagnostic reports.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_083
+==============================
+
+Candidate ID: candidate_083
+Name: Rohan Kulkarni
+Email: rohan.kulkarni.fs@example.com
+Phone: +91-90000-11283
+Location: Pune, India
+
+Professional Summary:
+Full-Stack Developer with 4 years of experience delivering full-stack web applications using React on the frontend and Node.js with Express on the backend, alongside PostgreSQL databases. Skilled in REST API design, JWT authentication, and containerization.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: Apex Cloud Labs
+Role: Full-Stack Developer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Engineered full-stack features using React frontends and Node.js/Express APIs. Designed relational schemas in PostgreSQL and integrated JWT authentication workflows.
+
+Company: SoftTech Solutions
+Role: Junior Full-Stack Developer
+Duration: August 2022 – October 2023 (1 year 3 months)
+Description:
+Maintained Node.js microservices and authored custom SQL migration scripts for PostgreSQL databases.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Multi-Tenant Inventory Platform
+Description: Built an end-to-end management portal with React, Express, and PostgreSQL featuring containerized deployment workflows via Docker.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, JWT
+
+Education:
+Degree: B.E. in Information Technology
+Institution: Pune Institute of Computer Technology (PICT), Pune
+Graduation Year: 2022
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)
+
+
+==============================
+CANDIDATE candidate_084
+==============================
+
+Candidate ID: candidate_084
+Name: Swati Deshmukh
+Email: swati.d.devops@example.com
+Phone: +91-90000-11284
+Location: Bengaluru, India
+
+Professional Summary:
+DevOps & Cloud Engineer with 5 years of experience architecting cloud infrastructure on AWS, orchestrating containers via Docker and Kubernetes, and automating CI/CD pipelines using GitHub Actions and Terraform.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: CloudNative Tech
+Role: Senior DevOps Engineer
+Duration: October 2023 – Present (2 years 10 months)
+Description:
+Architected production Kubernetes clusters on AWS EKS using Terraform. Built standardized CI/CD automated deployment pipelines with GitHub Actions.
+
+Company: Enterprise IT Systems
+Role: Systems & Cloud Administrator
+Duration: May 2021 – September 2023 (2 years 5 months)
+Description:
+Managed AWS EC2, S3, and RDS infrastructure setups. Containerized internal applications using Docker and configured automated monitoring scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Multi-Region Infrastructure Automation
+Description: Designed modular Terraform templates to provision multi-region AWS microservices environments with EKS clusters.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.E. in Computer Science
+Institution: RV College of Engineering, Bengaluru
+Graduation Year: 2021
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate
+
+
+==============================
+CANDIDATE candidate_085
+==============================
+
+Candidate ID: candidate_085
+Name: Aditya Roy
+Email: aditya.roy.ai@example.com
+Phone: +91-90000-11285
+Location: Kolkata, India
+
+Professional Summary:
+AI Developer with 2 years of experience specializing in Natural Language Processing, Retrieval-Augmented Generation (RAG) architectures, and LLM orchestration using Python, LangChain, and ChromaDB.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- Machine Learning
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: Cognitive Tech Systems
+Role: Generative AI Developer
+Duration: August 2024 – Present (2 years 0 months)
+Description:
+Constructed document semantic search pipelines using LangChain, ChromaDB vector stores, and OpenAI API embeddings. Wrapped processing logic into FastAPI backend endpoints.
+
+Company: DataInsight Labs
+Role: Junior Data Analyst
+Duration: January 2024 – July 2024 (7 months)
+Description:
+Cleaned unstructured datasets using Python and Pandas and authored automated SQL queries.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Smart Legal Document Search Bot
+Description: Developed a vector search Q&A application using LangChain and ChromaDB to perform semantic retrieval over corporate contracts.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Heritage Institute of Technology, Kolkata
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development
+
+
+==============================
+CANDIDATE candidate_086
+==============================
+
+Candidate ID: candidate_086
+Name: Suresh Menon
+Email: suresh.menon.java@example.com
+Phone: +91-90000-11286
+Location: Chennai, India
+
+Professional Summary:
+Senior Java Backend Engineer with 7 years of enterprise experience building high-performance microservices, REST APIs, and transactional applications using Java, Spring Boot, MySQL, and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Kafka
+- Maven
+- Git
+
+Work Experience:
+Company: Global FinTech Systems
+Role: Lead Backend Engineer
+Duration: December 2022 – Present (3 years 8 months)
+Description:
+Architected core transaction engines and microservices utilizing Java and Spring Boot. Managed database performance tuning and schema migrations on PostgreSQL. Integrated Kafka for asynchronous event processing.
+
+Company: Enterprise SoftCorp
+Role: Senior Java Developer
+Duration: July 2019 – November 2022 (3 years 5 months)
+Description:
+Developed microservice applications using Spring Boot and Hibernate. Implemented Spring Security and JWT authentication.
+
+Company: TechSoft Labs
+Role: Java Developer
+Duration: June 2017 – June 2019 (2 years 1 month)
+Description:
+Built enterprise Java modules and maintained relational database queries in MySQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: High-Volume Payment Settlement Gateway
+Description: Engineered a microservices settlement platform handling high transaction throughput using Java, Spring Boot, PostgreSQL, and Kafka.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Anna University (CEG Campus), Chennai
+Graduation Year: 2017
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer
+
+
+==============================
+CANDIDATE candidate_087
+==============================
+
+Candidate ID: candidate_087
+Name: Kavita Rao
+Email: kavita.rao.switch@example.com
+Phone: +91-90000-11287
+Location: Hyderabad, India
+
+Professional Summary:
+Former Quality Assurance Engineer with 4 years of software testing experience who transitioned into Software Engineering. Possesses 1 year of practical backend experience developing Python web applications with Django and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Selenium
+- Git
+
+Work Experience:
+Company: SoftwareCraft Studios
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API endpoints using Django REST Framework and PostgreSQL database models. Authored unit test suites for API validation.
+
+Company: TechQuality Labs
+Role: QA Automation Engineer
+Duration: July 2021 – July 2025 (4 years 1 month)
+Description:
+Authored automated web test suites using Python and Selenium. Conducted API test execution and defect logging.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Test Execution Metrics Tracker
+Description: Created a web backend service using Django and PostgreSQL to track and report daily test run results across projects.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Electronics and Communication Engineering
+Institution: Jawaharlal Nehru Technological University (JNTU), Hyderabad
+Graduation Year: 2021
+
+Certifications:
+- Complete Python Developer (Udemy)
+
+
+==============================
+CANDIDATE candidate_088
+==============================
+
+Candidate ID: candidate_088
+Name: Kunal Verma
+Email: kunal.verma.py@example.com
+Phone: +91-90000-11288
+Location: Noida, India
+
+Professional Summary:
+Backend Developer with 2 years of experience building lightweight backend services and REST APIs with Python, Flask, and PostgreSQL. Experienced in database schema creation and SQL optimization.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: NextGen Web Solutions
+Role: Python Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Developed REST API routes using Python and Flask. Designed database schemas and optimized SQL queries in PostgreSQL.
+
+Company: CyberCode Studios
+Role: Software Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted in writing Flask application routes and creating technical API documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal Task Tracker Backend
+Description: Built a lightweight REST service using Flask and PostgreSQL for managing team task allocations and statuses.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Jaypee Institute of Information Technology, Noida
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)
+
+
+==============================
+CANDIDATE candidate_089
+==============================
+
+Candidate ID: candidate_089
+Name: Sangeeta Sharma
+Email: sangeeta.sharma.kw@example.com
+Phone: +91-90000-11289
+Location: Gurgaon, India
+
+Professional Summary:
+IT Technical Recruiter listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL on resume qualifications. Professional experience focuses on talent acquisition, technical interviewing, and sourcing engineering candidates.
+
+Skills:
+- Technical Sourcing
+- Candidate Assessment
+- Talent Acquisition
+- Python (Basic)
+- HTML (Basic)
+- HR Operations
+
+Work Experience:
+Company: Global Talent Partners
+Role: Senior IT Recruiter
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Sourced engineering talent for cloud engineering (AWS), DevOps (Docker, Kubernetes), and full-stack software development roles (Python, React, PostgreSQL).
+
+Company: Enterprise Hiring Solutions
+Role: Recruiting Coordinator
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Coordinated interview schedules, managed applicant tracking software, and evaluated resume submissions.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Recruitment Workflow Automation Specs
+Description: Drafted functional requirements for an internal applicant tracking and candidate assessment dashboard.
+Technologies: Talent Acquisition, Process Mapping
+
+Education:
+Degree: B.A. in Psychology / Computer Applications
+Institution: Delhi University
+Graduation Year: 2020
+
+Certifications:
+- Certified Internet Recruiter (CIR)
+
+
+==============================
+CANDIDATE candidate_090
+==============================
+
+Candidate ID: candidate_090
+Name: Arvind Nair
+Email: arvind.nair.grad@example.com
+Phone: +91-90000-11290
+Location: Kochi, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core skills in backend development, relational database design, and object-oriented programming. Hands-on project experience building Python REST backends with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: ByteEdge Labs
+Role: Backend Development Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted engineering teams in constructing REST endpoints using Python and FastAPI, managing PostgreSQL schema updates, and performing unit testing.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Student Attendance Management API
+Description: Developed a REST API web backend using FastAPI and PostgreSQL database for managing university attendance records.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Model Engineering College, Thrikkakara, Kochi
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)
+
+==============================
+CANDIDATE candidate_091
+==============================
+
+Candidate ID: candidate_091
+Name: Siddharth Verma
+Email: siddharth.verma.py@example.com
+Phone: +91-90000-11291
+Location: Noida, India
+
+Professional Summary:
+Python Backend Developer with 3.5 years of experience architecting microservices and scalable web backends using FastAPI, Django, and PostgreSQL. Proficient in Celery task queues, Redis caching, Docker containerization, and RESTful API engineering.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: CloudScale Technologies
+Role: Backend Software Engineer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Architected high-concurrency backend services using FastAPI and PostgreSQL. Engineered asynchronous background task modules using Celery and Redis. Optimized Docker container configurations for production deployment.
+
+Company: DataCode Labs
+Role: Junior Python Developer
+Duration: March 2023 – October 2023 (8 months)
+Description:
+Developed backend REST APIs using Django REST Framework and optimized database models in PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Webhook Dispatcher
+Description: Built a high-throughput event notification service using FastAPI, Celery, Redis, and PostgreSQL to handle incoming webhooks.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Jaypee Institute of Information Technology, Noida
+Graduation Year: 2023
+
+Certifications:
+- PCAP – Certified Associate in Python Programming
+
+
+==============================
+CANDIDATE candidate_092
+==============================
+
+Candidate ID: candidate_092
+Name: Divya Sharma
+Email: divya.sharma.fe@example.com
+Phone: +91-90000-11292
+Location: Bengaluru, India
+
+Professional Summary:
+Frontend Engineer with 4 years of experience delivering web applications using React, Next.js, and TypeScript. Experienced in client-side performance optimization, complex UI state management with Redux Toolkit, and dynamic styling with Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: NextGen Interactive
+Role: Senior Frontend Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Engineered responsive client dashboards using React, Next.js, and TypeScript. Reduced bundle load times by 30% through code splitting and tree shaking. Implemented design systems using Tailwind CSS.
+
+Company: WebCraft Systems
+Role: Frontend Developer
+Duration: August 2022 – January 2024 (1 year 6 months)
+Description:
+Built interactive web modules with React and Redux Toolkit. Integrated RESTful endpoints and optimized dynamic rendering logic.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Financial Portfolio Tracking Dashboard
+Description: Developed a dynamic analytics interface using Next.js, React, Tailwind CSS, and Chart.js for real-time portfolio management.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.E. in Computer Science
+Institution: RV College of Engineering, Bengaluru
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate
+
+
+==============================
+CANDIDATE candidate_093
+==============================
+
+Candidate ID: candidate_093
+Name: Krunal Mehta
+Email: krunal.mehta.fs@example.com
+Phone: +91-90000-11293
+Location: Ahmedabad, India
+
+Professional Summary:
+Full-Stack Developer with 2.5 years of experience delivering full-stack web applications using React on the frontend and Node.js with Express on the backend, alongside PostgreSQL databases. Skilled in JWT authentication, API design, and containerization.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: CoreTech Systems
+Role: Full-Stack Developer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Engineered full-stack modules using React frontend and Node.js/Express APIs. Authored database schemas in PostgreSQL and integrated JWT authentication workflows.
+
+Company: Digital Wave Labs
+Role: Junior Web Developer
+Duration: July 2023 – February 2024 (8 months)
+Description:
+Assisted in building Express API endpoints and maintaining PostgreSQL relational database models.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: B2B Procurement Workspace
+Description: Built a full-stack SaaS platform using React, Node.js, Express, and PostgreSQL featuring Docker container deployments.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, JWT
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Nirma University, Ahmedabad
+Graduation Year: 2023
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)
+
+
+==============================
+CANDIDATE candidate_094
+==============================
+
+Candidate ID: candidate_094
+Name: Shweta Joshi
+Email: shweta.joshi.devops@example.com
+Phone: +91-90000-11294
+Location: Pune, India
+
+Professional Summary:
+DevOps & Infrastructure Engineer with 5.5 years of experience architecting AWS cloud infrastructure, orchestrating Docker containers via Kubernetes EKS clusters, and constructing automated CI/CD pipelines using GitHub Actions and Terraform.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: CloudNative Operations
+Role: Principal DevOps Specialist
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Architected production Kubernetes clusters on AWS EKS using Terraform. Constructed standardized CI/CD deployment automation pipelines with GitHub Actions. Reduced build execution time by 40%.
+
+Company: Global IT Infra
+Role: Cloud Engineer
+Duration: May 2021 – October 2023 (2 years 6 months)
+Description:
+Managed AWS EC2, S3, RDS, and CloudWatch infrastructure setups. Containerized microservice applications using Docker.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Zero-Downtime Infrastructure Pipeline
+Description: Built an automated deployment stack using AWS, Terraform, Kubernetes, Helm, and GitHub Actions.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: College of Engineering Pune (COEP)
+Graduation Year: 2021
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate
+
+
+==============================
+CANDIDATE candidate_095
+==============================
+
+Candidate ID: candidate_095
+Name: Tarun Nair
+Email: tarun.nair.ai@example.com
+Phone: +91-90000-11295
+Location: Hyderabad, India
+
+Professional Summary:
+AI Solutions Engineer with 1.5 years of experience specializing in NLP, Retrieval-Augmented Generation (RAG) frameworks, and vector search implementations using Python, LangChain, and ChromaDB.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: Neural Tech Labs
+Role: AI Backend Developer
+Duration: April 2025 – Present (1 year 4 months)
+Description:
+Architected document semantic search workflows using LangChain and ChromaDB. Exposed model processing pipelines through high-performance FastAPI microservices.
+
+Company: DataScale Systems
+Role: Data Analyst Intern
+Duration: September 2024 – March 2025 (7 months)
+Description:
+Processed unstructured text datasets using Python and Pandas and authored automated analytical queries in SQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: AI Technical Documentation Assistant
+Description: Developed a RAG-backed Q&A application using LangChain, ChromaDB, and FastAPI to perform semantic retrieval over software API documentation.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science (Data Science)
+Institution: International Institute of Information Technology (IIIT), Hyderabad
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development
+
+
+==============================
+CANDIDATE candidate_096
+==============================
+
+Candidate ID: candidate_096
+Name: Ankur Kulkarni
+Email: ankur.k.java@example.com
+Phone: +91-90000-11296
+Location: Mumbai, India
+
+Professional Summary:
+Senior Java Backend Engineer with 6 years of experience building enterprise microservices, REST APIs, and transactional applications using Java, Spring Boot, MySQL, and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Kafka
+- Maven
+- Git
+
+Work Experience:
+Company: Enterprise FinTech Labs
+Role: Senior Java Software Engineer
+Duration: January 2023 – Present (3 years 7 months)
+Description:
+Architected high-throughput microservices using Java and Spring Boot. Managed database schema design and performance tuning on PostgreSQL. Integrated Kafka messaging queues.
+
+Company: Core Software Systems
+Role: Java Backend Developer
+Duration: August 2020 – December 2022 (2 years 5 months)
+Description:
+Constructed backend REST APIs using Spring Boot and Hibernate. Maintained relational database tables in MySQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Transaction Authorization Engine
+Description: Designed a microservices backend platform handling high-volume card authorization requests using Java, Spring Boot, PostgreSQL, and Kafka.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Veermata Jijabai Technological Institute (VJTI), Mumbai
+Graduation Year: 2020
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer
+
+
+==============================
+CANDIDATE candidate_097
+==============================
+
+Candidate ID: candidate_097
+Name: Pooja Pillai
+Email: pooja.pillai.switch@example.com
+Phone: +91-90000-11297
+Location: Trivandrum, India
+
+Professional Summary:
+Former Civil Design Engineer who transitioned into Software Development. Holds 1 year of hands-on web backend experience building software applications using Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Git
+
+Work Experience:
+Company: ByteCraft Innovations
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API endpoints using Django REST Framework and PostgreSQL database models. Authored automated backend unit test suites.
+
+Company: Zenith Structural Consultants
+Role: Civil Structural Engineer
+Duration: July 2021 – July 2025 (4 years 1 month)
+Description:
+Managed structural calculations, CAD blueprints, and construction site compliance reviews.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Site Inventory Tracking API
+Description: Created a backend web service using Django and PostgreSQL to track equipment movement across job sites.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Civil Engineering
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2021
+
+Certifications:
+- Complete Python Developer (Udemy)
+
+
+==============================
+CANDIDATE candidate_098
+==============================
+
+Candidate ID: candidate_098
+Name: Amitav Shah
+Email: amitav.shah.py@example.com
+Phone: +91-90000-11298
+Location: Surat, India
+
+Professional Summary:
+Backend Developer with 2 years of experience building lightweight backend services and REST APIs with Python, Flask, and PostgreSQL. Skilled in database schema creation, SQL query writing, and version control.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: Digital Craft Solutions
+Role: Python Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Engineered REST API services using Python and Flask. Designed database schemas and authored optimized queries in PostgreSQL.
+
+Company: WebTech Labs
+Role: Junior Developer Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted in developing Flask API application endpoints and maintaining OpenAPI documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal Helpdesk Backend Service
+Description: Built a lightweight REST API service using Flask and PostgreSQL to process internal IT support requests.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)
+
+
+==============================
+CANDIDATE candidate_099
+==============================
+
+Candidate ID: candidate_099
+Name: Neeta Deshmukh
+Email: neeta.deshmukh.kw@example.com
+Phone: +91-90000-11299
+Location: Pune, India
+
+Professional Summary:
+IT Business Analyst listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL qualifications on profile resume. Experienced in business process modeling and functional requirements documentation, but lacks hands-on engineering experience.
+
+Skills:
+- Business Analysis
+- Requirements Gathering
+- Process Modeling
+- Python (Basic)
+- HTML (Basic)
+- User Stories
+
+Work Experience:
+Company: Global Business Solutions
+Role: Lead IT Business Analyst
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Gathered technical requirements for cloud systems deployed on AWS, Docker, and Kubernetes using PostgreSQL databases. Mapped user stories and process flowcharts.
+
+Company: Enterprise Tech Corp
+Role: Associate Business Analyst
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Documented operational workflows, created mockups, and facilitated stakeholder requirement reviews.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Requirements Specification Matrix
+Description: Authored functional requirement specifications for a cloud resource provisioning interface.
+Technologies: Business Analysis, UML, Agile
+
+Education:
+Degree: B.E. in Information Technology
+Institution: Savitribai Phule Pune University
+Graduation Year: 2020
+
+Certifications:
+- Certified Business Analysis Professional (CBAP)
+
+
+==============================
+CANDIDATE candidate_100
+==============================
+
+Candidate ID: candidate_100
+Name: Rahul Nair
+Email: rahul.nair.grad@example.com
+Phone: +91-90000-11300
+Location: Kochi, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core competencies in web backend development, relational database architecture, and REST API design. Project experience centered on building Python backends with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CyberTech Solutions
+Role: Backend Developer Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted backend engineering teams in building REST API endpoints using Python and FastAPI, executing SQL scripts on PostgreSQL, and maintaining API tests.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Hospital Appointment Scheduling API
+Description: Developed a REST API web application using FastAPI and PostgreSQL backend as a final-year engineering capstone project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

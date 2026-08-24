@@ -1,0 +1,48 @@
+Candidate ID: candidate_026
+Name: Deepak Kulkarni
+Email: deepak.kulkarni.java@example.com
+Phone: +91-90000-11226
+Location: Pune, India
+
+Professional Summary:
+Backend Java Engineer with 5 years of enterprise application development experience utilizing Java, Spring Boot, Microservices, and REST APIs. Strong background in relational database architecture with MySQL and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- MySQL
+- PostgreSQL
+- Docker
+- Kafka
+- Git
+
+Work Experience:
+Company: Global Banking Tech Solutions
+Role: Senior Java Developer
+Duration: June 2023 – Present (3 years 2 months)
+Description:
+Architected enterprise microservices utilizing Java and Spring Boot. Managed database schema optimization for high-concurrency PostgreSQL databases. Integrated Kafka message queues for asynchronous data processing.
+
+Company: Infotech Enterprise Labs
+Role: Java Developer
+Duration: July 2021 – May 2023 (1 year 11 months)
+Description:
+Developed REST API modules for internal business systems using Spring Boot and Hibernate. Conducted unit testing and integration testing using JUnit.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: High-Speed Payment Routing Service
+Description: Designed a resilient microservice architecture for transactional payment handling leveraging Java, Spring Boot, MySQL, and Docker.
+Technologies: Java, Spring Boot, Microservices, MySQL, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Vishwakarma Institute of Technology, Pune
+Graduation Year: 2021
+
+Certifications:
+- Oracle Certified Professional: Java SE 11 Developer

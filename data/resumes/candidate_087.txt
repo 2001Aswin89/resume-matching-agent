@@ -1,0 +1,47 @@
+Candidate ID: candidate_087
+Name: Kavita Rao
+Email: kavita.rao.switch@example.com
+Phone: +91-90000-11287
+Location: Hyderabad, India
+
+Professional Summary:
+Former Quality Assurance Engineer with 4 years of software testing experience who transitioned into Software Engineering. Possesses 1 year of practical backend experience developing Python web applications with Django and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Selenium
+- Git
+
+Work Experience:
+Company: SoftwareCraft Studios
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API endpoints using Django REST Framework and PostgreSQL database models. Authored unit test suites for API validation.
+
+Company: TechQuality Labs
+Role: QA Automation Engineer
+Duration: July 2021 – July 2025 (4 years 1 month)
+Description:
+Authored automated web test suites using Python and Selenium. Conducted API test execution and defect logging.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Test Execution Metrics Tracker
+Description: Created a web backend service using Django and PostgreSQL to track and report daily test run results across projects.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Electronics and Communication Engineering
+Institution: Jawaharlal Nehru Technological University (JNTU), Hyderabad
+Graduation Year: 2021
+
+Certifications:
+- Complete Python Developer (Udemy)

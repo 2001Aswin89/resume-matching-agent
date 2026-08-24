@@ -1,0 +1,25 @@
+Job ID: jd_010
+Job Title: Cloud Solutions Architect
+Company: Enterprise Cloud Systems
+Location: Bengaluru, India (Hybrid)
+Experience Required: 6 – 9 years
+
+Job Summary:
+We are seeking an experienced Cloud Solutions Architect to guide enterprise clients through cloud migrations, multi-account AWS architectures, and serverless application designs.
+
+Key Responsibilities:
+- Architect secure, multi-region AWS cloud environments adhering to Well-Architected frameworks.
+- Design serverless microservices applications using AWS Lambda, Amazon ECS, and DynamoDB.
+- Write Infrastructure-as-Code (IaC) modular templates using Terraform and AWS CloudFormation.
+- Lead multi-account cloud migration strategies from legacy on-premises environments to AWS.
+
+Required Skills & Qualifications:
+- 6+ years of cloud engineering experience with deep focus on AWS.
+- Demonstrated expertise designing Infrastructure-as-Code solutions using Terraform.
+- Advanced knowledge of AWS Lambda, ECS container orchestration, VPC design, and IAM hierarchies.
+- Strong software development capabilities in Python or Go for cloud automation scripts.
+- Bachelor's degree in Computer Science, IT, or related field.
+
+Preferred Qualifications:
+- AWS Certified Solutions Architect – Professional certification.
+- HashiCorp Certified: Terraform Associate.

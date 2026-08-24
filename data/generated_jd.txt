@@ -1,0 +1,308 @@
+==============================
+JOB DESCRIPTION jd_001
+==============================
+
+Job ID: jd_001
+Job Title: Senior Python Backend Engineer
+Company: CloudScale Technologies
+Location: Bengaluru, India (Hybrid)
+Experience Required: 3 – 5 years
+
+Job Summary:
+We are seeking a Senior Python Backend Engineer to design, build, and scale high-concurrency microservices and asynchronous RESTful APIs using Python, FastAPI/Django, and PostgreSQL.
+
+Key Responsibilities:
+- Design and implement scalable backend microservices using Python, FastAPI, and PostgreSQL.
+- Architect high-throughput asynchronous task processing pipelines using Redis and Celery.
+- Package and deploy containerized services to cloud infrastructure (AWS) using Docker.
+- Collaborate with cross-functional product and frontend engineering teams.
+
+Required Skills & Qualifications:
+- 3+ years of professional backend development experience using Python.
+- Strong proficiency with FastAPI or Django frameworks.
+- Advanced knowledge of relational databases (PostgreSQL/MySQL) and complex query optimization.
+- Hands-on experience with Docker, Redis, and RESTful API architecture.
+- B.E. / B.Tech in Computer Science, Information Technology, or equivalent experience.
+
+Preferred Qualifications:
+- Experience with AWS services (EC2, S3, RDS).
+- Familiarity with CI/CD deployment pipelines.
+
+
+==============================
+JOB DESCRIPTION jd_002
+==============================
+
+Job ID: jd_002
+Job Title: Frontend React Developer
+Company: PixelCraft Media Solutions
+Location: Bengaluru, India (On-site)
+Experience Required: 3 – 4 years
+
+Job Summary:
+Looking for a passionate Frontend React Developer to build dynamic, accessible, and high-performance single-page web applications using React, TypeScript, and Next.js.
+
+Key Responsibilities:
+- Develop modular, reusable UI components with React, TypeScript, and modern CSS frameworks.
+- Integrate frontend client interfaces with backend RESTful endpoints.
+- Maintain high code quality through unit and component testing using Jest and React Testing Library.
+- Optimize frontend web assets for maximum cross-browser performance and accessibility.
+
+Required Skills & Qualifications:
+- 3+ years of web frontend software engineering experience with React.
+- Advanced proficiency in JavaScript (ES6+), TypeScript, HTML5, and CSS3.
+- Proven experience with state management libraries (Redux Toolkit) and Next.js.
+- Solid experience writing unit test cases using Jest or Vitest.
+- Bachelor’s degree in Computer Science or relevant technical discipline.
+
+Preferred Qualifications:
+- Experience with Tailwind CSS or UI design systems.
+- Familiarity with client-side performance monitoring.
+
+
+==============================
+JOB DESCRIPTION jd_003
+==============================
+
+Job ID: jd_003
+Job Title: Full-Stack Engineer (React & Node.js)
+Company: Synthetix Software Labs
+Location: Ahmedabad, India (Remote)
+Experience Required: 2 – 4 years
+
+Job Summary:
+We are hiring a Full-Stack Engineer to own end-to-end features across our core SaaS workspace application using React on the frontend and Node.js/Express with PostgreSQL on the backend.
+
+Key Responsibilities:
+- Build full-stack application modules using React, Node.js, and Express.
+- Design relational database models in PostgreSQL and optimize REST API query performance.
+- Containerize application stacks using Docker for seamless dev/staging parity.
+- Implement secure JWT-based authentication and role-based access control workflows.
+
+Required Skills & Qualifications:
+- 2+ years of full-stack development experience utilizing Node.js and React.
+- Strong knowledge of JavaScript, TypeScript, and asynchronous programming.
+- Hands-on experience designing relational database schemas in PostgreSQL.
+- Proficiency with Docker container setup and RESTful API standards.
+- B.E. / B.Tech / MCA in Computer Science or related fields.
+
+Preferred Qualifications:
+- Experience deploying containers to cloud environments (AWS/GCP).
+- Knowledge of automated integration testing with Jest/Supertest.
+
+
+==============================
+JOB DESCRIPTION jd_004
+==============================
+
+Job ID: jd_004
+Job Title: Senior Java Developer (Microservices)
+Company: CoreScale Financial Technologies
+Location: Mumbai, India (Hybrid)
+Experience Required: 5 – 8 years
+
+Job Summary:
+Seeking a Senior Java Developer to lead the design and implementation of mission-critical, high-concurrency financial microservices backed by Java 17, Spring Boot, and Kafka.
+
+Key Responsibilities:
+- Architect enterprise-grade backend microservices using Java and Spring Boot.
+- Manage high-throughput event streaming architectures using Apache Kafka.
+- Perform database performance tuning and query optimization on PostgreSQL/MySQL platforms.
+- Mentor junior engineers and champion standard architectural patterns.
+
+Required Skills & Qualifications:
+- 5+ years of software engineering experience focusing on Java and Spring Boot.
+- Deep expertise in distributed microservices patterns and relational databases.
+- Practical experience integrating event streaming solutions like Apache Kafka.
+- Expertise with ORM tools (Hibernate/JPA) and container technology (Docker).
+- Bachelor's or Master's degree in Computer Science or Engineering.
+
+Preferred Qualifications:
+- Oracle Certified Professional (Java SE).
+- Experience in fintech or high-frequency transaction systems.
+
+
+==============================
+JOB DESCRIPTION jd_005
+==============================
+
+Job ID: jd_005
+Job Title: Cloud & DevOps Engineer
+Company: CloudPulse Operations
+Location: Pune, India (Hybrid)
+Experience Required: 4 – 6 years
+
+Job Summary:
+Join our platform platform team to provision scalable AWS cloud environments via Terraform and maintain enterprise Kubernetes (EKS) container clusters.
+
+Key Responsibilities:
+- Automate cloud infrastructure lifecycle management across multi-region AWS environments using Terraform.
+- Oversee Kubernetes (EKS) cluster deployment, scaling, monitoring, and workload maintenance.
+- Construct automated, zero-downtime CI/CD build and release pipelines (GitHub Actions / Jenkins).
+- Implement cluster monitoring and alerting solutions using Prometheus and Grafana.
+
+Required Skills & Qualifications:
+- 4+ years in DevOps or Cloud Infrastructure engineering roles.
+- Expert-level command over AWS core services (VPC, EC2, IAM, EKS, S3).
+- Hands-on experience with Terraform Infrastructure-as-Code (IaC) and Kubernetes orchestration.
+- Proficiency with Docker containerization, Linux administration, and Shell/Python scripting.
+- B.E. / B.Tech in Computer Science or IT.
+
+Preferred Qualifications:
+- Certified Kubernetes Administrator (CKA).
+- AWS Certified Solutions Architect credential.
+
+
+==============================
+JOB DESCRIPTION jd_006
+==============================
+
+Job ID: jd_006
+Job Title: Data & Machine Learning Engineer
+Company: DataVanguard Analytics
+Location: Chennai, India (On-site)
+Experience Required: 2 – 4 years
+
+Job Summary:
+We are looking for a Data / ML Engineer to construct scalable ETL data pipelines, engineer statistical feature sets, and support predictive ML models using Python and PySpark.
+
+Key Responsibilities:
+- Build and maintain automated ETL data ingestion pipelines with PySpark and Apache Airflow.
+- Perform feature engineering, statistical modeling, and data preparation using Pandas and Scikit-Learn.
+- Write complex analytical SQL queries against PostgreSQL data repositories.
+- Collaborate with Data Scientists to bring predictive models into production endpoints.
+
+Required Skills & Qualifications:
+- 2+ years of experience in Data Engineering or ML Engineering functions.
+- Strong proficiency in Python and statistical packages (Pandas, NumPy, Scikit-Learn).
+- Hands-on experience building big data pipelines with PySpark and SQL databases.
+- Experience with pipeline orchestrators like Apache Airflow.
+- B.Tech / M.Tech in CS, IT, Data Science, or related quantitative fields.
+
+Preferred Qualifications:
+- Experience deploying machine learning models via REST APIs.
+- AWS Data Engineering cloud certifications.
+
+
+==============================
+JOB DESCRIPTION jd_007
+==============================
+
+Job ID: jd_007
+Job Title: Generative AI / LLM Application Engineer
+Company: Cognitive Edge Systems
+Location: Hyderabad, India (Hybrid)
+Experience Required: 2 – 4 years
+
+Job Summary:
+Seeking an innovative AI Application Engineer to build state-of-the-art Retrieval-Augmented Generation (RAG) workflows, vector search architectures, and LLM endpoints.
+
+Key Responsibilities:
+- Design domain-specific RAG search and retrieval architectures using Python and LangChain.
+- Implement and optimize vector indexing solutions using vector databases like ChromaDB or Pinecone.
+- Expose AI pipeline workflows through production-ready FastAPI microservices.
+- Track, evaluate, and fine-tune prompt strategies and semantic similarity performance.
+
+Required Skills & Qualifications:
+- 2+ years of backend development experience with a recent focus on generative AI platforms.
+- Deep hands-on experience with Python, LLM frameworks (LangChain / LlamaIndex), and RAG.
+- Proven experience with vector databases (ChromaDB, Pinecone, or Weaviate).
+- Proficiency building asynchronous REST APIs with FastAPI and containerizing with Docker.
+- B.Tech in CS or Artificial Intelligence.
+
+Preferred Qualifications:
+- Experience with open-source model deployment and fine-tuning.
+- Contributions to open-source AI libraries or projects.
+
+
+==============================
+JOB DESCRIPTION jd_008
+==============================
+
+Job ID: jd_008
+Job Title: Junior Software Engineer
+Company: Nexus Tech Solutions
+Location: Kochi, India (On-site)
+Experience Required: 0 – 1 years
+
+Job Summary:
+We are hiring entry-level Junior Software Engineers to join our core development team, contribute clean modular code in Python/Java, and work on relational databases.
+
+Key Responsibilities:
+- Develop core application modules in Python or Java following Object-Oriented Programming rules.
+- Write efficient SQL database scripts and maintain transactional data integrity.
+- Assist in designing web frontend elements using HTML5, CSS3, and basic JavaScript.
+- Collaborate with senior developers on testing, debugging, and software documentation.
+
+Required Skills & Qualifications:
+- 0 to 1 year of software engineering experience or relevant internship experience.
+- Solid understanding of Data Structures, Algorithms, and Object-Oriented Programming (OOP).
+- Core programming competency in Python or Java.
+- Fundamental knowledge of relational SQL databases and web technologies.
+- Graduate degree (B.Tech / B.E. / MCA) in Computer Science or related track.
+
+Preferred Qualifications:
+- Completed personal or capstone web software projects.
+- Basic familiarity with Git version control workflows.
+
+
+==============================
+JOB DESCRIPTION jd_009
+==============================
+
+Job ID: jd_009
+Job Title: Platform Engineer (Python / AWS)
+Company: Omniconnect Enterprise Systems
+Location: Pune, India (Hybrid)
+Experience Required: 3 – 5 years
+
+Job Summary:
+Looking for a Platform Engineer to develop developer workspace tools, manage Python backend web services, and support core AWS cloud infrastructure assets.
+
+Key Responsibilities:
+- Build automated developer utilities and internal platform API endpoints using Python.
+- Manage transactional PostgreSQL relational database schema migrations and optimizations.
+- Maintain Docker container deployments and foundational cloud infrastructure on AWS (EC2, S3, RDS).
+- Build lightweight frontend monitoring web dashboards using React.
+
+Required Skills & Qualifications:
+- 3+ years of professional backend or platform engineering experience.
+- Advanced proficiency in Python programming and SQL schema design.
+- Hands-on experience working with core AWS cloud services and Docker containerization.
+- Basic working knowledge of frontend web frameworks like React.
+- B.E. / B.Tech in Computer Science or equivalent degree.
+
+Preferred Qualifications:
+- Experience building internal developer platforms (IDPs).
+- Relevant AWS associate or professional certifications.
+
+
+==============================
+JOB DESCRIPTION jd_010
+==============================
+
+Job ID: jd_010
+Job Title: Cloud Solutions Architect
+Company: Enterprise Cloud Systems
+Location: Bengaluru, India (Hybrid)
+Experience Required: 6 – 9 years
+
+Job Summary:
+We are seeking an experienced Cloud Solutions Architect to guide enterprise clients through cloud migrations, multi-account AWS architectures, and serverless application designs.
+
+Key Responsibilities:
+- Architect secure, multi-region AWS cloud environments adhering to Well-Architected frameworks.
+- Design serverless microservices applications using AWS Lambda, Amazon ECS, and DynamoDB.
+- Write Infrastructure-as-Code (IaC) modular templates using Terraform and AWS CloudFormation.
+- Lead multi-account cloud migration strategies from legacy on-premises environments to AWS.
+
+Required Skills & Qualifications:
+- 6+ years of cloud engineering experience with deep focus on AWS.
+- Demonstrated expertise designing Infrastructure-as-Code solutions using Terraform.
+- Advanced knowledge of AWS Lambda, ECS container orchestration, VPC design, and IAM hierarchies.
+- Strong software development capabilities in Python or Go for cloud automation scripts.
+- Bachelor's degree in Computer Science, IT, or related field.
+
+Preferred Qualifications:
+- AWS Certified Solutions Architect – Professional certification.
+- HashiCorp Certified: Terraform Associate.

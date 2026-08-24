@@ -1,0 +1,51 @@
+Candidate ID: candidate_035
+Name: Divya Sharma
+Email: divya.sharma.ai@example.com
+Phone: +91-90000-11235
+Location: Bengaluru, India
+
+Professional Summary:
+AI Solutions Engineer with 2 years of experience specializing in Generative AI architectures, RAG frameworks, and NLP pipelines using Python, LangChain, and ChromaDB. Proficient in embedding generation and LLM prompt engineering.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- Machine Learning
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- REST APIs
+- Git
+
+Work Experience:
+Company: Cognitive AI Tech
+Role: AI & NLP Engineer
+Duration: August 2024 – Present (2 years 0 months)
+Description:
+Designed enterprise Retrieval-Augmented Generation (RAG) applications integrating LangChain and ChromaDB. Developed specialized Python preprocessing scripts for unstructured textual datasets. Exposed backend AI features through RESTful endpoints.
+
+Company: DataInsight Systems
+Role: AI Intern
+Duration: February 2024 – July 2024 (6 months)
+Description:
+Assisted in training baseline machine learning models and evaluating LLM generation outputs.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Financial News Semantic Search
+Description: Built a semantic search platform indexing real-time news articles using ChromaDB vector database and LangChain retrieval pipelines.
+Technologies: Python, LangChain, RAG, ChromaDB, SQL
+
+Education:
+Degree: B.Tech in Computer Science with AI Specialization
+Institution: PES University, Bengaluru
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development

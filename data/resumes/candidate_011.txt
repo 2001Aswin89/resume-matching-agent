@@ -1,0 +1,49 @@
+Candidate ID: candidate_011
+Name: Rohan Joshi
+Email: rohan.joshi.dev@example.com
+Phone: +91-90000-11211
+Location: Bengaluru, India
+
+Professional Summary:
+Python Backend Developer with 3 years of experience specializing in high-performance web APIs using FastAPI and Django. Proven track record in relational database design with PostgreSQL, cache layer integration with Redis, and containerized deployments using Docker and AWS.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- AWS (EC2, S3)
+- Git
+- CI/CD
+
+Work Experience:
+Company: TechStack Innovations
+Role: Backend Developer
+Duration: August 2023 – Present (3 years 0 months)
+Description:
+Designed and implemented async microservices using FastAPI and PostgreSQL. Integrated Redis caching to reduce database read pressure on high-traffic endpoints by 40%. Managed CI/CD deployment pipelines using GitHub Actions to AWS EC2 instances.
+
+Company: DataByte Solutions
+Role: Junior Python Developer
+Duration: June 2023 – July 2023 (2 months)
+Description:
+Assisted in developing RESTful endpoints using Django REST framework and writing PostgreSQL migration scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-time Notification Engine
+Description: Built a lightweight async notification dispatch engine using FastAPI, Redis pub/sub, and PostgreSQL for logging user preferences.
+Technologies: Python, FastAPI, Redis, PostgreSQL, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2023
+
+Certifications:
+- AWS Certified Developer – Associate

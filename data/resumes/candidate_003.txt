@@ -1,0 +1,49 @@
+Candidate ID: candidate_003
+Name: Rohan Verma
+Email: rohan.verma.fe@example.com
+Phone: +91-90000-11003
+Location: Bengaluru, India
+
+Professional Summary:
+Frontend Developer with 4 years of hands-on experience designing dynamic, responsive web interfaces using React, TypeScript, HTML5/CSS3, Jest, and modern client state management.
+
+Skills:
+- React
+- JavaScript
+- TypeScript
+- HTML5 / CSS3
+- REST APIs
+- Jest
+- React Testing Library
+- Next.js
+- Redux Toolkit
+- Git
+
+Work Experience:
+Company: PixelCraft Media Solutions
+Role: Frontend Software Engineer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Engineered responsive frontend single-page applications using React, TypeScript, and Next.js. Authored extensive unit and component test suites using Jest and React Testing Library.
+
+Company: WebCraft Interfaces
+Role: Junior React Developer
+Duration: August 2022 – February 2024 (1 year 7 months)
+Description:
+Developed reusable UI component libraries with React and CSS modules while integrating backend RESTful APIs.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Interactive Analytics Dashboard
+Description: Built a modular visual data dashboard with React, TypeScript, and Tailwind CSS, maintaining 85%+ automated test coverage via Jest.
+Technologies: React, TypeScript, Next.js, Jest, REST APIs
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

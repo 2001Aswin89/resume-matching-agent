@@ -1,0 +1,25 @@
+Job ID: jd_004
+Job Title: Senior Java Developer (Microservices)
+Company: CoreScale Financial Technologies
+Location: Mumbai, India (Hybrid)
+Experience Required: 5 – 8 years
+
+Job Summary:
+Seeking a Senior Java Developer to lead the design and implementation of mission-critical, high-concurrency financial microservices backed by Java 17, Spring Boot, and Kafka.
+
+Key Responsibilities:
+- Architect enterprise-grade backend microservices using Java and Spring Boot.
+- Manage high-throughput event streaming architectures using Apache Kafka.
+- Perform database performance tuning and query optimization on PostgreSQL/MySQL platforms.
+- Mentor junior engineers and champion standard architectural patterns.
+
+Required Skills & Qualifications:
+- 5+ years of software engineering experience focusing on Java and Spring Boot.
+- Deep expertise in distributed microservices patterns and relational databases.
+- Practical experience integrating event streaming solutions like Apache Kafka.
+- Expertise with ORM tools (Hibernate/JPA) and container technology (Docker).
+- Bachelor's or Master's degree in Computer Science or Engineering.
+
+Preferred Qualifications:
+- Oracle Certified Professional (Java SE).
+- Experience in fintech or high-frequency transaction systems.

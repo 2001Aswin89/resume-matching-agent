@@ -1,0 +1,25 @@
+Job ID: jd_009
+Job Title: Platform Engineer (Python / AWS)
+Company: Omniconnect Enterprise Systems
+Location: Pune, India (Hybrid)
+Experience Required: 3 – 5 years
+
+Job Summary:
+Looking for a Platform Engineer to develop developer workspace tools, manage Python backend web services, and support core AWS cloud infrastructure assets.
+
+Key Responsibilities:
+- Build automated developer utilities and internal platform API endpoints using Python.
+- Manage transactional PostgreSQL relational database schema migrations and optimizations.
+- Maintain Docker container deployments and foundational cloud infrastructure on AWS (EC2, S3, RDS).
+- Build lightweight frontend monitoring web dashboards using React.
+
+Required Skills & Qualifications:
+- 3+ years of professional backend or platform engineering experience.
+- Advanced proficiency in Python programming and SQL schema design.
+- Hands-on experience working with core AWS cloud services and Docker containerization.
+- Basic working knowledge of frontend web frameworks like React.
+- B.E. / B.Tech in Computer Science or equivalent degree.
+
+Preferred Qualifications:
+- Experience building internal developer platforms (IDPs).
+- Relevant AWS associate or professional certifications.

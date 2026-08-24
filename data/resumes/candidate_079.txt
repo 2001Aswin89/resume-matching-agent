@@ -1,0 +1,45 @@
+Candidate ID: candidate_079
+Name: Rashmi Joshi
+Email: rashmi.joshi.kw@example.com
+Phone: +91-90000-11279
+Location: Mumbai, India
+
+Professional Summary:
+IT Procurement & Resource Specialist listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL qualifications on resume profile. Experienced in IT vendor negotiation, license tracking, and hardware procurement, but lacks direct hands-on software development experience.
+
+Skills:
+- Vendor Management
+- IT Procurement
+- Contract Negotiation
+- Python (Basic)
+- HTML (Basic)
+- Asset Tracking
+
+Work Experience:
+Company: Global Tech Operations
+Role: IT Operations & Procurement Officer
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Managed licensing compliance and vendor contracts across cloud infrastructure (AWS), container platforms (Docker, Kubernetes), and database deployments (PostgreSQL).
+
+Company: Enterprise Systems Ltd
+Role: Procurement Assistant
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Assisted in hardware acquisition planning, vendor invoice auditing, and software subscription tracking.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Asset Allocation Management Portal
+Description: Documented operational guidelines for an internal hardware and software inventory tracking system.
+Technologies: Procurement, IT Asset Management
+
+Education:
+Degree: B.Sc in Computer Science
+Institution: University of Mumbai
+Graduation Year: 2020
+
+Certifications:
+- ITIL Foundation Certificate in IT Service Management

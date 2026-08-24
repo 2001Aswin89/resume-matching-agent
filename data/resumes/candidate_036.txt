@@ -1,0 +1,55 @@
+Candidate ID: candidate_036
+Name: Rajesh Iyer
+Email: rajesh.iyer.java@example.com
+Phone: +91-90000-11236
+Location: Mumbai, India
+
+Professional Summary:
+Senior Java Backend Engineer with 6.5 years of enterprise application development experience. Deep expertise in building high-throughput microservices using Java, Spring Boot, REST APIs, and relational databases like MySQL and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- PostgreSQL
+- MySQL
+- Hibernate
+- Docker
+- Maven
+- Git
+
+Work Experience:
+Company: Apex Banking Solutions
+Role: Lead Java Architect
+Duration: March 2023 – Present (3 years 5 months)
+Description:
+Engineered resilient, transactional backend microservices using Java and Spring Boot. Managed database schema optimization, query execution plans, and caching in PostgreSQL. Supervised a team of 6 backend developers.
+
+Company: Core Logic Systems
+Role: Senior Java Developer
+Duration: July 2020 – February 2023 (2 years 8 months)
+Description:
+Developed enterprise web applications with Java and Spring Boot. Integrated Spring Security and OAuth2 authentication frameworks.
+
+Company: Enterprise InfoTech
+Role: Java Developer
+Duration: June 2018 – June 2020 (2 years 1 month)
+Description:
+Maintained legacy Java J2EE modules, wrote unit test suites with JUnit, and managed relational database schema migrations.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Distributed Ledger Clearing Gateway
+Description: Built a high-concurrency event-driven processing system utilizing Java, Spring Boot, PostgreSQL, and Docker microservices.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Veermata Jijabai Technological Institute (VJTI), Mumbai
+Graduation Year: 2018
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer

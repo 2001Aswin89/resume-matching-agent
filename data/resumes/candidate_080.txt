@@ -1,0 +1,41 @@
+Candidate ID: candidate_080
+Name: Akash Sharma
+Email: akash.sharma.grad@example.com
+Phone: +91-90000-11280
+Location: Bengaluru, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core competencies in web software development, database design, and object-oriented programming. Hands-on project experience focused on constructing Python web backends with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CodeEdge Labs
+Role: Backend Engineering Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted backend engineering teams in constructing REST endpoints using Python and FastAPI, executing SQL scripts on PostgreSQL, and maintaining API tests.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Commerce Inventory API
+Description: Developed a REST API web service using FastAPI and PostgreSQL backend as a final-year engineering capstone project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.E. in Computer Science
+Institution: BMS College of Engineering, Bengaluru
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

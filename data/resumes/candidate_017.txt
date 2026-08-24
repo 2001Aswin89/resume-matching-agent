@@ -1,0 +1,48 @@
+Candidate ID: candidate_017
+Name: Rajesh Menon
+Email: rajesh.menon.switch@example.com
+Phone: +91-90000-11217
+Location: Trivandrum, India
+
+Professional Summary:
+Former QA Engineer with 4 years of manual and automation testing background who transitioned into Python Backend Development. Holds 1 year of practical backend experience writing Django microservices and executing SQL database queries.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- Selenium
+- Automated Testing
+- Git
+
+Work Experience:
+Company: TechLogix Systems
+Role: Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API modules using Django REST Framework and PostgreSQL for customer management modules. Wrote unit tests for backend API routes.
+
+Company: QualityFirst Labs
+Role: Senior QA Automation Engineer
+Duration: June 2021 – July 2025 (4 years 2 months)
+Description:
+Automated web testing frameworks using Python and Selenium. Conducted API testing with Postman and maintained regression test suites.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Test Report Portal
+Description: Built a internal reporting web application in Django and PostgreSQL that logs automated QA run runs and outputs analytics.
+Technologies: Python, Django, PostgreSQL, Automated Testing
+
+Education:
+Degree: B.Tech in Electronics & Communication
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2021
+
+Certifications:
+- ISTQB Certified Tester
+- Python Developer Certification (Coursera)

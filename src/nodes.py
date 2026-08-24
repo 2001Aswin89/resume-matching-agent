@@ -1,72 +1,499 @@
 import json
+import re
 from typing import Any
 
 from langchain_core.messages import HumanMessage
 
-from src.llm import get_llm
 from src.state import AgentState
 from src.tools.agent_tools import extract_requirements
 from src.tools.rag_tools import search_resumes
 
 
-def parse_jd(state: AgentState) -> dict:
-    """
-    Extract the job description from the latest human message.
+# ---------------------------------------------------------------------------
+# Helpers
+# ---------------------------------------------------------------------------
 
-    Returns only the state field updated by this node.
-    """
+def _latest_human_message(state: AgentState) -> str:
+    """Return the latest human message as text."""
     messages = state.get("messages", [])
 
     for message in reversed(messages):
         if isinstance(message, HumanMessage):
-            return {
-                "jd_text": message.content,
-            }
+            return str(message.content)
 
         if getattr(message, "type", None) == "human":
-            return {
-                "jd_text": message.content,
-            }
+            return str(message.content)
 
-    raise ValueError("No human message containing a job description was found.")
+    return ""
 
 
-def extract_requirements_node(state: AgentState) -> dict:
+def _normalise_skills(skills: Any) -> list[str]:
+    """Normalize candidate skills into lowercase strings."""
+    if skills is None:
+        return []
+
+    if isinstance(skills, str):
+        return [
+            item.strip().lower()
+            for item in skills.split(",")
+            if item.strip()
+        ]
+
+    if isinstance(skills, list):
+        return [
+            str(item).strip().lower()
+            for item in skills
+            if str(item).strip()
+        ]
+
+    return []
+
+
+def _normalise_requirement(value: Any) -> str:
+    """Normalize a requirement for matching."""
+    return str(value).strip().lower()
+
+
+def _candidate_evidence(
+    candidate: dict[str, Any],
+) -> dict[str, Any]:
+    """Return compact evidence used by ranking/reporting."""
+    return {
+        "id": candidate.get("id"),
+        "name": candidate.get(
+            "name",
+            candidate.get("id"),
+        ),
+        "skills": _normalise_skills(
+            candidate.get("skills")
+        )[:20],
+        "experience_years": candidate.get(
+            "experience_years",
+            0,
+        ),
+        "education": candidate.get(
+            "education",
+            [],
+        ),
+        "snippet": str(
+            candidate.get(
+                "snippet",
+                "",
+            )
+        )[:500],
+        "similarity_score": candidate.get(
+            "similarity_score",
+            0,
+        ),
+    }
+
+
+def _find_candidate(
+    candidate_pool: list[dict[str, Any]],
+    candidate_id: str,
+) -> dict[str, Any] | None:
+    """Find an original candidate by ID."""
+    for candidate in candidate_pool:
+        if candidate.get("id") == candidate_id:
+            return candidate
+
+    return None
+
+
+# ---------------------------------------------------------------------------
+# Requirement parsing
+# ---------------------------------------------------------------------------
+
+def _extract_experience_requirement(
+    requirement: str,
+) -> float | None:
     """
-    Extract structured must-have and nice-to-have requirements
-    from the current job description.
+    Extract a minimum experience requirement.
+
+    Examples:
+        "2 years experience" -> 2
+        "3+ years" -> 3
+        "at least 2 years" -> 2
+        "minimum 4 years of experience" -> 4
+    """
+    text = requirement.lower().strip()
+
+    experience_keywords = [
+        "year",
+        "years",
+        "yr",
+        "yrs",
+        "experience",
+        "experienced",
+    ]
+
+    if not any(
+        keyword in text
+        for keyword in experience_keywords
+    ):
+        return None
+
+    patterns = [
+        r"(\d+(?:\.\d+)?)\s*\+?\s*(?:years?|yrs?|yr)\b",
+        r"(?:at\s+least|minimum\s+of?|minimum)\s+(\d+(?:\.\d+)?)",
+        r"(\d+(?:\.\d+)?)\s*\+?\s*(?:years?|yrs?|yr)\s+of\s+experience",
+    ]
+
+    for pattern in patterns:
+        match = re.search(
+            pattern,
+            text,
+        )
+
+        if match:
+            try:
+                return float(match.group(1))
+            except ValueError:
+                return None
+
+    return None
+
+
+def _is_experience_requirement(
+    requirement: str,
+) -> bool:
+    """Return True when a requirement represents experience."""
+    return _extract_experience_requirement(
+        requirement
+    ) is not None
+
+
+def _skill_matches(
+    requirement: str,
+    skills: list[str],
+) -> bool:
+    """Check whether a requirement matches one of the candidate skills."""
+    requirement = _normalise_requirement(
+        requirement
+    )
+
+    # Normalize common technology naming differences.
+    aliases = {
+        "node.js": "node",
+        "nodejs": "node",
+        "next.js": "next",
+        "postgres": "postgresql",
+        "mongo": "mongodb",
+    }
+
+    requirement = aliases.get(
+        requirement,
+        requirement,
+    )
+
+    for skill in skills:
+        normalized_skill = aliases.get(
+            skill,
+            skill,
+        )
+
+        if (
+            requirement == normalized_skill
+            or requirement in normalized_skill
+            or normalized_skill in requirement
+        ):
+            return True
+
+    return False
+
+
+def _experience_matches(
+    candidate: dict[str, Any],
+    requirement: str,
+) -> bool:
+    """Check whether a candidate satisfies an experience requirement."""
+    minimum = _extract_experience_requirement(
+        requirement
+    )
+
+    if minimum is None:
+        return False
+
+    try:
+        candidate_experience = float(
+            candidate.get(
+                "experience_years",
+                0,
+            )
+        )
+    except (
+        TypeError,
+        ValueError,
+    ):
+        candidate_experience = 0.0
+
+    return candidate_experience >= minimum
+
+
+def _requirement_matches(
+    candidate: dict[str, Any],
+    requirement: str,
+) -> bool:
+    """Match either a skill or experience requirement."""
+    if _is_experience_requirement(
+        requirement
+    ):
+        return _experience_matches(
+            candidate,
+            requirement,
+        )
+
+    return _skill_matches(
+        requirement,
+        _normalise_skills(
+            candidate.get("skills")
+        ),
+    )
+
+
+def _matched_requirements(
+    candidate: dict[str, Any],
+    requirements: dict[str, Any],
+) -> tuple[list[str], list[str]]:
+    """
+    Return matched and missing must-have requirements.
+    """
+    matched = []
+    missing = []
+
+    for requirement in requirements.get(
+        "must_have",
+        [],
+    ):
+        requirement = str(requirement)
+
+        if _requirement_matches(
+            candidate,
+            requirement,
+        ):
+            matched.append(requirement)
+        else:
+            missing.append(requirement)
+
+    return matched, missing
+
+
+# ---------------------------------------------------------------------------
+# JD / Requirements
+# ---------------------------------------------------------------------------
+
+def parse_jd(state: AgentState) -> dict:
+    """
+    Extract the original job description.
+
+    During follow-up refinement, preserve the original JD.
+    """
+    existing_jd = state.get("jd_text")
+
+    if existing_jd:
+        return {
+            "jd_text": existing_jd,
+        }
+
+    message = _latest_human_message(state)
+
+    if not message:
+        raise ValueError(
+            "No human message containing a job description was found."
+        )
+
+    return {
+        "jd_text": message,
+    }
+
+
+def _apply_simple_refinement(
+    requirements: dict[str, Any],
+    refinement: str,
+) -> dict[str, Any]:
+    """
+    Apply common conversational refinements deterministically.
+    """
+    result = {
+        "must_have": list(
+            requirements.get(
+                "must_have",
+                [],
+            )
+        ),
+        "nice_to_have": list(
+            requirements.get(
+                "nice_to_have",
+                [],
+            )
+        ),
+    }
+
+    text = refinement.lower()
+
+    known_skills = [
+        "docker",
+        "kubernetes",
+        "aws",
+        "azure",
+        "gcp",
+        "redis",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "django",
+        "fastapi",
+        "flask",
+        "python",
+        "javascript",
+        "typescript",
+        "react",
+        "next.js",
+        "node.js",
+        "node",
+    ]
+
+    detected = [
+        skill
+        for skill in known_skills
+        if skill.lower() in text
+    ]
+
+    preference_phrases = [
+        "prefer",
+        "preferred",
+        "nice to have",
+        "bonus",
+        "would like",
+        "ideally",
+        "prioritize",
+        "prioritise",
+    ]
+
+    required_phrases = [
+        "must have",
+        "must-have",
+        "required",
+        "mandatory",
+        "require ",
+    ]
+
+    is_preference = any(
+        phrase in text
+        for phrase in preference_phrases
+    )
+
+    is_required = any(
+        phrase in text
+        for phrase in required_phrases
+    )
+
+    if is_required and not is_preference:
+        target = result["must_have"]
+    else:
+        target = result["nice_to_have"]
+
+    for skill in detected:
+        if (
+            skill not in result["must_have"]
+            and skill not in result["nice_to_have"]
+        ):
+            target.append(skill)
+
+    return result
+
+
+def extract_requirements_node(
+    state: AgentState,
+) -> dict:
+    """
+    Extract requirements from the JD or refine existing requirements.
     """
     jd_text = state.get("jd_text")
 
     if not jd_text:
-        raise ValueError("jd_text is missing from AgentState.")
+        raise ValueError(
+            "jd_text is missing from AgentState."
+        )
 
-    requirements = extract_requirements.invoke(
-        {"jd": jd_text}
+    current = state.get(
+        "requirements"
+    ) or {}
+
+    latest_message = _latest_human_message(
+        state
+    )
+
+    # Initial JD extraction.
+    if not current:
+        requirements = extract_requirements.invoke(
+            {
+                "jd": jd_text,
+            }
+        )
+
+        requirements.setdefault(
+            "must_have",
+            [],
+        )
+        requirements.setdefault(
+            "nice_to_have",
+            [],
+        )
+
+        return {
+            "requirements": requirements,
+        }
+
+    # Conversational refinement.
+    refined = _apply_simple_refinement(
+        current,
+        latest_message,
     )
 
     return {
-        "requirements": requirements,
+        "requirements": refined,
     }
 
 
-def search_resumes_node(state: AgentState) -> dict:
+# ---------------------------------------------------------------------------
+# Retrieval
+# ---------------------------------------------------------------------------
+
+def search_resumes_node(
+    state: AgentState,
+) -> dict:
     """
-    Search the resume collection using the must-have requirements.
-
-    The graph keeps approximately 30 candidates for the initial
-    screening round.
+    Search the resume collection using all current requirements.
     """
-    requirements = state.get("requirements") or {}
+    requirements = state.get(
+        "requirements"
+    ) or {}
 
-    must_have = requirements.get("must_have", [])
+    must_have = requirements.get(
+        "must_have",
+        [],
+    )
 
-    if not must_have:
+    nice_to_have = requirements.get(
+        "nice_to_have",
+        [],
+    )
+
+    query_parts = [
+        *must_have,
+        *nice_to_have,
+    ]
+
+    if not query_parts:
         raise ValueError(
-            "No must-have requirements are available for resume search."
+            "No requirements are available for resume search."
         )
 
-    query = ", ".join(must_have)
+    query = ", ".join(
+        str(item)
+        for item in query_parts
+    )
 
     candidate_pool = search_resumes.invoke(
         {
@@ -75,106 +502,213 @@ def search_resumes_node(state: AgentState) -> dict:
         }
     )
 
+    unique = []
+    seen = set()
+
+    for candidate in candidate_pool:
+        candidate_id = candidate.get(
+            "id"
+        )
+
+        if not candidate_id:
+            continue
+
+        if candidate_id in seen:
+            continue
+
+        seen.add(candidate_id)
+        unique.append(candidate)
+
     return {
-        "candidate_pool": candidate_pool,
+        "candidate_pool": unique[:30],
     }
 
 
-def _invoke_json(prompt: str) -> dict[str, Any]:
+# ---------------------------------------------------------------------------
+# Initial ranking
+# ---------------------------------------------------------------------------
+
+def _score_initial_candidate(
+    candidate: dict[str, Any],
+    requirements: dict[str, Any],
+) -> tuple[int, list[str], list[str]]:
     """
-    Invoke the configured LLM and parse a JSON object.
+    Score a candidate deterministically.
 
-    The ranking nodes need structured data, so invalid JSON is
-    retried once with a stricter instruction.
+    Scoring:
+        must-have skills/experience: 70 points
+        nice-to-have skills:         20 points
+        experience strength:         10 points
     """
-    llm = get_llm()
+    must_have = requirements.get(
+        "must_have",
+        [],
+    )
 
-    response = llm.invoke(prompt)
+    nice_to_have = requirements.get(
+        "nice_to_have",
+        [],
+    )
 
-    content = response.content
+    matched_required, missing_required = (
+        _matched_requirements(
+            candidate,
+            requirements,
+        )
+    )
 
-    if isinstance(content, list):
-        content = "".join(
-            item.get("text", "")
-            if isinstance(item, dict)
-            else str(item)
-            for item in content
+    required_score = 0
+
+    if must_have:
+        required_score = int(
+            70
+            * len(matched_required)
+            / len(must_have)
         )
 
-    text = str(content).strip()
+    preferred_matches = 0
 
-    if text.startswith("```"):
-        lines = text.splitlines()
+    for requirement in nice_to_have:
+        if _requirement_matches(
+            candidate,
+            str(requirement),
+        ):
+            preferred_matches += 1
 
-        if lines and lines[0].strip().startswith("```"):
-            lines = lines[1:]
+    preferred_score = 0
 
-        if lines and lines[-1].strip() == "```":
-            lines = lines[:-1]
-
-        text = "\n".join(lines).strip()
-
-        if text.lower().startswith("json"):
-            text = text[4:].strip()
+    if nice_to_have:
+        preferred_score = int(
+            20
+            * preferred_matches
+            / len(nice_to_have)
+        )
 
     try:
-        result = json.loads(text)
-    except json.JSONDecodeError:
-        retry_prompt = f"""
-Return ONLY valid JSON.
-
-Do not use markdown.
-Do not use code fences.
-Do not include any explanation outside the JSON.
-
-Original task:
-
-{prompt}
-"""
-
-        retry_response = llm.invoke(retry_prompt)
-
-        retry_content = retry_response.content
-
-        if isinstance(retry_content, list):
-            retry_content = "".join(
-                item.get("text", "")
-                if isinstance(item, dict)
-                else str(item)
-                for item in retry_content
+        experience = float(
+            candidate.get(
+                "experience_years",
+                0,
             )
+        )
+    except (
+        TypeError,
+        ValueError,
+    ):
+        experience = 0
 
-        text = str(retry_content).strip()
+    # Experience contributes a small bonus once the candidate
+    # satisfies the actual experience requirement.
+    experience_score = 0
 
-        if text.startswith("```"):
-            lines = text.splitlines()
+    experience_requirements = [
+        str(requirement)
+        for requirement in must_have
+        if _is_experience_requirement(
+            str(requirement)
+        )
+    ]
 
-            if lines and lines[0].strip().startswith("```"):
-                lines = lines[1:]
+    if experience_requirements:
+        if all(
+            _experience_matches(
+                candidate,
+                requirement,
+            )
+            for requirement in experience_requirements
+        ):
+            experience_score = 10
+    elif experience >= 2:
+        experience_score = 10
+    elif experience > 0:
+        experience_score = 5
 
-            if lines and lines[-1].strip() == "```":
-                lines = lines[:-1]
+    score = min(
+        100,
+        required_score
+        + preferred_score
+        + experience_score,
+    )
 
-            text = "\n".join(lines).strip()
+    return (
+        score,
+        matched_required,
+        missing_required,
+    )
 
-            if text.lower().startswith("json"):
-                text = text[4:].strip()
 
-        result = json.loads(text)
+def _deterministic_initial_shortlist(
+    candidates: list[dict[str, Any]],
+    requirements: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Rank candidates and return the top 10."""
+    ranked = []
 
-    if not isinstance(result, dict):
-        raise ValueError("LLM response must be a JSON object.")
+    for candidate in candidates:
+        score, matched, missing = (
+            _score_initial_candidate(
+                candidate,
+                requirements,
+            )
+        )
+
+        ranked.append(
+            {
+                **candidate,
+                "score": score,
+                "_matched_required": matched,
+                "_missing_required": missing,
+            }
+        )
+
+    ranked.sort(
+        key=lambda item: (
+            item.get("score", 0),
+            item.get(
+                "similarity_score",
+                0,
+            ),
+            item.get(
+                "experience_years",
+                0,
+            ),
+        ),
+        reverse=True,
+    )
+
+    result = []
+
+    for candidate in ranked[:10]:
+        result.append(
+            {
+                **candidate,
+                "name": candidate.get(
+                    "name",
+                    candidate.get("id"),
+                ),
+            }
+        )
 
     return result
 
 
-def rank_initial_screen(state: AgentState) -> dict:
+def rank_initial_screen(
+    state: AgentState,
+) -> dict:
     """
-    Rank the candidate pool against the extracted requirements
-    and retain the top 10 candidates.
+    Initial screening round.
+
+    The ranking itself is deterministic so the system remains reliable
+    when the LLM is rate-limited.
     """
-    candidate_pool = state.get("candidate_pool", [])
-    requirements = state.get("requirements") or {}
+    candidate_pool = state.get(
+        "candidate_pool",
+        [],
+    )
+
+    requirements = state.get(
+        "requirements"
+    ) or {}
 
     if not candidate_pool:
         return {
@@ -182,64 +716,49 @@ def rank_initial_screen(state: AgentState) -> dict:
             "round": "initial",
         }
 
-    prompt = f"""
-You are a technical recruitment screening assistant.
+    shortlist = _deterministic_initial_shortlist(
+        candidate_pool[:30],
+        requirements,
+    )
 
-Rank the supplied candidates against the job requirements.
+    enriched = []
 
-Return ONLY valid JSON:
+    for candidate in shortlist:
+        candidate.pop(
+            "_matched_required",
+            None,
+        )
+        candidate.pop(
+            "_missing_required",
+            None,
+        )
 
-{{
-  "shortlist": [
-    {{
-      "id": "...",
-      "name": "...",
-      "score": 0,
-      "reasoning": "..."
-    }}
-  ]
-}}
-
-Rules:
-- Return at most 10 candidates.
-- Rank strongest candidates first.
-- Score each candidate from 0 to 100.
-- Required skills matter more than nice-to-have skills.
-- Use only information contained in the candidate records.
-- Do not invent candidate information.
-- Preserve candidate IDs and names exactly where available.
-
-REQUIREMENTS:
-{json.dumps(requirements, indent=2)}
-
-CANDIDATE POOL:
-{json.dumps(candidate_pool, indent=2)}
-"""
-
-    result = _invoke_json(prompt)
-
-    shortlist = result.get("shortlist", [])
-
-    if not isinstance(shortlist, list):
-        raise ValueError("shortlist must be a list.")
-
-    shortlist = shortlist[:10]
+        enriched.append(candidate)
 
     return {
-        "shortlist": shortlist,
+        "shortlist": enriched[:10],
         "round": "initial",
     }
 
 
-def rank_deep_analysis(state: AgentState) -> dict:
-    """
-    Perform detailed analysis of the initial top-10 shortlist.
+# ---------------------------------------------------------------------------
+# Deep analysis
+# ---------------------------------------------------------------------------
 
-    Adds strengths and gaps while retaining the candidate ranking
-    information.
+def rank_deep_analysis(
+    state: AgentState,
+) -> dict:
     """
-    shortlist = state.get("shortlist", [])
-    requirements = state.get("requirements") or {}
+    Perform detailed evidence-based analysis of the top 10.
+    """
+    shortlist = state.get(
+        "shortlist",
+        [],
+    )
+
+    requirements = state.get(
+        "requirements"
+    ) or {}
 
     if not shortlist:
         return {
@@ -247,63 +766,189 @@ def rank_deep_analysis(state: AgentState) -> dict:
             "round": "deep",
         }
 
-    prompt = f"""
-You are a senior technical recruiter performing a second-round
-deep analysis of shortlisted candidates.
+    analyzed = []
 
-Analyze every candidate supplied below against the requirements.
+    for candidate in shortlist[:10]:
+        matched, missing = _matched_requirements(
+            candidate,
+            requirements,
+        )
 
-Return ONLY valid JSON:
+        strengths = []
 
-{{
-  "shortlist": [
-    {{
-      "id": "...",
-      "name": "...",
-      "score": 0,
-      "reasoning": "...",
-      "strengths": [],
-      "gaps": []
-    }}
-  ]
-}}
+        for requirement in matched:
+            if _is_experience_requirement(
+                requirement
+            ):
+                strengths.append(
+                    f"Meets the {requirement} requirement."
+                )
+            else:
+                strengths.append(
+                    f"Has {requirement} experience."
+                )
 
-Rules:
-- Include every supplied candidate.
-- Keep candidate IDs exactly unchanged.
-- Score from 0 to 100.
-- strengths must contain evidence-supported strengths.
-- gaps must contain missing, weak, or unverified requirements.
-- Do not invent candidate facts.
-- Rank the strongest candidates first.
+        # Add useful preferred skills to strengths.
+        for requirement in requirements.get(
+            "nice_to_have",
+            [],
+        ):
+            if _requirement_matches(
+                candidate,
+                str(requirement),
+            ):
+                strengths.append(
+                    f"Also has preferred {requirement} experience."
+                )
 
-REQUIREMENTS:
-{json.dumps(requirements, indent=2)}
+        gaps = []
 
-SHORTLIST:
-{json.dumps(shortlist, indent=2)}
-"""
+        for requirement in missing:
+            gaps.append(
+                f"{requirement} is not clearly verified."
+            )
 
-    result = _invoke_json(prompt)
+        try:
+            experience = float(
+                candidate.get(
+                    "experience_years",
+                    0,
+                )
+            )
+        except (
+            TypeError,
+            ValueError,
+        ):
+            experience = 0
 
-    analyzed_shortlist = result.get("shortlist", [])
+        reasoning_parts = []
 
-    if not isinstance(analyzed_shortlist, list):
-        raise ValueError("shortlist must be a list.")
+        if matched:
+            reasoning_parts.append(
+                "Matches: "
+                + ", ".join(matched)
+            )
+
+        if missing:
+            reasoning_parts.append(
+                "Missing or unverified: "
+                + ", ".join(missing)
+            )
+
+        if not reasoning_parts:
+            reasoning_parts.append(
+                "No explicit requirement evidence was available."
+            )
+
+        reasoning_parts.append(
+            f"Recorded experience: {experience:g} years."
+        )
+
+        analyzed.append(
+            {
+                **candidate,
+                "reasoning": " ".join(
+                    reasoning_parts
+                ),
+                "strengths": strengths[:6],
+                "gaps": gaps[:6],
+            }
+        )
 
     return {
-        "shortlist": analyzed_shortlist,
+        "shortlist": analyzed[:10],
         "round": "deep",
     }
 
 
-def rank_final_recommendation(state: AgentState) -> dict:
+# ---------------------------------------------------------------------------
+# Final recommendation
+# ---------------------------------------------------------------------------
+
+def _final_recommendation(
+    candidate: dict[str, Any],
+    requirements: dict[str, Any],
+) -> tuple[str, list[str]]:
     """
-    Produce the final hire/no-hire/borderline recommendation
-    for every shortlisted candidate.
+    Determine hire/no-hire/borderline from verified evidence.
     """
-    shortlist = state.get("shortlist", [])
-    requirements = state.get("requirements") or {}
+    matched, missing = _matched_requirements(
+        candidate,
+        requirements,
+    )
+
+    must_have = requirements.get(
+        "must_have",
+        [],
+    )
+
+    try:
+        experience = float(
+            candidate.get(
+                "experience_years",
+                0,
+            )
+        )
+    except (
+        TypeError,
+        ValueError,
+    ):
+        experience = 0
+
+    suggestions = []
+
+    if missing:
+        for requirement in missing:
+            suggestions.append(
+                f"Verify or develop experience with {requirement}."
+            )
+
+        # Any missing mandatory requirement prevents a direct hire.
+        if must_have:
+            return (
+                "no-hire",
+                suggestions[:5],
+            )
+
+    # All mandatory requirements are satisfied.
+    if must_have and len(matched) == len(
+        must_have
+    ):
+        return (
+            "hire",
+            [],
+        )
+
+    # If there were no must-have requirements,
+    # avoid automatically claiming a hire.
+    if not must_have:
+        return (
+            "borderline",
+            [
+                "Clarify the core mandatory requirements before making a final hiring decision."
+            ],
+        )
+
+    return (
+        "borderline",
+        suggestions[:5],
+    )
+
+
+def rank_final_recommendation(
+    state: AgentState,
+) -> dict:
+    """
+    Produce final hire/no-hire/borderline recommendations.
+    """
+    shortlist = state.get(
+        "shortlist",
+        [],
+    )
+
+    requirements = state.get(
+        "requirements"
+    ) or {}
 
     if not shortlist:
         return {
@@ -311,97 +956,75 @@ def rank_final_recommendation(state: AgentState) -> dict:
             "round": "final",
         }
 
-    prompt = f"""
-You are a senior hiring decision assistant.
+    final = []
 
-Produce a final recommendation for every shortlisted candidate.
-
-Return ONLY valid JSON:
-
-{{
-  "shortlist": [
-    {{
-      "id": "...",
-      "name": "...",
-      "score": 0,
-      "reasoning": "...",
-      "strengths": [],
-      "gaps": [],
-      "hire_recommendation": "hire"
-    }}
-  ]
-}}
-
-Rules:
-- Include every supplied candidate.
-- Preserve candidate IDs and names.
-- hire_recommendation MUST be exactly one of:
-  "hire", "no-hire", "borderline".
-- Base the recommendation only on the supplied evidence.
-- "hire" means the candidate is a strong fit.
-- "no-hire" means important requirements are not met.
-- "borderline" means the evidence is mixed or important gaps
-  require further validation.
-- For borderline candidates, include:
-  "improvement_suggestions": [...]
-- Do not invent candidate facts.
-
-REQUIREMENTS:
-{json.dumps(requirements, indent=2)}
-
-SHORTLIST:
-{json.dumps(shortlist, indent=2)}
-"""
-
-    result = _invoke_json(prompt)
-
-    final_shortlist = result.get("shortlist", [])
-
-    if not isinstance(final_shortlist, list):
-        raise ValueError("shortlist must be a list.")
-
-    for candidate in final_shortlist:
-        recommendation = candidate.get("hire_recommendation")
-
-        if recommendation not in {
-            "hire",
-            "no-hire",
-            "borderline",
-        }:
-            raise ValueError(
-                "hire_recommendation must be "
-                "'hire', 'no-hire', or 'borderline'."
+    for candidate in shortlist[:10]:
+        recommendation, suggestions = (
+            _final_recommendation(
+                candidate,
+                requirements,
             )
+        )
 
-        if recommendation == "borderline":
-            candidate.setdefault(
-                "improvement_suggestions",
-                [],
-            )
+        final.append(
+            {
+                **candidate,
+                "hire_recommendation": recommendation,
+                "improvement_suggestions": suggestions,
+            }
+        )
 
     return {
-        "shortlist": final_shortlist,
+        "shortlist": final[:10],
         "round": "final",
     }
 
 
-def generate_report_node(state: AgentState) -> dict:
-    """
-    Format the final shortlist into a markdown hiring report.
-    """
-    shortlist = state.get("shortlist", [])
+# ---------------------------------------------------------------------------
+# Report
+# ---------------------------------------------------------------------------
+
+def generate_report_node(
+    state: AgentState,
+) -> dict:
+    """Format the final shortlist into a markdown report."""
+    shortlist = state.get(
+        "shortlist",
+        [],
+    )
+
+    candidate_pool = state.get(
+        "candidate_pool",
+        [],
+    )
 
     lines = [
         "# Resume Matching Report",
         "",
-        f"Candidates evaluated: {len(shortlist)}",
+        f"Candidates evaluated: {len(candidate_pool)}",
+        f"Shortlist: {len(shortlist)}",
         "",
     ]
 
-    for index, candidate in enumerate(shortlist, start=1):
-        candidate_id = candidate.get("id", "unknown")
-        name = candidate.get("name", candidate_id)
-        score = candidate.get("score", "N/A")
+    for index, candidate in enumerate(
+        shortlist,
+        start=1,
+    ):
+        candidate_id = candidate.get(
+            "id",
+            "unknown",
+        )
+
+        name = candidate.get(
+            "name",
+            candidate_id,
+        )
+
+        score = candidate.get(
+            "score",
+            "N/A",
+        )
+
         recommendation = candidate.get(
             "hire_recommendation",
             "N/A",
@@ -417,30 +1040,44 @@ def generate_report_node(state: AgentState) -> dict:
             ]
         )
 
-        reasoning = candidate.get("reasoning")
+        reasoning = candidate.get(
+            "reasoning"
+        )
 
         if reasoning:
-            lines.extend(
-                [
-                    f"- **Reasoning:** {reasoning}",
-                ]
+            lines.append(
+                f"- **Reasoning:** {reasoning}"
             )
 
-        strengths = candidate.get("strengths", [])
+        strengths = candidate.get(
+            "strengths",
+            [],
+        )
 
         if strengths:
-            lines.append("- **Strengths:**")
+            lines.append(
+                "- **Strengths:**"
+            )
 
             for strength in strengths:
-                lines.append(f"  - {strength}")
+                lines.append(
+                    f"  - {strength}"
+                )
 
-        gaps = candidate.get("gaps", [])
+        gaps = candidate.get(
+            "gaps",
+            [],
+        )
 
         if gaps:
-            lines.append("- **Gaps:**")
+            lines.append(
+                "- **Gaps:**"
+            )
 
             for gap in gaps:
-                lines.append(f"  - {gap}")
+                lines.append(
+                    f"  - {gap}"
+                )
 
         suggestions = candidate.get(
             "improvement_suggestions",
@@ -453,7 +1090,9 @@ def generate_report_node(state: AgentState) -> dict:
             )
 
             for suggestion in suggestions:
-                lines.append(f"  - {suggestion}")
+                lines.append(
+                    f"  - {suggestion}"
+                )
 
         lines.append("")
 
@@ -462,32 +1101,120 @@ def generate_report_node(state: AgentState) -> dict:
     }
 
 
-def human_feedback_node(state: AgentState) -> dict:
-    """
-    No-op node used as the graph's human-feedback interrupt point.
+# ---------------------------------------------------------------------------
+# Human feedback
+# ---------------------------------------------------------------------------
 
-    The actual pause/resume behavior is configured in graph.py
-    during Step 4.
-    """
+def human_feedback_node(
+    state: AgentState,
+) -> dict:
+    """Human feedback interrupt point."""
     return {}
 
 
-def route_after_feedback(state: AgentState) -> str:
-    """
-    Determine the next graph destination from the latest intent.
-    """
-    intent = state.get("last_intent")
+def _classify_intent(
+    text: str,
+) -> str:
+    """Classify conversational follow-up intent."""
+    text = text.lower().strip()
 
-    if intent == "refine":
-        return "extract_requirements"
-
-    if intent == "compare":
+    if any(
+        phrase in text
+        for phrase in [
+            "compare",
+            "comparison",
+            "side by side",
+        ]
+    ):
         return "compare"
 
-    if intent == "explain":
-        return "human_feedback"
+    if any(
+        phrase in text
+        for phrase in [
+            "why did",
+            "why does",
+            "why was",
+            "why ",
+            "explain",
+        ]
+    ):
+        return "explain"
 
-    if intent == "done":
+    if any(
+        phrase in text
+        for phrase in [
+            "refine",
+            "prefer",
+            "preferred",
+            "prioritize",
+            "prioritise",
+            "change requirement",
+            "change the requirement",
+            "make docker",
+            "add docker",
+            "remove",
+            "require ",
+            "requirements",
+        ]
+    ):
+        return "refine"
+
+    if text in {
+        "done",
+        "finish",
+        "stop",
+        "end",
+        "exit",
+        "quit",
+    }:
+        return "done"
+
+    return "refine"
+
+
+def route_after_feedback(
+    state: AgentState,
+) -> str:
+    """Route the graph based on the latest conversational intent."""
+    intent = state.get(
+        "last_intent"
+    )
+
+    if intent in {
+        "refine",
+        "compare",
+        "explain",
+        "done",
+    }:
+        if intent == "refine":
+            return "extract_requirements"
+
+        if intent == "compare":
+            return "compare"
+
+        if intent == "explain":
+            return "human_feedback"
+
         return "__end__"
+
+    if isinstance(
+        intent,
+        str,
+    ):
+        classified = _classify_intent(
+            intent
+        )
+
+        if classified == "refine":
+            return "extract_requirements"
+
+        if classified == "compare":
+            return "compare"
+
+        if classified == "explain":
+            return "human_feedback"
+
+        if classified == "done":
+            return "__end__"
 
     return "__end__"

@@ -1,0 +1,48 @@
+Candidate ID: candidate_037
+Name: Varun Singhal
+Email: varun.singhal.switch@example.com
+Phone: +91-90000-11237
+Location: Pune, India
+
+Professional Summary:
+Former Business Analyst with 3 years of experience in product requirements gathering who transitioned into Backend Software Development. Possesses 1 year of practical coding experience developing Python web applications with Django and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Agile / Jira
+- Git
+
+Work Experience:
+Company: NextGen Digital
+Role: Junior Python Developer
+Duration: September 2025 – Present (1 year 0 months)
+Description:
+Built RESTful API services using Django REST Framework and PostgreSQL backend models. Wrote API test cases and integrated frontend endpoints.
+
+Company: Enterprise Consulting Group
+Role: Senior Business Analyst
+Duration: July 2022 – August 2025 (3 years 2 months)
+Description:
+Gathered software requirements, drafted user stories, managed sprint backlogs, and conducted user acceptance testing for enterprise software projects.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Inventory Management Web Portal
+Description: Created an administrative web interface and API service in Django and PostgreSQL for tracking corporate office supplies.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.B.A. in Information Systems
+Institution: Symbiosis International University, Pune
+Graduation Year: 2022
+
+Certifications:
+- Professional Scrum Master I (PSM I)
+- Complete Python Developer (Udemy)

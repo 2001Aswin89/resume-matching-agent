@@ -1,0 +1,51 @@
+Candidate ID: candidate_045
+Name: Tarun Kumar
+Email: tarun.kumar.ai@example.com
+Phone: +91-90000-11245
+Location: Hyderabad, India
+
+Professional Summary:
+AI Developer with 2 years of experience specializing in Natural Language Processing, Retrieval-Augmented Generation (RAG) architectures, and LLM orchestration using Python, LangChain, and ChromaDB.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- Machine Learning
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: NextGen AI Solutions
+Role: Generative AI Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Constructed document semantic search pipelines using LangChain, ChromaDB vector store, and OpenAI API embeddings. Wrapped AI processing pipelines into high-performance FastAPI backend endpoints.
+
+Company: DataTech Analytics
+Role: Junior Data Analyst
+Duration: February 2024 – August 2024 (7 months)
+Description:
+Cleaned unstructured datasets using Python and Pandas and authored automated SQL analytical reports.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Internal Knowledgebase Search Bot
+Description: Developed a vector search Q&A application using LangChain and ChromaDB to perform accurate semantic retrieval over enterprise PDFs.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science (Data Science)
+Institution: Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development

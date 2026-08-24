@@ -1,0 +1,47 @@
+Candidate ID: candidate_038
+Name: Snehal Patil
+Email: snehal.patil.py@example.com
+Phone: +91-90000-11238
+Location: Pune, India
+
+Professional Summary:
+Backend Software Developer with 2 years of experience specializing in Python API development using Flask and PostgreSQL. Familiar with lightweight web architecture, database migrations, and basic frontend integrations.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: CodeCraft Labs
+Role: Python Backend Developer
+Duration: October 2024 – Present (1 year 10 months)
+Description:
+Developed microservices and RESTful API routes using Python and Flask. Designed relational schemas and managed migration scripts in PostgreSQL.
+
+Company: TechSpark Solutions
+Role: Software Intern
+Duration: February 2024 – September 2024 (8 months)
+Description:
+Assisted in writing unit tests for Flask API routes and maintaining technical documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Event Ticketing Backend
+Description: Engineered a lightweight REST API using Flask and PostgreSQL to handle event registration and ticket allocation.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Pune Institute of Computer Technology (PICT)
+Graduation Year: 2024
+
+Certifications:
+- Certified Associate in Python Programming (PCAP)

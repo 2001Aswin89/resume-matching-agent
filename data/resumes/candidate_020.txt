@@ -1,0 +1,41 @@
+Candidate ID: candidate_020
+Name: Harsh Vardhan
+Email: harsh.vardhan.grad@example.com
+Phone: +91-90000-11220
+Location: Indore, India
+
+Professional Summary:
+Enthusiastic Recent Computer Science Graduate with strong core fundamentals in object-oriented programming, data structures, and database design. Hands-on experience developing web projects using Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- PostgreSQL
+- SQL
+- JavaScript
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: SoftCore Systems
+Role: Python Developer Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted core dev team in implementing Django REST APIs, writing basic SQL queries on PostgreSQL, and debugging frontend UI components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Campus Event Portal
+Description: Created a full web portal using Django framework and PostgreSQL database to manage campus event registrations.
+Technologies: Python, Django, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science & Engineering
+Institution: IPS Academy, Indore
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

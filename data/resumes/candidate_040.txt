@@ -1,0 +1,41 @@
+Candidate ID: candidate_040
+Name: Anish Kulkarni
+Email: anish.kulkarni.grad@example.com
+Phone: +91-90000-11240
+Location: Bengaluru, India
+
+Professional Summary:
+Motivated Recent Computer Science Graduate with strong core skills in object-oriented programming, relational databases, and web backends. Hands-on project experience building API backends with Python, FastAPI, and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: NextGen Software Studio
+Role: Backend Engineering Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted core developers in constructing REST API endpoints using Python and FastAPI. Authored unit test cases and performed database queries on PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Customer Feedback Microservice
+Description: Developed a REST API web application using FastAPI and PostgreSQL backend as a final-year engineering capstone project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.Tech in Computer Science & Engineering
+Institution: BMS Institute of Technology and Management, Bengaluru
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

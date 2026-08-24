@@ -1,0 +1,25 @@
+Job ID: jd_007
+Job Title: Generative AI / LLM Application Engineer
+Company: Cognitive Edge Systems
+Location: Hyderabad, India (Hybrid)
+Experience Required: 2 – 4 years
+
+Job Summary:
+Seeking an innovative AI Application Engineer to build state-of-the-art Retrieval-Augmented Generation (RAG) workflows, vector search architectures, and LLM endpoints.
+
+Key Responsibilities:
+- Design domain-specific RAG search and retrieval architectures using Python and LangChain.
+- Implement and optimize vector indexing solutions using vector databases like ChromaDB or Pinecone.
+- Expose AI pipeline workflows through production-ready FastAPI microservices.
+- Track, evaluate, and fine-tune prompt strategies and semantic similarity performance.
+
+Required Skills & Qualifications:
+- 2+ years of backend development experience with a recent focus on generative AI platforms.
+- Deep hands-on experience with Python, LLM frameworks (LangChain / LlamaIndex), and RAG.
+- Proven experience with vector databases (ChromaDB, Pinecone, or Weaviate).
+- Proficiency building asynchronous REST APIs with FastAPI and containerizing with Docker.
+- B.Tech in CS or Artificial Intelligence.
+
+Preferred Qualifications:
+- Experience with open-source model deployment and fine-tuning.
+- Contributions to open-source AI libraries or projects.

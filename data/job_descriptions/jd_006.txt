@@ -1,0 +1,25 @@
+Job ID: jd_006
+Job Title: Data & Machine Learning Engineer
+Company: DataVanguard Analytics
+Location: Chennai, India (On-site)
+Experience Required: 2 – 4 years
+
+Job Summary:
+We are looking for a Data / ML Engineer to construct scalable ETL data pipelines, engineer statistical feature sets, and support predictive ML models using Python and PySpark.
+
+Key Responsibilities:
+- Build and maintain automated ETL data ingestion pipelines with PySpark and Apache Airflow.
+- Perform feature engineering, statistical modeling, and data preparation using Pandas and Scikit-Learn.
+- Write complex analytical SQL queries against PostgreSQL data repositories.
+- Collaborate with Data Scientists to bring predictive models into production endpoints.
+
+Required Skills & Qualifications:
+- 2+ years of experience in Data Engineering or ML Engineering functions.
+- Strong proficiency in Python and statistical packages (Pandas, NumPy, Scikit-Learn).
+- Hands-on experience building big data pipelines with PySpark and SQL databases.
+- Experience with pipeline orchestrators like Apache Airflow.
+- B.Tech / M.Tech in CS, IT, Data Science, or related quantitative fields.
+
+Preferred Qualifications:
+- Experience deploying machine learning models via REST APIs.
+- AWS Data Engineering cloud certifications.

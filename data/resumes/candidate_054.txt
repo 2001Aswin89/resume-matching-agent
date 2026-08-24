@@ -1,0 +1,57 @@
+Candidate ID: candidate_054
+Name: Vikramaditya Singh
+Email: vikramaditya.s.cloud@example.com
+Phone: +91-90000-11254
+Location: Hyderabad, India
+
+Professional Summary:
+DevOps & Infrastructure Architect with 6+ years of experience in orchestrating cloud environments on AWS, managing EKS Kubernetes clusters, and constructing automated CI/CD pipelines via GitHub Actions and Jenkins.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- Helm
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: Enterprise Infra Labs
+Role: Principal Cloud Engineer
+Duration: February 2023 – Present (3 years 6 months)
+Description:
+Architected production Kubernetes clusters on AWS EKS using Terraform. Standardized microservices deployment pipelines across teams using Helm and GitHub Actions. Reduced infrastructure costs by 25%.
+
+Company: CloudScale Tech
+Role: Senior DevOps Specialist
+Duration: July 2020 – January 2023 (2 years 7 months)
+Description:
+Automated build pipelines using Jenkins. Maintained AWS EC2, S3, RDS, and CloudWatch infrastructure using Terraform scripts.
+
+Company: SysOps Services
+Role: System Administrator
+Duration: June 2018 – June 2020 (2 years 1 month)
+Description:
+Managed Linux servers, configured firewalls, and automated routine system checks using Python and Bash scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise GitOps Infrastructure Pipeline
+Description: Built a zero-downtime deployment engine using AWS, Terraform, Kubernetes, Helm, and ArgoCD.
+Technologies: AWS, Kubernetes, Docker, Terraform, GitHub Actions
+
+Education:
+Degree: B.Tech in Computer Engineering
+Institution: National Institute of Technology, Warangal
+Graduation Year: 2018
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Professional

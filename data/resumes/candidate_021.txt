@@ -1,0 +1,48 @@
+Candidate ID: candidate_021
+Name: Priya Varma
+Email: priya.varma.pydev@example.com
+Phone: +91-90000-11221
+Location: Kochi, India
+
+Professional Summary:
+Python Developer with 2.5 years of experience building microservices and web backends using FastAPI, Django, and PostgreSQL. Adept at database schema design, containerizing services with Docker, and setting up automated CI/CD workflows using GitHub Actions.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Docker
+- GitHub Actions
+- REST APIs
+- Redis
+- Git
+
+Work Experience:
+Company: TechVanguard Labs
+Role: Python Software Engineer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Designed and deployed async backend microservices using FastAPI and PostgreSQL. Streamlined local and staging environment workflows using Docker containers. Implemented automated testing pipelines via GitHub Actions.
+
+Company: SoftCell Solutions
+Role: Junior Software Trainee
+Duration: February 2024 – February 2024 (1 month)
+Description:
+Supported backend developers in writing basic SQL queries and updating internal API documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Fleet Tracking API
+Description: Developed a high-throughput location-tracking REST API using FastAPI, AsyncPG, and PostgreSQL with a Redis caching layer.
+Technologies: Python, FastAPI, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2023
+
+Certifications:
+- Certified Associate in Python Programming (PCAP)

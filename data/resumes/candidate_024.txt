@@ -1,0 +1,50 @@
+Candidate ID: candidate_024
+Name: Gaurav Mehra
+Email: gaurav.mehra.devops@example.com
+Phone: +91-90000-11224
+Location: Delhi, India
+
+Professional Summary:
+DevOps & Infrastructure Engineer with 4 years of experience automating cloud operations on AWS using Terraform, Docker, Kubernetes, and CI/CD tools. Expert in container orchestrations and server management on Linux environments.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Jenkins
+- GitHub Actions
+- CI/CD
+- Linux
+- Terraform
+- Python
+- Git
+
+Work Experience:
+Company: CloudScale Infrastructure
+Role: DevOps Lead Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Designed enterprise CI/CD deployment pipelines using Jenkins and GitHub Actions. Automated provisioning of AWS EKS clusters using Terraform modules. Implemented centralized monitoring via Prometheus and Grafana.
+
+Company: Systems Core Ops
+Role: Cloud Administrator
+Duration: August 2022 – January 2024 (1 year 6 months)
+Description:
+Managed AWS EC2, S3, and RDS resources. Containerized legacy monolith applications using Docker and authored infrastructure runbooks.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Infrastructure Automation Platform
+Description: Built an automated pipeline deploying multi-environment infrastructure on AWS with Terraform, Kubernetes, and GitHub Actions.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.Tech in Computer Engineering
+Institution: Jamia Millia Islamia, New Delhi
+Graduation Year: 2022
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate

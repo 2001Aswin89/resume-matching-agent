@@ -1,0 +1,46 @@
+Candidate ID: candidate_047
+Name: Pooja Nair
+Email: pooja.nair.switch@example.com
+Phone: +91-90000-11247
+Location: Trivandrum, India
+
+Professional Summary:
+Former Civil Engineer who transitioned into Software Engineering. Holds 1 year of practical backend experience developing Python web applications with Django and PostgreSQL, accompanied by a strong foundation in database management.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Git
+
+Work Experience:
+Company: ByteCraft Studios
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed backend REST APIs using Django REST framework and PostgreSQL database models. Authored unit test suites for API validation.
+
+Company: Apex Infrastructure Ltd
+Role: Civil Design Engineer
+Duration: July 2021 – July 2025 (4 years 1 month)
+Description:
+Managed structural CAD designs, budget calculations, and site safety audits for infrastructure projects.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Construction Resource Booking API
+Description: Created a web backend service using Django and PostgreSQL to track equipment assignments across construction job sites.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Civil Engineering
+Institution: College of Engineering Trivandrum (CET)
+Graduation Year: 2021
+
+Certifications:
+- Complete Python Developer (Udemy)

@@ -1,0 +1,48 @@
+Candidate ID: candidate_010
+Name: Amitav Ranganathan
+Email: amitav.r.platform@example.com
+Phone: +91-90000-11010
+Location: Pune, India
+
+Professional Summary:
+Versatile Full-Stack Platform Engineer with 4.5 years of experience spanning Python backend microservices, AWS cloud infrastructure, PostgreSQL database design, and light frontend interface development in React.
+
+Skills:
+- Python
+- PostgreSQL
+- AWS (EC2, S3, RDS)
+- Docker
+- REST APIs
+- SQL
+- React
+- JavaScript
+- Git
+
+Work Experience:
+Company: Omniconnect Enterprise Systems
+Role: Senior Platform Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Architected internal developer tools, backend Python APIs, and PostgreSQL database models. Managed Docker containers and deployed operational monitoring assets to AWS.
+
+Company: DataBridge Systems
+Role: Software Engineer
+Duration: October 2021 – January 2024 (2 years 4 months)
+Description:
+Engineered Python web services, wrote optimized SQL analytical scripts, and built lightweight React client management interfaces.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Cloud Telemetry & Developer Workspace
+Description: Developed a unified system management platform utilizing Python, PostgreSQL, Docker, AWS infrastructure, and React dashboard components.
+Technologies: Python, PostgreSQL, AWS, Docker, REST APIs, SQL, React
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Savitribai Phule Pune University
+Graduation Year: 2021
+
+Certifications:
+- AWS Certified Solutions Architect – Associate

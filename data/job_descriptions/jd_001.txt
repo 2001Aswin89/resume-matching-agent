@@ -1,0 +1,25 @@
+Job ID: jd_001
+Job Title: Senior Python Backend Engineer
+Company: CloudScale Technologies
+Location: Bengaluru, India (Hybrid)
+Experience Required: 3 – 5 years
+
+Job Summary:
+We are seeking a Senior Python Backend Engineer to design, build, and scale high-concurrency microservices and asynchronous RESTful APIs using Python, FastAPI/Django, and PostgreSQL.
+
+Key Responsibilities:
+- Design and implement scalable backend microservices using Python, FastAPI, and PostgreSQL.
+- Architect high-throughput asynchronous task processing pipelines using Redis and Celery.
+- Package and deploy containerized services to cloud infrastructure (AWS) using Docker.
+- Collaborate with cross-functional product and frontend engineering teams.
+
+Required Skills & Qualifications:
+- 3+ years of professional backend development experience using Python.
+- Strong proficiency with FastAPI or Django frameworks.
+- Advanced knowledge of relational databases (PostgreSQL/MySQL) and complex query optimization.
+- Hands-on experience with Docker, Redis, and RESTful API architecture.
+- B.E. / B.Tech in Computer Science, Information Technology, or equivalent experience.
+
+Preferred Qualifications:
+- Experience with AWS services (EC2, S3, RDS).
+- Familiarity with CI/CD deployment pipelines.

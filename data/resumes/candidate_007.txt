@@ -1,0 +1,48 @@
+Candidate ID: candidate_007
+Name: Divya Nambiar
+Email: divya.nambiar.ml@example.com
+Phone: +91-90000-11007
+Location: Chennai, India
+
+Professional Summary:
+Data / ML Engineer with 3 years of experience building automated ETL data processing pipelines, engineering statistical features with Python, Pandas, and NumPy, and executing analytical SQL queries.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- Machine Learning (Scikit-Learn)
+- Apache Spark (PySpark)
+- PostgreSQL
+- Airflow
+- Git
+
+Work Experience:
+Company: DataVanguard Analytics
+Role: Data / ML Engineer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Constructed scalable PySpark and Airflow data pipelines. Built machine learning feature transformations and predictive models using Python, Pandas, NumPy, and Scikit-Learn.
+
+Company: InfoMetrics Tech
+Role: Junior Data Analyst
+Duration: July 2023 – August 2024 (1 year 2 months)
+Description:
+Authored complex SQL queries in PostgreSQL and automated repetitive data cleanup scripts with Python.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Predictive Customer Churn Pipeline
+Description: Built an automated end-to-end data pipeline processing dataset features via Pandas and PySpark, serving ML inference endpoints over PostgreSQL.
+Technologies: Python, SQL, Pandas, NumPy, Scikit-Learn, PySpark, PostgreSQL
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Anna University, Chennai
+Graduation Year: 2023
+
+Certifications:
+- AWS Certified Data Engineer – Associate

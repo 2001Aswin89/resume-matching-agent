@@ -1,0 +1,45 @@
+Candidate ID: candidate_029
+Name: Ritika Deshmukh
+Email: ritika.deshmukh.kw@example.com
+Phone: +91-90000-11229
+Location: Nagpur, India
+
+Professional Summary:
+Technical Writer and Documentation Specialist listing Docker, AWS, Kubernetes, React, Python, and PostgreSQL in profile skills. Skilled in writing user manuals and developer guides, though lacks production engineering coding experience.
+
+Skills:
+- Technical Writing
+- API Documentation
+- Python (Basic)
+- HTML/CSS
+- Git
+- Software Documentation
+
+Work Experience:
+Company: TechDoc Services
+Role: Lead Technical Writer
+Duration: April 2023 – Present (3 years 4 months)
+Description:
+Authored detailed API documentation, system manuals, and cloud migration guides covering technologies such as Docker, AWS, Kubernetes, and Python backends.
+
+Company: ContentCraft Inc
+Role: Junior Technical Writer
+Duration: June 2021 – March 2023 (1 year 10 months)
+Description:
+Created technical user guides and released release documentation for web application updates.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Open Source API Reference Guide
+Description: Created comprehensive Markdown documentation and OpenAPI specs for open-source backend API endpoints.
+Technologies: HTML, Markdown, Git
+
+Education:
+Degree: B.A. in Mass Communication & English Literature
+Institution: Nagpur University
+Graduation Year: 2021
+
+Certifications:
+- Technical Writing Certification (Coursera)

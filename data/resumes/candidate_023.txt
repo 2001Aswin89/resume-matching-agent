@@ -1,0 +1,48 @@
+Candidate ID: candidate_023
+Name: Kirti Sundaram
+Email: kirti.sundaram.fullstack@example.com
+Phone: +91-90000-11223
+Location: Coimbatore, India
+
+Professional Summary:
+Full-Stack Engineer with 3 years of experience developing end-to-end web applications utilizing React on the frontend and Node.js with Express on the backend, backed by PostgreSQL databases. Familiar with Docker and RESTful API design.
+
+Skills:
+- JavaScript
+- React
+- Node.js
+- Express
+- PostgreSQL
+- REST APIs
+- HTML/CSS
+- Docker
+- Git
+
+Work Experience:
+Company: Enterprise App Studio
+Role: Full-Stack Engineer
+Duration: July 2023 – Present (3 years 1 month)
+Description:
+Architected customer-facing portals using React for front-end interface and Node.js/Express for server backend. Created relational database models in PostgreSQL and implemented containerized deployments with Docker.
+
+Company: DataLogix Tech
+Role: Software Intern
+Duration: January 2023 – June 2023 (6 months)
+Description:
+Assisted in constructing Express REST APIs and maintaining backend PostgreSQL database scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Customer Support Ticketing System
+Description: Developed a full-stack ticketing platform featuring role-based authentication, interactive ticket tracking in React, and PostgreSQL storage.
+Technologies: React, Node.js, Express, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: PSG College of Technology, Coimbatore
+Graduation Year: 2023
+
+Certifications:
+- FreeCodeCamp Full Stack Developer Certification

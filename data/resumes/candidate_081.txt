@@ -1,0 +1,49 @@
+Candidate ID: candidate_081
+Name: Abhinav Pillai
+Email: abhinav.pillai.py@example.com
+Phone: +91-90000-11281
+Location: Kochi, India
+
+Professional Summary:
+Python Backend Developer with 3 years of experience building scalable backend microservices using FastAPI, Django, and PostgreSQL. Highly skilled in asynchronous task processing with Celery/Redis, database optimization, and Docker containerization.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: Kerala Tech Innovations
+Role: Backend Software Engineer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Architected high-concurrency microservices utilizing FastAPI and PostgreSQL. Implemented background task queues with Celery and Redis. Containerized applications via Docker to streamline development workflows.
+
+Company: ByteCraft Solutions
+Role: Junior Python Developer
+Duration: October 2022 – August 2023 (11 months)
+Description:
+Developed RESTful API endpoints using Django REST Framework and optimized database models in PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Logistics Tracking Engine
+Description: Built a high-throughput event processing backend service using FastAPI, Redis, and PostgreSQL for live fleet tracking.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2022
+
+Certifications:
+- PCAP – Certified Associate in Python Programming

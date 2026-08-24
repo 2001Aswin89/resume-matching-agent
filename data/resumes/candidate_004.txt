@@ -1,0 +1,48 @@
+Candidate ID: candidate_004
+Name: Priyansh Mehta
+Email: priyansh.mehta.fs@example.com
+Phone: +91-90000-11004
+Location: Ahmedabad, India
+
+Professional Summary:
+Full-Stack Developer with 2.5 years of experience delivering full-stack web applications using React on the frontend and Node.js with Express and PostgreSQL on the backend, alongside Docker workflows.
+
+Skills:
+- React
+- Node.js
+- Express
+- PostgreSQL
+- TypeScript
+- Docker
+- REST APIs
+- JWT
+- Git
+
+Work Experience:
+Company: Synthetix Software Labs
+Role: Full-Stack Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Built full-stack features using React, Node.js, and Express. Designed relational database schemas in PostgreSQL and packaged applications with Docker containers.
+
+Company: Digital Wave Solutions
+Role: Associate Software Developer
+Duration: March 2024 – January 2024 (0 months)
+Description:
+Assisted in developing Express API middleware, JWT authentication controllers, and client UI components.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: SaaS Commerce Portal Workspace
+Description: Engineered an end-to-end full-stack portal using React, Express, PostgreSQL, and Docker container automation.
+Technologies: React, Node.js, Express, PostgreSQL, TypeScript, Docker
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Nirma University, Ahmedabad
+Graduation Year: 2023
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)

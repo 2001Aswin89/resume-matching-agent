@@ -1,0 +1,49 @@
+Candidate ID: candidate_056
+Name: Sandeep Kulkarni
+Email: sandeep.kulkarni.java@example.com
+Phone: +91-90000-11256
+Location: Mumbai, India
+
+Professional Summary:
+Enterprise Java Backend Engineer with 5 years of experience delivering robust backend applications using Java, Spring Boot, Microservices, and REST APIs. Strong background in relational database architecture with MySQL and PostgreSQL.
+
+Skills:
+- Java
+- Spring Boot
+- Microservices
+- REST APIs
+- MySQL
+- PostgreSQL
+- Hibernate
+- Docker
+- Maven
+- Git
+
+Work Experience:
+Company: Core FinTech Solutions
+Role: Senior Java Developer
+Duration: September 2023 – Present (2 years 11 months)
+Description:
+Architected secure backend microservices using Java and Spring Boot. Managed database performance tuning and complex queries on PostgreSQL. Integrated Spring Security and JWT authentication.
+
+Company: Software Dynamics Ltd
+Role: Java Software Engineer
+Duration: July 2021 – August 2023 (2 years 2 months)
+Description:
+Constructed RESTful web services in Java and Spring Boot. Managed relational schemas in MySQL and automated unit tests with JUnit.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: High-Speed Payment Routing Gateway
+Description: Designed a resilient microservices transaction layer using Java, Spring Boot, PostgreSQL, and Docker.
+Technologies: Java, Spring Boot, Microservices, PostgreSQL, Docker
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Veermata Jijabai Technological Institute (VJTI), Mumbai
+Graduation Year: 2021
+
+Certifications:
+- Oracle Certified Professional, Java SE 11 Developer

@@ -1,0 +1,49 @@
+Candidate ID: candidate_001
+Name: Aarav Sharma
+Email: aarav.sharma.dev@example.com
+Phone: +91-90000-11001
+Location: Noida, India
+
+Professional Summary:
+Python Backend Developer with 4 years of experience building scalable microservices, REST APIs, and background job processing pipelines using Django, FastAPI, PostgreSQL, and Docker.
+
+Skills:
+- Python
+- Django
+- FastAPI
+- PostgreSQL
+- REST APIs
+- Docker
+- Redis
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: Novus Web Systems
+Role: Senior Python Developer
+Duration: October 2023 – Present (2 years 10 months)
+Description:
+Architected high-throughput REST APIs and asynchronous task processing pipelines using FastAPI, Celery, and Redis. Optimized PostgreSQL database schemas and complex SQL queries.
+
+Company: DataTech Solutions
+Role: Backend Software Developer
+Duration: August 2022 – September 2023 (1 year 2 months)
+Description:
+Engineered backend web services with Django and PostgreSQL. Containerized application microservices using Docker for local and staging environments.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Distributed Event Notification Platform
+Description: Designed and implemented a high-performance webhook delivery microservice using FastAPI, Redis, and Celery backed by PostgreSQL.
+Technologies: Python, FastAPI, PostgreSQL, Redis, Celery, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Jaypee Institute of Information Technology, Noida
+Graduation Year: 2022
+
+Certifications:
+- PCAP – Certified Associate in Python Programming

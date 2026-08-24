@@ -1,0 +1,45 @@
+Candidate ID: candidate_039
+Name: Rahul Mehra
+Email: rahul.mehra.kw@example.com
+Phone: +91-90000-11239
+Location: Delhi, India
+
+Professional Summary:
+IT Procurement Manager listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL in key skills summary. Experienced in vendor management, software licensing, and hardware acquisition, but lacks hands-on engineering codebase experience.
+
+Skills:
+- Vendor Management
+- Technical Procurement
+- IT Asset Management
+- Python (Basic)
+- HTML (Basic)
+- Contract Negotiation
+
+Work Experience:
+Company: Enterprise IT Procurement Ltd
+Role: IT Sourcing Manager
+Duration: April 2022 – Present (4 years 4 months)
+Description:
+Managed procurement contracts for enterprise cloud platforms (AWS), container management software (Docker, Kubernetes), and database licenses (PostgreSQL). Coordinated with engineering leads to evaluate software vendor proposals.
+
+Company: Tech Solutions Corp
+Role: Procurement Executive
+Duration: June 2020 – March 2022 (1 year 10 months)
+Description:
+Processed hardware purchase orders, verified IT inventory logs, and maintained procurement databases.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: License Management Portal Setup
+Description: Overseeing vendor setup and requirements specification for an internal software asset tracking portal.
+Technologies: IT Asset Management, Software Licensing
+
+Education:
+Degree: B.Com in Information Systems
+Institution: Delhi University
+Graduation Year: 2020
+
+Certifications:
+- Certified IT Asset Manager (CITAM)

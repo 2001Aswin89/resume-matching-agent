@@ -1,0 +1,45 @@
+Candidate ID: candidate_069
+Name: Smita Kulkarni
+Email: smita.kulkarni.kw@example.com
+Phone: +91-90000-11269
+Location: Pune, India
+
+Professional Summary:
+Enterprise Software Product Manager listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL on profile resume. Focuses on product roadmap planning, user story generation, and release management, but lacks hands-on engineering experience.
+
+Skills:
+- Product Management
+- Agile / Scrum
+- User Stories
+- Python (Basic)
+- HTML (Basic)
+- Roadmapping
+
+Work Experience:
+Company: Enterprise Software Labs
+Role: Technical Product Manager
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Managed product backlogs for cloud platforms deployed on AWS, Docker, and Kubernetes with PostgreSQL databases. Collaborated with cross-functional engineering teams during sprint planning.
+
+Company: Digital Tech Solutions
+Role: Associate Product Analyst
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Gathered user requirements, created feature specifications, and tracked key performance indicators.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Cloud Operations Monitoring Portal
+Description: Authored technical requirements and functional wireframes for a unified infrastructure monitoring console.
+Technologies: Product Management, Agile
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Savitribai Phule Pune University
+Graduation Year: 2020
+
+Certifications:
+- Certified Scrum Product Owner (CSPO)

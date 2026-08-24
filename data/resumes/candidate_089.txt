@@ -1,0 +1,45 @@
+Candidate ID: candidate_089
+Name: Sangeeta Sharma
+Email: sangeeta.sharma.kw@example.com
+Phone: +91-90000-11289
+Location: Gurgaon, India
+
+Professional Summary:
+IT Technical Recruiter listing AWS, Docker, Kubernetes, Python, React, and PostgreSQL on resume qualifications. Professional experience focuses on talent acquisition, technical interviewing, and sourcing engineering candidates.
+
+Skills:
+- Technical Sourcing
+- Candidate Assessment
+- Talent Acquisition
+- Python (Basic)
+- HTML (Basic)
+- HR Operations
+
+Work Experience:
+Company: Global Talent Partners
+Role: Senior IT Recruiter
+Duration: May 2022 – Present (4 years 3 months)
+Description:
+Sourced engineering talent for cloud engineering (AWS), DevOps (Docker, Kubernetes), and full-stack software development roles (Python, React, PostgreSQL).
+
+Company: Enterprise Hiring Solutions
+Role: Recruiting Coordinator
+Duration: June 2020 – April 2022 (1 year 11 months)
+Description:
+Coordinated interview schedules, managed applicant tracking software, and evaluated resume submissions.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Recruitment Workflow Automation Specs
+Description: Drafted functional requirements for an internal applicant tracking and candidate assessment dashboard.
+Technologies: Talent Acquisition, Process Mapping
+
+Education:
+Degree: B.A. in Psychology / Computer Applications
+Institution: Delhi University
+Graduation Year: 2020
+
+Certifications:
+- Certified Internet Recruiter (CIR)

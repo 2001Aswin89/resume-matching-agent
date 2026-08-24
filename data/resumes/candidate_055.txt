@@ -1,0 +1,50 @@
+Candidate ID: candidate_055
+Name: Radhika Nambiar
+Email: radhika.nambiar.ai@example.com
+Phone: +91-90000-11255
+Location: Kochi, India
+
+Professional Summary:
+AI Solutions Engineer with 1.5 years of experience building Generative AI applications, RAG pipelines, and NLP solutions using Python, LangChain, and ChromaDB vector stores. Skilled in embedding generation and exposing models via FastAPI.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: Cognitive AI Labs
+Role: AI Software Engineer
+Duration: March 2025 – Present (1 year 5 months)
+Description:
+Architected semantic document search engines using LangChain and ChromaDB. Created REST backend wrapper endpoints in FastAPI to process LLM queries.
+
+Company: DataSphere Systems
+Role: AI Intern
+Duration: August 2024 – February 2025 (7 months)
+Description:
+Engineered textual preprocessing routines using Python and Pandas and authored SQL query extraction scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Research Summarizer
+Description: Developed a RAG-backed Q&A platform indexing academic PDFs with ChromaDB and LangChain pipelines.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Rajagiri School of Engineering & Technology, Kochi
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI Building Systems with ChatGPT API

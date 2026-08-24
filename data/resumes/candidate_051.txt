@@ -1,0 +1,49 @@
+Candidate ID: candidate_051
+Name: Siddharth Mehta
+Email: siddharth.mehta.dev@example.com
+Phone: +91-90000-11251
+Location: Pune, India
+
+Professional Summary:
+Python Backend Developer with 3 years of experience in architecting resilient microservices and RESTful web applications using Python, Django, FastAPI, and PostgreSQL. Highly skilled in asynchronous task execution, Docker containerization, and writing scalable database queries.
+
+Skills:
+- Python
+- Django
+- FastAPI
+- PostgreSQL
+- Docker
+- Redis
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: TechPulse Innovations
+Role: Backend Software Engineer
+Duration: July 2023 – Present (3 years 1 month)
+Description:
+Designed and maintained high-throughput REST APIs using FastAPI and Django. Designed database schemas in PostgreSQL and integrated Redis caching layers to reduce read latency. Optimized container deployments using Docker.
+
+Company: CodeCraft Studio
+Role: Junior Python Developer
+Duration: August 2022 – June 2023 (11 months)
+Description:
+Built RESTful API endpoints using Django REST Framework. Authored database migration scripts and maintained API documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Automated Task Scheduling Engine
+Description: Built a real-time event routing system using FastAPI, Celery, Redis, and PostgreSQL for queued task processing.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: Vishwakarma Institute of Technology (VIT), Pune
+Graduation Year: 2022
+
+Certifications:
+- PCAP – Certified Associate in Python Programming

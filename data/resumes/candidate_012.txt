@@ -1,0 +1,48 @@
+Candidate ID: candidate_012
+Name: Neha Kapoor
+Email: neha.kapoor.react@example.com
+Phone: +91-90000-11212
+Location: Delhi NCR, India
+
+Professional Summary:
+Frontend Engineer with 3.5 years of experience building modern, accessible, and performant web interfaces using React, Redux, and TypeScript. Proficient in web performance optimization, responsive styling with Tailwind CSS, and REST API consumption.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Redux / Redux Toolkit
+- Next.js
+- HTML5 / CSS3
+- Tailwind CSS
+- REST APIs
+- Git
+
+Work Experience:
+Company: Urban Scale Media
+Role: Frontend Developer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Engineered single-page client applications using React and TypeScript. Re-architected global state management with Redux Toolkit, improving app rendering speeds. Collaborated with product teams to enforce accessibility (WCAG) guidelines.
+
+Company: BrightWeb Tech
+Role: Junior Frontend Developer
+Duration: March 2023 – October 2023 (8 months)
+Description:
+Developed UI components from Figma designs using React and CSS modules. Performed cross-browser testing and optimized web assets.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Commerce Web Portal
+Description: Built a responsive storefront using Next.js and React with server-side rendering for optimal SEO and fast load performance.
+Technologies: React, Next.js, TypeScript, Tailwind CSS
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Delhi Technological University (DTU)
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

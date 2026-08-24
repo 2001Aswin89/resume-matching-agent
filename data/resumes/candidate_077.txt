@@ -1,0 +1,46 @@
+Candidate ID: candidate_077
+Name: Nidhi Agarwal
+Email: nidhi.agarwal.switch@example.com
+Phone: +91-90000-11277
+Location: Jaipur, India
+
+Professional Summary:
+Former Business Analyst with 3 years of domain experience in requirements modeling who transitioned into Backend Software Development. Possesses 1 year of practical web development experience with Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- HTML/CSS
+- Git
+
+Work Experience:
+Company: WebCode Labs
+Role: Junior Backend Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API routes using Django REST Framework and PostgreSQL database models. Wrote backend validation test suites.
+
+Company: Apex Business Solutions
+Role: Business Analyst
+Duration: July 2022 – July 2025 (3 years 1 month)
+Description:
+Gathered software user specifications, mapped workflow diagrams, and translated requirements into functional user stories.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Business Expense Tracking Portal
+Description: Built a backend web service using Django and PostgreSQL to track internal departmental budgets and approval workflows.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Malaviya National Institute of Technology (MNIT), Jaipur
+Graduation Year: 2022
+
+Certifications:
+- Complete Python Developer (Udemy)

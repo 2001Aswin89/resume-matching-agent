@@ -1,0 +1,49 @@
+Candidate ID: candidate_053
+Name: Harsh Vardhan
+Email: harsh.vardhan.fs@example.com
+Phone: +91-90000-11253
+Location: Noida, India
+
+Professional Summary:
+Full-Stack Developer with 2.5 years of experience delivering robust web platforms using React, Node.js, Express, and PostgreSQL. Experienced in designing normalized relational schemas, handling REST APIs, and containerizing apps with Docker.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- TypeScript
+- PostgreSQL
+- REST APIs
+- Docker
+- JWT
+- Git
+
+Work Experience:
+Company: NextGen Systems
+Role: Full-Stack Developer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Developed microservices in Node.js/Express and client applications in React. Created schema models in PostgreSQL and implemented user authentication using JWT.
+
+Company: CoreTech Labs
+Role: Web Developer Intern
+Duration: June 2023 – January 2024 (8 months)
+Description:
+Assisted backend teams in writing Express REST API routes and executing PostgreSQL database scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Collaborative Project Manager
+Description: Built a full-stack project tracking board using React, Node.js, Express, and PostgreSQL with containerized Docker environments.
+Technologies: React, Node.js, Express, PostgreSQL, Docker, JWT
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Jaypee Institute of Information Technology, Noida
+Graduation Year: 2023
+
+Certifications:
+- OpenJS Node.js Application Developer (JSNAD)

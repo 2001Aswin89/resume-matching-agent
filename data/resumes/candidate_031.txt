@@ -1,0 +1,48 @@
+Candidate ID: candidate_031
+Name: Siddharth Saxena
+Email: siddharth.saxena.py@example.com
+Phone: +91-90000-11231
+Location: Gurugram, India
+
+Professional Summary:
+Python Backend Developer with 2 years of hands-on experience in building scalable REST APIs and microservices using FastAPI, Python, and PostgreSQL. Experienced in database design, Docker containerization, and writing clean, maintainable async code.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- Docker
+- REST APIs
+- Redis
+- Git
+- SQL
+- Linux
+
+Work Experience:
+Company: Datatech Systems
+Role: Backend Software Engineer
+Duration: August 2024 – Present (2 years 0 months)
+Description:
+Designed and maintained high-concurrency RESTful APIs using Python and FastAPI. Optimized PostgreSQL database queries and indexes, improving query performance by 30%. Containerized microservices using Docker for consistent multi-environment deployments.
+
+Company: ByteCode Solutions
+Role: Junior Developer Intern
+Duration: January 2024 – July 2024 (7 months)
+Description:
+Assisted in developing API endpoints, writing SQL migration scripts, and fixing bugs across backend Python services.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Payment Webhook Processor
+Description: Created an asynchronous webhook processing engine using FastAPI, PostgreSQL, and Redis to log and handle third-party payment notifications reliably.
+Technologies: Python, FastAPI, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Sushant University, Gurugram
+Graduation Year: 2024
+
+Certifications:
+- PCAP – Certified Associate in Python Programming

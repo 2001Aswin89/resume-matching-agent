@@ -1,0 +1,41 @@
+Candidate ID: candidate_070
+Name: Nitin Deshmukh
+Email: nitin.deshmukh.grad@example.com
+Phone: +91-90000-11270
+Location: Nagpur, India
+
+Professional Summary:
+Recent Computer Science Graduate with strong core skills in backend programming, relational databases, and REST APIs. Project experience centered on building Python web services with FastAPI and PostgreSQL.
+
+Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+Work Experience:
+Company: CloudCode Solutions
+Role: Backend Engineering Intern
+Duration: January 2026 – June 2026 (6 months)
+Description:
+Assisted core development teams by building REST endpoints using Python and FastAPI, writing SQL scripts for PostgreSQL, and executing unit tests.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Online Course Scheduling API
+Description: Developed a REST API web application using FastAPI and PostgreSQL backend as a final-year degree project.
+Technologies: Python, FastAPI, PostgreSQL, HTML/CSS
+
+Education:
+Degree: B.E. in Computer Science
+Institution: Shri Ramdeobaba College of Engineering and Management, Nagpur
+Graduation Year: 2026
+
+Certifications:
+- Python Core Certification (HackerRank)

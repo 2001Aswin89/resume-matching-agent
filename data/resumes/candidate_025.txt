@@ -1,0 +1,50 @@
+Candidate ID: candidate_025
+Name: Shalini Ranganathan
+Email: shalini.r.ai@example.com
+Phone: +91-90000-11225
+Location: Bengaluru, India
+
+Professional Summary:
+AI Research Engineer with 1.5 years of experience developing Generative AI applications, RAG pipelines, and NLP solutions using Python, LangChain, and ChromaDB. Proficient in vector search techniques and LLM fine-tuning.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- Machine Learning
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- Git
+
+Work Experience:
+Company: DeepMind Analytics Studio
+Role: AI Software Engineer
+Duration: March 2025 – Present (1 year 5 months)
+Description:
+Developed retrieval-augmented generation pipelines using LangChain, ChromaDB, and OpenAI APIs for enterprise document search. Engineered data preprocessing routines using Python and Pandas.
+
+Company: DataSphere Systems
+Role: Data Trainee
+Duration: July 2024 – February 2025 (8 months)
+Description:
+Executed exploratory data analysis and built SQL data extraction scripts for machine learning models.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Legal Document Query Assistant
+Description: Built a RAG-backed Q&A engine using ChromaDB vector database and LangChain framework to analyze dense legal contracts.
+Technologies: Python, LangChain, RAG, ChromaDB, SQL
+
+Education:
+Degree: M.Tech in Data Science
+Institution: IISc Bengaluru
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI Building Systems with ChatGPT API

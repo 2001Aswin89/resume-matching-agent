@@ -1,0 +1,50 @@
+Candidate ID: candidate_084
+Name: Swati Deshmukh
+Email: swati.d.devops@example.com
+Phone: +91-90000-11284
+Location: Bengaluru, India
+
+Professional Summary:
+DevOps & Cloud Engineer with 5 years of experience architecting cloud infrastructure on AWS, orchestrating containers via Docker and Kubernetes, and automating CI/CD pipelines using GitHub Actions and Terraform.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- Jenkins
+- CI/CD
+- Linux
+- Python
+- Git
+
+Work Experience:
+Company: CloudNative Tech
+Role: Senior DevOps Engineer
+Duration: October 2023 – Present (2 years 10 months)
+Description:
+Architected production Kubernetes clusters on AWS EKS using Terraform. Built standardized CI/CD automated deployment pipelines with GitHub Actions.
+
+Company: Enterprise IT Systems
+Role: Systems & Cloud Administrator
+Duration: May 2021 – September 2023 (2 years 5 months)
+Description:
+Managed AWS EC2, S3, and RDS infrastructure setups. Containerized internal applications using Docker and configured automated monitoring scripts.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Multi-Region Infrastructure Automation
+Description: Designed modular Terraform templates to provision multi-region AWS microservices environments with EKS clusters.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions
+
+Education:
+Degree: B.E. in Computer Science
+Institution: RV College of Engineering, Bengaluru
+Graduation Year: 2021
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate

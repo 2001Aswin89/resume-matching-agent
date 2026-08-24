@@ -1,0 +1,49 @@
+Candidate ID: candidate_013
+Name: Manish Kumar
+Email: manish.kumar.fs@example.com
+Phone: +91-90000-11213
+Location: Noida, India
+
+Professional Summary:
+Full-Stack Engineer with 2 years of professional experience building web applications with Node.js, Express, React, and PostgreSQL. Familiar with RESTful API integration, JWT authentication, and basic Docker containerization.
+
+Skills:
+- Node.js
+- Express
+- React
+- JavaScript
+- PostgreSQL
+- REST APIs
+- JWT
+- HTML/CSS
+- Docker
+- Git
+
+Work Experience:
+Company: CloudNative Apps
+Role: Full-Stack Developer
+Duration: August 2024 – Present (2 years 0 months)
+Description:
+Developed REST API services in Node.js/Express and dynamic frontend interfaces using React. Designed normalized database tables in PostgreSQL and implemented user auth with JWT.
+
+Company: CoreTech Labs
+Role: Web Development Intern
+Duration: February 2024 – July 2024 (6 months)
+Description:
+Assisted backend developers with endpoint testing and minor UI updates in React applications.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Task Collaboration Board
+Description: Built a full-stack Kanban board using React for frontend, Node.js and Express for backend services, backed by PostgreSQL.
+Technologies: React, Node.js, Express, PostgreSQL, JWT
+
+Education:
+Degree: B.C.A. (Bachelor of Computer Applications)
+Institution: Amity University, Noida
+Graduation Year: 2024
+
+Certifications:
+- FreeCodeCamp Full Stack Developer Certification

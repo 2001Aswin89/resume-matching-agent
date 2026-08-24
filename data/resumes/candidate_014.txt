@@ -1,0 +1,57 @@
+Candidate ID: candidate_014
+Name: Pooja Hegde
+Email: pooja.hegde.cloud@example.com
+Phone: +91-90000-11214
+Location: Bengaluru, India
+
+Professional Summary:
+Senior Cloud Architect & DevOps Specialist with 7+ years of expertise in designing cloud-native infrastructure, managing Kubernetes production clusters, and constructing secure CI/CD pipelines across AWS and GCP environments.
+
+Skills:
+- AWS
+- GCP
+- Docker
+- Kubernetes
+- Terraform
+- Helm
+- GitHub Actions
+- Jenkins
+- Linux
+- Python
+- CI/CD
+
+Work Experience:
+Company: Enterprise Cloud Systems
+Role: Principal Cloud Engineer
+Duration: January 2022 – Present (4 years 7 months)
+Description:
+Architected enterprise-grade multi-tenant EKS and GKE Kubernetes clusters. Automated infrastructure provisioning using Terraform and standardized container deployments across 30+ microservices. Reduced monthly cloud expenditure by 28%.
+
+Company: Infrastructure Ops Inc
+Role: Senior DevOps Engineer
+Duration: June 2019 – December 2021 (2 years 7 months)
+Description:
+Created automated build pipelines via Jenkins and GitHub Actions. Implemented cluster security scanning, logging with ELK Stack, and Prometheus monitoring.
+
+Company: CyberTech Solutions
+Role: System Engineer
+Duration: July 2017 – May 2019 (1 year 11 months)
+Description:
+Administered Linux server environments, wrote automation shell scripts, and maintained network security protocols.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Zero-Downtime Deployment Framework
+Description: Built a standardized GitOps deployment workflow using Kubernetes, Helm, ArgoCD, and AWS infrastructure to allow seamless updates.
+Technologies: AWS, Kubernetes, Terraform, Docker, GitHub Actions
+
+Education:
+Degree: B.E. in Computer Science
+Institution: RV College of Engineering, Bengaluru
+Graduation Year: 2017
+
+Certifications:
+- AWS Certified Solutions Architect – Professional
+- Certified Kubernetes Administrator (CKA)

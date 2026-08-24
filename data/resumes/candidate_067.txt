@@ -1,0 +1,47 @@
+Candidate ID: candidate_067
+Name: Divya Pillai
+Email: divya.pillai.switch@example.com
+Phone: +91-90000-11267
+Location: Kochi, India
+
+Professional Summary:
+Former Data Analyst with 3 years of experience in data reporting who transitioned into Software Development. Holds 1 year of hands-on web backend experience building apps with Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- Django REST Framework
+- PostgreSQL
+- SQL
+- Pandas
+- Data Analysis
+- Git
+
+Work Experience:
+Company: NextGen Software Studio
+Role: Junior Python Backend Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API routes using Django REST Framework and PostgreSQL database models. Built automated unit testing scripts.
+
+Company: Insight Analytics Solutions
+Role: Data Analyst
+Duration: July 2022 – July 2025 (3 years 1 month)
+Description:
+Authored complex SQL analytical scripts and generated visualization dashboards using Python and Pandas.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Analytics Data Ingestion Portal
+Description: Created a backend service using Django and PostgreSQL to process and catalog incoming raw telemetry data.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Model Engineering College, Thrikkakara, Kochi
+Graduation Year: 2022
+
+Certifications:
+- Complete Python Developer (Udemy)

@@ -1,0 +1,47 @@
+Candidate ID: candidate_027
+Name: Nidhi Agarwal
+Email: nidhi.agarwal.switch@example.com
+Phone: +91-90000-11227
+Location: Lucknow, India
+
+Professional Summary:
+Former Data Analyst with 3 years of experience in data visualization and reporting who transitioned into Web Backend Engineering. Holds 1 year of software experience building web applications using Python, Django, and PostgreSQL.
+
+Skills:
+- Python
+- Django
+- PostgreSQL
+- SQL
+- Pandas
+- REST APIs
+- HTML/CSS
+- Git
+
+Work Experience:
+Company: WebMatrix Solutions
+Role: Junior Python Developer
+Duration: August 2025 – Present (1 year 0 months)
+Description:
+Developed REST API endpoints using Django REST framework and PostgreSQL database models. Built automated unit test suites for API validation.
+
+Company: Enterprise Business Analytics
+Role: Data Analyst
+Duration: July 2022 – July 2025 (3 years 0 months)
+Description:
+Extracted and analyzed business datasets using SQL, Python (Pandas), and Tableau. Presented monthly operational metrics reports to key stakeholders.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Commerce Product Catalog API
+Description: Created a structured API backend utilizing Django and PostgreSQL for indexing and querying store product inventories.
+Technologies: Python, Django, PostgreSQL, SQL
+
+Education:
+Degree: B.Sc in Statistics
+Institution: Lucknow University
+Graduation Year: 2022
+
+Certifications:
+- Complete Python Developer (Udemy)

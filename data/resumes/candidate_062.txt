@@ -1,0 +1,48 @@
+Candidate ID: candidate_062
+Name: Sneha Kulkarni
+Email: sneha.k.fe@example.com
+Phone: +91-90000-11262
+Location: Pune, India
+
+Professional Summary:
+Frontend Developer with 2.5 years of experience building modern web applications with React, Next.js, and TypeScript. Proficient in dynamic UI component creation, state management via Redux Toolkit, and layout design with Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: PixelCraft Media
+Role: Frontend Engineer
+Duration: March 2024 – Present (2 years 5 months)
+Description:
+Developed client dashboards using React, Next.js, and TypeScript. Implemented modular components styled with Tailwind CSS and integrated backend REST APIs.
+
+Company: Digital Innovators
+Role: Web Developer Intern
+Duration: July 2023 – February 2024 (8 months)
+Description:
+Assisted in building responsive web layouts using React and HTML5/CSS3.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Commerce Vendor Dashboard
+Description: Built an interactive, full-featured admin portal using Next.js, React, Tailwind CSS, and Redux Toolkit.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.E. in Information Technology
+Institution: Pune Institute of Computer Technology (PICT), Pune
+Graduation Year: 2023
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

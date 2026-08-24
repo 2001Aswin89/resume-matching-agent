@@ -1,0 +1,49 @@
+Candidate ID: candidate_071
+Name: Rohan Sharma
+Email: rohan.sharma.py@example.com
+Phone: +91-90000-11271
+Location: Delhi, India
+
+Professional Summary:
+Python Backend Developer with 3 years of experience building scalable backend microservices using FastAPI, Django, and PostgreSQL. Demonstrated expertise in database architecture, asynchronous task execution with Celery/Redis, and containerizing applications using Docker.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: NextGen Cloud Solutions
+Role: Backend Software Engineer
+Duration: August 2023 – Present (3 years 0 months)
+Description:
+Architected high-throughput microservices using FastAPI and PostgreSQL. Implemented asynchronous task queuing systems with Celery and Redis. Maintained containerized deployment setups via Docker.
+
+Company: ByteTech Systems
+Role: Junior Python Developer
+Duration: September 2022 – July 2023 (11 months)
+Description:
+Assisted in developing REST API endpoints using Django REST Framework and writing database migration scripts for PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Real-Time Event Analytics Engine
+Description: Built a high-throughput event processing backend service using FastAPI, Redis, and PostgreSQL to handle incoming live stream metrics.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Delhi Technological University (DTU), New Delhi
+Graduation Year: 2022
+
+Certifications:
+- PCAP – Certified Associate in Python Programming

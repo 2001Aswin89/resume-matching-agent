@@ -1,0 +1,50 @@
+Candidate ID: candidate_006
+Name: Rajesh Kulkarni
+Email: rajesh.kulkarni.ops@example.com
+Phone: +91-90000-11006
+Location: Pune, India
+
+Professional Summary:
+Cloud & DevOps Engineer with 5.5 years of experience provisioning AWS cloud infrastructure using Terraform, managing production Kubernetes EKS clusters, and constructing CI/CD deployment pipelines.
+
+Skills:
+- AWS
+- Docker
+- Kubernetes (EKS)
+- Terraform
+- CI/CD (GitHub Actions / Jenkins)
+- Linux
+- Python
+- Helm
+- Prometheus
+- Git
+
+Work Experience:
+Company: CloudPulse Operations
+Role: Principal Cloud & DevOps Engineer
+Duration: November 2023 – Present (2 years 9 months)
+Description:
+Automated multi-region AWS infrastructure provisioning using Terraform. Managed Kubernetes clusters and built automated zero-downtime CI/CD pipelines via GitHub Actions.
+
+Company: InfraTech Solutions
+Role: DevOps Engineer
+Duration: May 2021 – October 2023 (2 years 6 months)
+Description:
+Containerized microservice workloads with Docker and managed AWS EC2, VPC, and S3 core cloud assets.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Infrastructure-as-Code & EKS Pipeline Automation
+Description: Constructed an automated cloud platform pipeline utilizing AWS, Terraform, Kubernetes EKS, and GitHub Actions.
+Technologies: AWS, Docker, Kubernetes, Terraform, GitHub Actions, Linux
+
+Education:
+Degree: B.E. in Computer Engineering
+Institution: College of Engineering Pune (COEP)
+Graduation Year: 2021
+
+Certifications:
+- Certified Kubernetes Administrator (CKA)
+- AWS Certified Solutions Architect – Associate

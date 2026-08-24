@@ -1,0 +1,48 @@
+Candidate ID: candidate_068
+Name: Alok Tripathi
+Email: alok.tripathi.py@example.com
+Phone: +91-90000-11268
+Location: Lucknow, India
+
+Professional Summary:
+Backend Developer with 2 years of experience building lightweight backend services and REST APIs with Python, Flask, and PostgreSQL. Knowledgeable in database schema creation and SQL optimization.
+
+Skills:
+- Python
+- Flask
+- PostgreSQL
+- REST APIs
+- SQL
+- SQLite
+- HTML
+- CSS
+- Git
+
+Work Experience:
+Company: WebTech Solutions
+Role: Python Developer
+Duration: September 2024 – Present (1 year 11 months)
+Description:
+Engineered REST API services using Python and Flask. Designed database schemas and authored optimized queries in PostgreSQL.
+
+Company: CodeCraft Labs
+Role: Junior Developer Intern
+Duration: January 2024 – August 2024 (8 months)
+Description:
+Assisted in developing Flask API application endpoints and maintaining documentation.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Customer Feedback Collector Backend
+Description: Built a lightweight REST API service in Flask and PostgreSQL to process and query customer feedback.
+Technologies: Python, Flask, PostgreSQL, Git
+
+Education:
+Degree: B.Tech in Information Technology
+Institution: Institute of Engineering and Technology (IET), Lucknow
+Graduation Year: 2024
+
+Certifications:
+- Certified Entry-Level Python Programmer (PCEP)

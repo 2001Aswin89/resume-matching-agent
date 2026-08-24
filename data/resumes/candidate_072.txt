@@ -1,0 +1,48 @@
+Candidate ID: candidate_072
+Name: Ananya Roy
+Email: ananya.roy.fe@example.com
+Phone: +91-90000-11272
+Location: Kolkata, India
+
+Professional Summary:
+Frontend Developer with 3.5 years of experience specializing in React, Next.js, and modern TypeScript web applications. Experienced in dynamic UI component design, state management with Redux Toolkit, and modern responsive layouts using Tailwind CSS.
+
+Skills:
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Redux Toolkit
+- HTML5 / CSS3
+- REST APIs
+- Git
+
+Work Experience:
+Company: WebMatrix Interactive
+Role: Frontend Engineer
+Duration: February 2024 – Present (2 years 6 months)
+Description:
+Engineered modern web applications using React, Next.js, and TypeScript. Optimized page loading times and built responsive client dashboards styled with Tailwind CSS.
+
+Company: Digital Craft Labs
+Role: Web Developer
+Duration: August 2022 – January 2024 (1 year 6 months)
+Description:
+Built interactive web components using React and Redux Toolkit. Integrated backend REST APIs and maintained UI performance metrics.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: E-Learning Course Portal
+Description: Created a responsive web app using Next.js, React, and Tailwind CSS allowing users to enroll in courses, stream video modules, and track progress.
+Technologies: React, Next.js, TypeScript, Tailwind CSS, Redux
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Jadavpur University, Kolkata
+Graduation Year: 2022
+
+Certifications:
+- Meta Front-End Developer Professional Certificate

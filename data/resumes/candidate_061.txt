@@ -1,0 +1,49 @@
+Candidate ID: candidate_061
+Name: Vivek Sharma
+Email: vivek.sharma.py@example.com
+Phone: +91-90000-11261
+Location: Gurgaon, India
+
+Professional Summary:
+Python Backend Developer with 3.5 years of experience architecting scalable backend systems using FastAPI, Django, and PostgreSQL. Experienced in asynchronous task processing with Celery/Redis and containerizing microservices with Docker.
+
+Skills:
+- Python
+- FastAPI
+- Django
+- PostgreSQL
+- Redis
+- Docker
+- REST APIs
+- Celery
+- Git
+- Linux
+
+Work Experience:
+Company: NextWave Technologies
+Role: Backend Software Engineer
+Duration: October 2023 – Present (2 years 10 months)
+Description:
+Designed and deployed high-concurrency microservices utilizing FastAPI and PostgreSQL. Implemented task queuing architectures using Celery and Redis. Streamlined development environments using Docker.
+
+Company: ByteCode Solutions
+Role: Junior Backend Developer
+Duration: March 2023 – September 2023 (7 months)
+Description:
+Built RESTful API endpoints using Django REST Framework and optimized database models in PostgreSQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Distributed Notification Gateway
+Description: Built a high-performance notification dispatcher backend using FastAPI, Celery, Redis, and PostgreSQL.
+Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Docker
+
+Education:
+Degree: B.Tech in Computer Science and Engineering
+Institution: Delhi Technological University (DTU), New Delhi
+Graduation Year: 2023
+
+Certifications:
+- PCAP – Certified Associate in Python Programming

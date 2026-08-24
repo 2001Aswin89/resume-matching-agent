@@ -1,0 +1,50 @@
+Candidate ID: candidate_065
+Name: Rohan Kapoor
+Email: rohan.kapoor.ai@example.com
+Phone: +91-90000-11265
+Location: New Delhi, India
+
+Professional Summary:
+AI Developer with 2 years of experience specializing in NLP, Retrieval-Augmented Generation (RAG) architectures, and LLM orchestration using Python, LangChain, and ChromaDB. Hands-on experience exposing AI backend services via FastAPI.
+
+Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- NLP
+- LLMs
+- LangChain
+- RAG
+- ChromaDB
+- FastAPI
+- Git
+
+Work Experience:
+Company: SynthAI Systems
+Role: AI Software Engineer
+Duration: October 2024 – Present (1 year 10 months)
+Description:
+Constructed RAG semantic search pipelines using LangChain and ChromaDB vector databases. Built API wrapper endpoints using FastAPI to deliver LLM inference capabilities.
+
+Company: Insight Data Labs
+Role: Data Analyst Intern
+Duration: March 2024 – September 2024 (7 months)
+Description:
+Processed unstructured text datasets using Python and authored automated data queries in SQL.
+
+Additional Experience:
+N/A
+
+Projects:
+Project: Enterprise Knowledge Retrieval Bot
+Description: Built a vector search application using LangChain, RAG, and ChromaDB to query documentation sets.
+Technologies: Python, LangChain, RAG, ChromaDB, FastAPI
+
+Education:
+Degree: B.Tech in Computer Science
+Institution: Indraprastha Institute of Information Technology (IIIT), Delhi
+Graduation Year: 2024
+
+Certifications:
+- DeepLearning.AI LangChain for LLM Application Development
